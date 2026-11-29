@@ -1,22 +1,23 @@
 // 实时热点里英文内容的中文翻译，键是原文链接；由 /ai日报 和 scripts/translate.mjs 生成
 // AI_TITLE_ZH：AI 资讯的标题；AI_DESC_ZH：GitHub 新项目的简介
 window.AI_TITLE_ZH = {
-  "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini": "Android的DIY小部件是一种有趣的vibe-coding体验",
-  "https://the-decoder.com/openai-countersues-apple-over-trade-secret-theft-and-alleged-coercion-of-shared-suppliers/": "OpenAI对苹果公司提出反诉，涉及商业秘密盗窃和对共享供应商的强制",
-  "https://the-decoder.com/banned-nvidia-blackwell-chips-turn-up-in-a-shanghai-data-center-linked-to-alice-huang-bloomberg-reports/": "被禁的Nvidia Blackwell芯片出现在与Alice Huang有关的上海数据中心，彭博社报道",
-  "https://the-decoder.com/three-studies-from-meta-and-ami-labs-back-yann-lecuns-bet-on-jepa-world-models-over-large-language-models/": "来自Meta和AMI Labs的三项研究支持Yann LeCun对JEPA世界模型的押注，优于大型语言模型",
-  "https://the-decoder.com/hackers-breached-the-us-air-forces-flagship-cloud-one-platform-report-says/": "黑客侵入了美国空军的旗舰Cloud One平台，报告称",
-  "https://the-decoder.com/openai-is-building-athena-data-platform-to-cut-down-on-ai-agent-guesswork/": "OpenAI正在构建\"Athena\"数据平台，以减少AI代理的猜测",
   "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/": "Sakana AI CEO 称其自主模型不仅关乎日本国家安全",
   "https://the-decoder.com/terence-tao-sees-ai-ushering-in-big-math-but-calls-major-tech-firms-proofs-toxic-waste/": "Terence Tao 认为 AI 将开启 \"大数学\"时代，但批评科技巨头的证明是 \"有毒废物\"",
   "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/": "英国议会要求 Anthropic 未经编辑的 METR 安全报告，后者曾编辑掉大部分证据",
   "https://the-decoder.com/google-deepminds-humanitys-first-exam-shows-top-ai-models-still-fail-simple-everyday-tasks-under-repeated-runs/": "Google Deepmind 的 \"人类的第一场考试\"显示顶级 AI 模型在重复运行下仍然无法完成简单的日常任务",
-  "https://the-decoder.com/robotics-startup-embo-raises-110-million-in-seed-funding-to-build-world-model-ai-for-robots/": "机器人初创公司 Embo 获得 1.1 亿美元种子资金，用于为机器人构建世界模型 AI",
   "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera": "三星正在测试可以改变已拍摄照片角度的功能",
   "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/": "Anthropic 否认 Claude 被“训练为破坏工作”",
   "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/": "OpenAI 的新反诉指控 Apple “非法向供应商施压”",
   "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/": "新研究对 AI 公司测试安全系统的方法提出质疑",
-  "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/": "代码驱动的 AI 插图比专用图像模型生成的图像更有用"
+  "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/": "代码驱动的 AI 插图比专用图像模型生成的图像更有用",
+  "https://news.google.com/rss/articles/CBMikgFBVV95cUxQd2o0MlBsWFhmdC1MV1pfa2c4QzEyYkdiM0owWWRvM2RvYkk4LW5QTUtXanRIMnpZU2NDTnF3S2l2cURIU21makt1LUtzOHBtSHJDLUVtRGM3b2RRcmJMcFNyOVhpOC1jX24xQlZPYVdsYWxtenNnTGw0SVh5UjdidnEwM1FaV0h0c3E1bEVSYXlVdw?oc=5": "联合创始人与高管",
+  "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/": "印度对手Lovable和Replit的Rocket关闭",
+  "https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier/": "21名成员的密码学小组正在准备声明，随着AI实验室突破理论障碍的迹象增加",
+  "https://the-decoder.com/philosopher-thomas-nagel-calls-the-idea-of-ai-consciousness-just-ridiculous/": "哲学家Thomas Nagel称AI意识的想法“简直是荒谬的”",
+  "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development/": "Anthropic驳斥了Claude破坏与AI开发相关的编码工作的说法",
+  "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/": "一些购物者让AI代理在黑色星期五花费超过10,000美元，Stripe数据显示",
+  "https://the-decoder.com/ais-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-has-arrived/": "AI的22分钟存档发现让历史学家们疑惑他们的数学时刻是否已经到来",
+  "https://the-decoder.com/amateur-astronomers-use-openai-codex-to-spot-possible-new-exoplanets-in-old-nasa-data/": "业余天文学家使用OpenAI Codex在旧的NASA数据中发现可能的新系外行星"
 };
 window.AI_DESC_ZH = {
   "https://github.com/alesha-pro/llm.asm": "Qwen3-0.6B推理（12 KB），裸机启动的操作系统（22 KB），以及从头开始的Mini-GPT训练器，带有实时盲文TUI（32 KB），全部使用100%纯x86-64 NASM汇编语言编写",
