@@ -1,7 +1,6 @@
 // 实时热点里英文内容的中文翻译，键是原文链接；由 /ai日报 和 scripts/translate.mjs 生成
 // AI_TITLE_ZH：AI 资讯的标题；AI_DESC_ZH：GitHub 新项目的简介
 window.AI_TITLE_ZH = {
-  "https://huggingface.co/blog/video-trainium3": "使用Trainium3生成视频：LTX-2.5的应用",
   "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini": "Android的DIY小部件是一种有趣的vibe-coding体验",
   "https://the-decoder.com/openai-countersues-apple-over-trade-secret-theft-and-alleged-coercion-of-shared-suppliers/": "OpenAI对苹果公司提出反诉，涉及商业秘密盗窃和对共享供应商的强制",
   "https://the-decoder.com/banned-nvidia-blackwell-chips-turn-up-in-a-shanghai-data-center-linked-to-alice-huang-bloomberg-reports/": "被禁的Nvidia Blackwell芯片出现在与Alice Huang有关的上海数据中心，彭博社报道",
@@ -20,7 +19,6 @@ window.AI_TITLE_ZH = {
   "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/": "代码驱动的 AI 插图比专用图像模型生成的图像更有用"
 };
 window.AI_DESC_ZH = {
-  "https://github.com/erkamyaman/safe-anything": "在别人之前找到漏洞。一个快速的、100% Rust 的漏洞扫描器：XSS、SQL 注入、泄露的密钥、依赖项 CVE 和人工智能代理设置。",
   "https://github.com/alesha-pro/llm.asm": "Qwen3-0.6B推理（12 KB），裸机启动的操作系统（22 KB），以及从头开始的Mini-GPT训练器，带有实时盲文TUI（32 KB），全部使用100%纯x86-64 NASM汇编语言编写",
   "https://github.com/nexu-io/opengame": "超级游戏代理 —— Unity 和 Unreal 的 AI 代理，拥有 100 多个可以重新混合的热门游戏。将 20 多个编码代理（Claude Code、Codex、DeepSeek 等）转化为完整的代理",
   "https://github.com/Moh4696/inkworks-skill": "Inkworks：一个用于交互式 3D 教程页面的代理技能，绘制如工程图表",
@@ -29,12 +27,14 @@ window.AI_DESC_ZH = {
   "https://github.com/erkamyaman/rea-games": "反向工程任何游戏，在任何引擎（web、Rust、Godot）中重建，并证明重建后的游戏每一帧都相同。行为规范在GAME.md中",
   "https://github.com/DeadInternetStudios/100x-engineer-skill": "100x是一个由前Cursor工程师创建的技能，能够将提示转换为正式验证的、可用于生产的代码",
   "https://github.com/Red2076-arch/waifu2x-image-upscaler-windows": "免费的AI图像放大器和照片降噪器，适用于Windows，采用Vulkan GPU加速和ncnn神经网络",
-  "https://github.com/open-goat/pequalnp-proofs": "从公众AI尝试P vs NP（pequalnp.com）中获取Lean 4证明。欢迎提交拉取请求以填补空缺",
-  "https://github.com/clipy-recorder/clipy": "原生AI屏幕录制器。录制屏幕和语音；您分享给的人和AI代理都能理解",
   "https://github.com/sol1560/Captae": "适用于 macOS、Windows 和 Linux 的本地媒体下载器和库，包含浏览器扩展和 AI 助手的 MCP 服务器",
   "https://github.com/agentnativeinc/v2": "使用编码代理创建的视频项目的版本控制",
   "https://github.com/Fanch-hui/agy-lab": "macOS Apple Silicon 和 Windows x64 上的 Antigravity 本地实验隔离器，支持原生第三方 OpenAI 兼容模型，ChatGPT 订阅",
-  "https://github.com/jaredfreellm/FREELLM_INSTALL": "一个 OpenAI 兼容端点支持多个免费 LLM 层级，添加自己的提供者密钥，路由器会为每个请求选择一个健康的模型，并在一个模型故障时自动切换",
   "https://github.com/viante-ai/face-recognition-sdk": "面部识别，面部识别 SDK",
-  "https://github.com/matheusmongarde/garimpo": "Google Maps 到 Pix 的开源探索：在 Maps 中找到企业，生成带有每个企业名称的预览网站，通过 WhatsApp 进行对话，并通过 Pix 收费，Mercado Pa"
+  "https://github.com/matheusmongarde/garimpo": "Google Maps 到 Pix 的开源探索：在 Maps 中找到企业，生成带有每个企业名称的预览网站，通过 WhatsApp 进行对话，并通过 Pix 收费，Mercado Pa",
+  "https://github.com/Root0ne/gguf-radar": "检查LLM模型文件中隐藏的恶意软件和被污染的聊天模板，而无需运行它们，并生成GGUF文件的干净副本",
+  "https://github.com/xuliang2024/video-watermark-remover": "AI视频水印移除器和硬编码字幕移除器：从视频中移除水印，擦除标志和嵌入式字幕，通过视频修复实现批量清理Ti",
+  "https://github.com/brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning": "生物信号引导的强化学习，用于LLM代理：离线器官样神经记录作为政策输入，用于Godot生存游戏，并配对评估",
+  "https://github.com/guanmo-ai/ui-moments": "交互式UI和动画的实践画廊",
+  "https://github.com/AI-FanGe/A-MicroRobot-that-can-Rollerskate": "一款小型桌面机器人，具有LLM基于的交互和强化学习能力，您可以训练它按照您的意愿行事。并且它可以记住您！"
 };
