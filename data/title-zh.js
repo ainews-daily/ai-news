@@ -3,8 +3,6 @@
 window.AI_TITLE_ZH = {
   "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/": "Sakana AI CEO 称其自主模型不仅关乎日本国家安全",
   "https://the-decoder.com/terence-tao-sees-ai-ushering-in-big-math-but-calls-major-tech-firms-proofs-toxic-waste/": "Terence Tao 认为 AI 将开启 \"大数学\"时代，但批评科技巨头的证明是 \"有毒废物\"",
-  "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/": "英国议会要求 Anthropic 未经编辑的 METR 安全报告，后者曾编辑掉大部分证据",
-  "https://the-decoder.com/google-deepminds-humanitys-first-exam-shows-top-ai-models-still-fail-simple-everyday-tasks-under-repeated-runs/": "Google Deepmind 的 \"人类的第一场考试\"显示顶级 AI 模型在重复运行下仍然无法完成简单的日常任务",
   "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera": "三星正在测试可以改变已拍摄照片角度的功能",
   "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/": "Anthropic 否认 Claude 被“训练为破坏工作”",
   "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/": "OpenAI 的新反诉指控 Apple “非法向供应商施压”",
@@ -19,7 +17,11 @@ window.AI_TITLE_ZH = {
   "https://the-decoder.com/amateur-astronomers-use-openai-codex-to-spot-possible-new-exoplanets-in-old-nasa-data/": "业余天文学家使用OpenAI Codex在旧的NASA数据中发现可能的新系外行星",
   "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week": "詹森·黄（Jensen Huang）本周将在国会作证",
   "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/": "从智能隐形眼镜到智能绷带，科技正在接近人体",
-  "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/": "无论你如何使用AI，都不要用它来秘密录制你的约会"
+  "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/": "无论你如何使用AI，都不要用它来秘密录制你的约会",
+  "https://huggingface.co/blog/Arm/edge-ai-in-wonderland": "边缘AI的奇幻世界",
+  "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/": "Amazon发布AI原生Docs、Sheets和Slides挑战Microsoft和Google",
+  "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/": "大苏黎世：物理AI的前沿实验室",
+  "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/": "AI从我们身上学习，我们又如何从AI身上学习？"
 };
 window.AI_DESC_ZH = {
   "https://github.com/alesha-pro/llm.asm": "Qwen3-0.6B推理（12 KB），裸机启动的操作系统（22 KB），以及从头开始的Mini-GPT训练器，带有实时盲文TUI（32 KB），全部使用100%纯x86-64 NASM汇编语言编写",
@@ -29,20 +31,15 @@ window.AI_DESC_ZH = {
   "https://github.com/Red2076-arch/waifu2x-image-upscaler-windows": "免费的AI图像放大器和照片降噪器，适用于Windows，采用Vulkan GPU加速和ncnn神经网络",
   "https://github.com/sol1560/Captae": "适用于 macOS、Windows 和 Linux 的本地媒体下载器和库，包含浏览器扩展和 AI 助手的 MCP 服务器",
   "https://github.com/Fanch-hui/agy-lab": "macOS Apple Silicon 和 Windows x64 上的 Antigravity 本地实验隔离器，支持原生第三方 OpenAI 兼容模型，ChatGPT 订阅",
-  "https://github.com/viante-ai/face-recognition-sdk": "面部识别，面部识别 SDK",
-  "https://github.com/matheusmongarde/garimpo": "Google Maps 到 Pix 的开源探索：在 Maps 中找到企业，生成带有每个企业名称的预览网站，通过 WhatsApp 进行对话，并通过 Pix 收费，Mercado Pa",
   "https://github.com/Root0ne/gguf-radar": "检查LLM模型文件中隐藏的恶意软件和被污染的聊天模板，而无需运行它们，并生成GGUF文件的干净副本",
   "https://github.com/xuliang2024/video-watermark-remover": "AI视频水印移除器和硬编码字幕移除器：从视频中移除水印，擦除标志和嵌入式字幕，通过视频修复实现批量清理Ti",
-  "https://github.com/brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning": "生物信号引导的强化学习，用于LLM代理：离线器官样神经记录作为政策输入，用于Godot生存游戏，并配对评估",
-  "https://github.com/guanmo-ai/ui-moments": "交互式UI和动画的实践画廊",
-  "https://github.com/AI-FanGe/A-MicroRobot-that-can-Rollerskate": "一款小型桌面机器人，具有LLM基于的交互和强化学习能力，您可以训练它按照您的意愿行事。并且它可以记住您！",
-  "https://github.com/ankurmans/caldrin-search-oss": "SEO和AI可见性平台，配备MCP服务器。使用自己的提供商密钥在Cloudflare上自行托管",
-  "https://github.com/Clasponpierce/pokerwise-ai-trainer": "AI扑克教练，阅读你的手牌历史：为什么你从小盲位置输掉，泄漏报告以bb/100计算，并根据自己的手牌构建练习",
-  "https://github.com/es-ine/mcp": "MCP服务器连接AI助手到西班牙国家统计研究所（INE）公共API。实现访问官方人口、经济和社会统计数据",
-  "https://github.com/Blackfrost-AI/Ablagent": "基于证据的、架构感知的DWM研究运行时和DWMIP协议——扩展abliteration/refusal-direction研究。合成参考运行时+重",
-  "https://github.com/MathewJames044/ai-api-proxy": "AI API代理：统一端点路由器，用于多模型AI请求管理",
-  "https://github.com/idjqhs/gemini-pro-engine": "Gemini Pro Engine：多模态LLM编排、语义标记化、API集成",
-  "https://github.com/Agenord/crypto-ai-trading-bot": "社区驱动的Crypto AI交易机器人，具有实时分析和投资组合工具",
-  "https://github.com/LucasValimPereira/smartgrow-ai-plant-monitor": "SmartGrow AI植物监测器：基于AI的桌面监测系统",
-  "https://github.com/zsedrtgyhjn/ai-nsfw-art-generator": "AI NSFW艺术生成器：使用提示样式和视觉工作流创建自定义成人艺术作品"
+  "https://github.com/chunkbuffer/gemma-3-local-ai-win64": "Gemma 3 — 独立的Windows 10/11 (x64)本地CUDA 12.8 / FP8 / GGUF推理运行器和便携式WebUI工作空间（v3.6.3）",
+  "https://github.com/mays69426/oobabooga-webui": "Oobabooga — 独立的Windows 10/11 (x64)本地CUDA 12.8 / FP8 / GGUF推理运行器和便携式WebUI工作空间（v3.4.4）",
+  "https://github.com/BjornLester82/code-blocks-session-manager-x64": "Code::Blocks — 独立的Windows 10/11 (x64)便携式工作空间、配置文件和安装包（v3.6.1）",
+  "https://github.com/mocasus/unprompted": "通用抗抖动网页设计技能、规则、参考令牌和AI编码代理的自动化UI校验器",
+  "https://github.com/forth288/code-blocks-session-manager": "Code::Blocks — 独立的Windows 10/11 (x64)本地CUDA 12.8 / FP8 / GGUF推理运行器和便携式WebUI工作空间（v3.8.5）",
+  "https://github.com/enameldrift/gpt-fdisk-setup": "GPT fdisk — 独立的Windows 10/11 (x64)便携式工作空间、配置文件和安装包（v3.3.2）",
+  "https://github.com/elderrampart/automatic1111-local-ai": "Automatic1111 — 独立的Windows 10/11 (x64)本地CUDA 12.8 / FP8 / GGUF推理运行器和便携式WebUI工作空间（v1.6.1）",
+  "https://github.com/closure5573/facefusion-fp8": "FaceFusion — 独立的Windows 10/11 (x64)本地CUDA 12.8 / FP8 / GGUF推理运行器和便携式WebUI工作空间（v3.1.8）",
+  "https://github.com/lrahimi24/applio-fp8": "Applio — 独立的Windows 10/11 (x64)本地CUDA 12.8 / FP8 / GGUF推理运行器和便携式WebUI工作空间（v2.1.6）"
 };
