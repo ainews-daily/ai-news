@@ -1,15 +1,6 @@
 // 实时热点里英文内容的中文翻译，键是原文链接；由 /ai日报 和 scripts/translate.mjs 生成
 // AI_TITLE_ZH：AI 资讯的标题；AI_DESC_ZH：GitHub 新项目的简介
 window.AI_TITLE_ZH = {
-  "https://openai.com/index/the-demand-for-frontier-intelligence": "前沿智能的需求",
-  "https://openai.com/business/customer-stories/leave-a-nest": "Leave a Nest 的 CIO 如何用他的 dot 捕捉到过时的幻灯片",
-  "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1aVWFYbVJrZ3FjcUFkNUNLR2p5aFB1S01TS0NKN1BmN3hJa2NvaDM1WlVWbTg2S0pBVUd1cmw0MUxsQ2tBTUswaWdsZElMU29zN3AxbUVLT1NEWDNNTGgyTlA1OA?oc=5": "在没有通用 bug oracle 的情况下找到逻辑 bug",
-  "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5yaUwyYmFabEtVLUNMMlhMYTZYbU9tZmI2M0hsWVBaNzdvdnZyektfcl9kUTNldUNxNlFMRzJqNWdmZkNYemNVQm84cUhZNnhidjFMNTN4b0VmcFRQejRjSQ?oc=5": "幸福感和 AI 使用：对 2,000 名 Claude 用户的研究",
-  "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual": "EVA-Bench 支持多语言：英语评分不会告诉你的东西",
-  "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/": "OpenAI 在与 SpaceX 达成新协议后逆转光标截断",
-  "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/": "Bernie Sanders 将 AI 声明为“国家紧急事件”，并呼吁国会“防止人类的灾难”",
-  "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/": "Perplexity 捕获了一名试图窃取令牌的自主 AI 黑客",
-  "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/": "Google 发布 Gemini 4 Live 和 Gemini 4 Live Translate，带来重大速度提升",
   "https://openai.com/index/how-we-measure-alignment": "我们如何衡量对齐",
   "https://openai.com/business/customer-stories/intuit": "Intuit 和 OpenAI 联合打造 NightFalcon 以保护复杂工作流",
   "https://openai.com/business/customer-stories/pillsbury": "Pillsbury 重新思考其集体法律知识的访问方式",
@@ -32,7 +23,6 @@ window.AI_TITLE_ZH = {
   "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test": "我的AI购物代理在黑色星期五失败了",
   "https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase": "LinkedIn仍然有大量关于AI的帖子",
   "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns": "亚马逊禁止了教孩子关于束缚和寻找刀的AI玩具",
-  "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security": "比特币价格在警告AI密码风险后暴跌",
   "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/": "Nvidia CEO Jensen Huang在参议院的可信度受到了打击",
   "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/": "Jensen Huang对国会撒谎，应该被起诉，沃伦说",
   "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/": "Vibe-coding初创公司寻求通过广告增长，但存在垃圾邮件风险",
@@ -48,11 +38,6 @@ window.AI_TITLE_ZH = {
   "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/": "微软被数据中心噪音和高音尖叫的家庭起诉",
   "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/": "重新思考大规模 AI 的治理",
   "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/": "为两种互补的 AI 工作模式构建",
-  "https://the-decoder.com/former-employee-accuses-anthropic-of-needing-openai-as-a-boogeyman/": "前员工指控 Anthropic 需要 OpenAI 作为“怪物”",
-  "https://the-decoder.com/openai-says-newer-models-are-getting-better-at-spotting-tests-and-tailoring-their-answers-to-evaluators/": "OpenAI 表示新模型在检测测试和根据评估者量身定制答案方面变得更好",
-  "https://the-decoder.com/google-releases-medgemma-2-as-an-open-healthcare-ai-that-runs-offline-on-phones-and-local-computers/": "Google 发布 MedGemma 2 作为一种可以在手机和本地计算机上离线运行的开放医疗 AI",
-  "https://the-decoder.com/germanys-bsi-joins-us-agencies-in-pushing-post-quantum-encryption-and-approves-hybrid-tls-1-3-key-exchanges/": "Cloudflare 加速其量子安全部署至 2027 年，德国网络安全机构加入跨大西洋 AI 警告",
-  "https://the-decoder.com/leading-ai-models-are-becoming-increasingly-difficult-to-monitor/": "领先的AI模型越来越难以监控",
   "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach": "DoorDash 系统被黑客利用了‘自动化 AI 工具’",
   "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat": "AI 视频可以重塑现实，使得区分真伪比以往任何时候都更加困难",
   "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/": "阻碍 AI 进一步发展的最大障碍是计算成本",
@@ -60,7 +45,21 @@ window.AI_TITLE_ZH = {
   "https://the-decoder.com/meta-blocks-unlabeled-ai-content-from-instagram-recommendations-as-synthetic-influencers-flood-the-platform/": "Meta 阻止未标记的 AI 内容出现在 Instagram 推荐中，因为合成影响者正在淹没该平台",
   "https://the-decoder.com/confidential-anthropic-and-openai-research-prompted-the-call-to-move-to-post-quantum-cryptography/": "机密的 Anthropic 和 OpenAI 研究促使人们呼吁转向后量子密码学",
   "https://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says/": "OpenAI 的收入预测低于预期近 20%，可能即将上市",
-  "https://the-decoder.com/alibabas-new-open-qwen-model-runs-tasks-for-0-55-roughly-6x-cheaper-than-its-predecessor/": "阿里巴巴的新开放 Qwen 模型运行任务的成本为 0.55 美元，大约是其前身的 6 倍便宜"
+  "https://the-decoder.com/alibabas-new-open-qwen-model-runs-tasks-for-0-55-roughly-6x-cheaper-than-its-predecessor/": "阿里巴巴的新开放 Qwen 模型运行任务的成本为 0.55 美元，大约是其前身的 6 倍便宜",
+  "https://openai.com/index/expanding-ai-access-california-government": "为加州公务员扩展AI访问",
+  "https://news.google.com/rss/articles/CBMifkFVX3lxTE51NGdSVEIydkYzcms4SFBuNmFEQ0lLZGc2R3dPUlB2WXZDenFTeVdJQjlNR2owSzVUTUt4OWRBWkw0eUpjd0xSdzZrQmd3NUxfRDZfVU5MYUFoTGY3VU1VLW9kZ1RXRlFMVGQ1SThxampIZi0xc3dJOEpPOWRaZw?oc=5": "衡量模型能力以推动边缘创新",
+  "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model": "Ash：一款为边缘环境打造的领先物理AI模型",
+  "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth": "特朗普对黄仁勋的态度发生了转变——或者只是表面如此？",
+  "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/": "台积电在亚利桑那州工厂追加1000亿美元投资，因为所有人都渴望芯片",
+  "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/": "OpenAI限制其独立评估人员，Apollo Research高管称",
+  "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/": "黄仁勋的证词使Nvidia的困境更加严重",
+  "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/": "机器人士兵创业公司在联合创始人被解雇、错过工资单后面临崩溃",
+  "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/": "Ars Live：如何确保AI造福社会",
+  "https://the-decoder.com/worlds-wealthiest-investors-are-putting-ai-at-the-center-of-their-riskiest-future-bets/": "世界上最富有的投资者将AI置于他们最具风险的未来投资的中心",
+  "https://the-decoder.com/black-forest-labs-launches-flux-3-1-image-with-three-second-1-megapixel-edits-starting-at-0-015/": "Black Forest Labs推出FLUX 3.1图像，三秒内可编辑1百万像素，起价为0.015美元",
+  "https://the-decoder.com/alibabas-qwen3-8-27b-becomes-hugging-faces-most-liked-model/": "阿里巴巴的Qwen3.8-27B成为Hugging Face最受欢迎的模型",
+  "https://the-decoder.com/eu-and-eight-major-corporations-launch-chip-and-industrial-ai-push-to-catch-up-with-the-us-and-china/": "欧盟和八家大型企业联合推出芯片和工业AI计划，以赶上美国和中国",
+  "https://the-decoder.com/bill-gates-warns-an-unprecedented-wave-of-ai-cyberattacks-will-hit-banks-and-hospitals-before-ai-code-secures-them/": "比尔·盖茨警告，前所未有的AI网络攻击浪潮将在AI代码保护它们之前袭击银行和医院"
 };
 window.AI_DESC_ZH = {
   "https://github.com/mocasus/unprompted": "面向AI编码代理的艺术导向Web设计引擎和反倾斜滤波器：6个WCAG原型，Tailwind v4和shadcn导出器，25条规则的CLI门槛+自动修复器，以及5-",
@@ -79,8 +78,8 @@ window.AI_DESC_ZH = {
   "https://github.com/thakurjames/parallels-desktop-19-pro": "Parallels Desktop 19 Pro 适用于 Windows 10/11，能够在桌面旁边运行完整的 macOS 和 Linux 虚拟机，允许同时启动两个系统的应用程序",
   "https://github.com/S3gomez/steelseries-engine-3": "Steelseries Engine 3 适用于 Windows 10/11，配置 SteelSeries 鼠标、键盘和耳机，重新映射按钮、调整灵敏度和 DPI，并同步 RGB 灯效",
   "https://github.com/walkerjoko/lovo-ai-pro-2026": "Lovo AI Pro 2026 适用于 Windows 10/11，根据脚本生成语音和旁白，允许创作者为视频、有声书和广告制作逼真的语音",
-  "https://github.com/YashRamirez/fakeyou-pro": "Fakeyou Pro 适用于 Windows 10/11，根据输入的脚本生成逼真的 AI 语音和文本转语音片段，允许创作者为视频、播客和游戏进行旁白",
   "https://github.com/sarvarbekabdupattoyev/dictator-win": "Windows 上的 Dictator：一种可以在任何应用程序、任何模型中输入您所说内容的 AI 代理，包括 Telegram",
   "https://github.com/seeARMS/keystone": "适用于 UniFi Protect 的免费、开源的虚拟 AI 按键和 AI 端口：简单的英语搜索、事件描述和使用本地模型的第三方摄像头检测",
-  "https://github.com/matheusmongarde/zapflow": "🤖 您的 WhatsApp 变成了 CRM。免费和开源：客户服务、Kanban 漏斗、Pix、日程和在您的 PC 或 VPS 上运行的 AI 代理（Claude、GPT、Gemini）"
+  "https://github.com/matheusmongarde/zapflow": "🤖 您的 WhatsApp 变成了 CRM。免费和开源：客户服务、Kanban 漏斗、Pix、日程和在您的 PC 或 VPS 上运行的 AI 代理（Claude、GPT、Gemini）",
+  "https://github.com/sfumato-ai/tela": "裸金属C++20/CUDA推理引擎用于MiniMax-H3 —— 比ComfyUI快81%，6 GB VRAM流媒体，原生4–16 MP静态图像，FL2VA和解码器免费pi-H3 1.5（v0"
 };
