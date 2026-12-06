@@ -1,12 +1,7 @@
 // 实时热点里英文内容的中文翻译，键是原文链接；由 /ai日报 和 scripts/translate.mjs 生成
 // AI_TITLE_ZH：AI 资讯的标题；AI_DESC_ZH：GitHub 新项目的简介
 window.AI_TITLE_ZH = {
-  "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach": "DoorDash 系统被黑客利用了‘自动化 AI 工具’",
-  "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat": "AI 视频可以重塑现实，使得区分真伪比以往任何时候都更加困难",
-  "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/": "阻碍 AI 进一步发展的最大障碍是计算成本",
-  "https://openai.com/index/expanding-ai-access-california-government": "为加州公务员扩展AI访问",
   "https://news.google.com/rss/articles/CBMifkFVX3lxTE51NGdSVEIydkYzcms4SFBuNmFEQ0lLZGc2R3dPUlB2WXZDenFTeVdJQjlNR2owSzVUTUt4OWRBWkw0eUpjd0xSdzZrQmd3NUxfRDZfVU5MYUFoTGY3VU1VLW9kZ1RXRlFMVGQ1SThxampIZi0xc3dJOEpPOWRaZw?oc=5": "衡量模型能力以推动边缘创新",
-  "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model": "Ash：一款为边缘环境打造的领先物理AI模型",
   "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth": "特朗普对黄仁勋的态度发生了转变——或者只是表面如此？",
   "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/": "台积电在亚利桑那州工厂追加1000亿美元投资，因为所有人都渴望芯片",
   "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/": "OpenAI限制其独立评估人员，Apollo Research高管称",
@@ -21,20 +16,23 @@ window.AI_TITLE_ZH = {
   "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation": "Odyssey CEO Oliver Cameron 教你如何训练你的机器人",
   "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/": "Jensen Huang 不记得了",
   "https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/": "中国 AI 开发者瞄准 Google 的 Gemini 4 进行蒸馏，Anthropic 和 OpenAI 已锁定其模型",
-  "https://the-decoder.com/doordash-confirms-hackers-used-ai-tools-to-breach-customer-data-across-four-countries/": "Doordash 确认黑客利用 AI 工具泄露四个国家的客户数据",
-  "https://the-decoder.com/youtube-cuts-fully-ai-songs-from-music-subscription-payouts-and-adds-voice-mimicry-detection-for-artists/": "YouTube 从音乐订阅付款中移除 \"完全 AI\" 歌曲，并添加语音模仿检测以保护艺术家",
-  "https://the-decoder.com/rival-ai-labs-anthropic-and-openai-are-working-together-to-figure-out-when-new-models-become-too-powerful-too-fast/": "对手 AI 实验室 Anthropic 和 OpenAI 合作，研究新模型何时变得过于强大",
-  "https://the-decoder.com/minimax-m4-ties-kimi-k3-1-pro-as-the-top-open-chinese-ai-model-while-cutting-task-costs-by-more-than-half/": "Minimax M4 与 Kimi K3.1 Pro 并列为顶级开源中文 AI 模型，同时将任务成本减少了超过一半",
-  "https://the-decoder.com/openai-denies-martin-shkrelis-unsupported-claim-of-a-pbqp-proof-that-could-threaten-rsa-and-bitcoin-encryption/": "OpenAI 否认 Martin Shkreli 的无根据声明：P=BQP 证明可能威胁 RSA 和 Bitcoin 加密",
-  "https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/": "OpenAI 最新的 AI 模型可以在无人干预的情况下破解复杂的模拟网络",
-  "https://the-decoder.com/anthropic-refuses-to-give-the-uk-parliament-an-unredacted-metr-safety-report/": "Anthropic 拒绝向英国议会提供未编辑的 METR 安全报告",
   "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography": "OpenAI和Anthropic发现互联网加密的“弱点”",
   "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/": "OpenAI和Anthropic称新发现的加密漏洞“不会立即构成威胁”",
   "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/": "YouTube称将停止向“完全AI”音轨支付订阅费",
   "https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade/": "OpenAI和Anthropic确认未发布的AI模型发现互联网加密的弱点，促使2027年中期升级",
   "https://the-decoder.com/the-bitter-lesson-lesson-now-applies-to-the-software-that-runs-ai-agents/": "“苦涩教训”现在适用于运行AI代理的软件",
   "https://simonwillison.net/2026/Dec/5/datasette-agent/": "Datasette Agent - 一款用于分析SQLite（Datasette）数据的AI助手（Datasette冒险日4）",
-  "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/": "引用OpenAI和Anthropic的联合声明"
+  "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/": "引用OpenAI和Anthropic的联合声明",
+  "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music": "YouTube 正在取消 AI 音乐的盈利功能",
+  "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party": "布鲁克林艺术空间因举办 Palantir 年度派对而面临反弹",
+  "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/": "Pangram CEO 表示不应假装其 AI 检测器是“万无一失”的",
+  "https://the-decoder.com/why-you-shouldnt-blindly-trust-ai-predictions-from-silicon-valley/": "为什么不应盲目相信来自硅谷的 AI 预测",
+  "https://the-decoder.com/less-news-coverage-pushed-claude-users-to-seek-more-voting-guidance/": "减少新闻报道导致 Claude 用户寻求更多投票指导",
+  "https://the-decoder.com/clay-mathematics-institute-calls-the-riemann-proof-a-moment-of-enormous-historic-significance-but-wont-pay-until-humans-understand-it/": "克莱数学研究所称黎曼证明是一个“具有巨大历史意义的时刻”，但在人类理解它之前不会支付奖金",
+  "https://the-decoder.com/pangrams-own-ceo-says-people-trust-the-ai-detector-more-than-they-should/": "Pangram 的 CEO 表示人们对 AI 检测器的信任超过了应有的程度",
+  "https://the-decoder.com/ai-models-may-be-building-platos-vision-of-one-shared-factual-world/": "AI 模型可能正在构建柏拉图所设想的共享事实世界",
+  "https://the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up/": "如果 OpenAI 模型的证明成立，它可能会结束数学领域超过一个世纪的探索",
+  "https://the-decoder.com/a-fake-mini-internet-built-for-under-20-can-train-ai-research-tools-that-outperform-systems-trained-on-the-live-web/": "一个不到 20 美元的迷你互联网可以训练出性能超过在真实网络上训练的 AI 研究工具"
 };
 window.AI_DESC_ZH = {
   "https://github.com/finiteloop/truss": "Truss是一种为代理编写的软件而设计的编程语言",
@@ -43,7 +41,6 @@ window.AI_DESC_ZH = {
   "https://github.com/sarvarbekabdupattoyev/dictator-win": "Windows 上的 Dictator：一种可以在任何应用程序、任何模型中输入您所说内容的 AI 代理，包括 Telegram",
   "https://github.com/seeARMS/keystone": "适用于 UniFi Protect 的免费、开源的虚拟 AI 按键和 AI 端口：简单的英语搜索、事件描述和使用本地模型的第三方摄像头检测",
   "https://github.com/matheusmongarde/zapflow": "🤖 您的 WhatsApp 变成了 CRM。免费和开源：客户服务、Kanban 漏斗、Pix、日程和在您的 PC 或 VPS 上运行的 AI 代理（Claude、GPT、Gemini）",
-  "https://github.com/rinbayconra1977/mit-institute-free-ai-api": "马萨诸塞理工学院-人工智能研究所。免费AI API：所有顶级模型（Claude、GPT、GLM）通过一个OpenAI兼容端点。永久免费。",
   "https://github.com/okimesem1983/blender-ai-mcp-addon": "Blender的AI助手和MCP服务器：视觉聊天、场景工具、多代理工作流。支持ChatGPT/GPT、Claude、Gemini、Ollama、OpenCode。Blender AI",
   "https://github.com/openai/mcpfs": "MCP文件系统工具",
   "https://github.com/DimitriFourny/vibeOS": "从头开始用Rust构建的arm64操作系统，带有桌面，完全由LLM编写。零依赖，739 KiB内核。",
@@ -54,6 +51,7 @@ window.AI_DESC_ZH = {
   "https://github.com/theNetworkChuck/the-burrow": "一个本地优先的家庭门户和1920x1080厨房墙仪表板，您可以在任何地方运行并使用AI进行定制",
   "https://github.com/xintu1314/screenbench": "多屏UI设计系统和本地MCP视觉工作台，用于Claude Code、Cursor、Codex和Antigravity",
   "https://github.com/suki052/unspoken-heart": "一款用于对话式AI代理的轻量级情感和欲望状态引擎",
-  "https://github.com/pihedy/laravel-cobol": "COBOL框架，用于雄心勃勃的主机应用程序。AI优先，1959年就绪。自信交付，选择性理解",
-  "https://github.com/coytx/gora": "一个整体的AI团队。在一个应用中，在你的服务器上。由亚美尼亚和俄罗斯制作."
+  "https://github.com/coytx/gora": "一个整体的AI团队。在一个应用中，在你的服务器上。由亚美尼亚和俄罗斯制作.",
+  "https://github.com/HKUDS/Game-Anything": "Game-Anything：玩游戏，学习任何东西",
+  "https://github.com/sidharthrajaram/walle": "清理编码代理后的残余。技能 + 本地实用工具，用于可靠地管理构件排放并节省存储空间"
 };
