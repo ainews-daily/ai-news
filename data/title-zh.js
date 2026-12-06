@@ -1,9 +1,6 @@
 // 实时热点里英文内容的中文翻译，键是原文链接；由 /ai日报 和 scripts/translate.mjs 生成
 // AI_TITLE_ZH：AI 资讯的标题；AI_DESC_ZH：GitHub 新项目的简介
 window.AI_TITLE_ZH = {
-  "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5qX0RRaWRJUzB0V2FOd1ltZWtfTUI4eENWTlZLSHBLMVNjZjFPYmx2TjRRUHAyVVRlbng1dF9hb0R4OTlrcE43NkhFQzI1SUdtdnZ2QmpmTXpPWXpi?oc=5": "回顾 2026 年中期选举",
-  "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/": "Nvidia CEO Jensen Huang在参议院的可信度受到了打击",
-  "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/": "Jensen Huang对国会撒谎，应该被起诉，沃伦说",
   "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach": "DoorDash 系统被黑客利用了‘自动化 AI 工具’",
   "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat": "AI 视频可以重塑现实，使得区分真伪比以往任何时候都更加困难",
   "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/": "阻碍 AI 进一步发展的最大障碍是计算成本",
@@ -31,7 +28,6 @@ window.AI_TITLE_ZH = {
   "https://the-decoder.com/openai-denies-martin-shkrelis-unsupported-claim-of-a-pbqp-proof-that-could-threaten-rsa-and-bitcoin-encryption/": "OpenAI 否认 Martin Shkreli 的无根据声明：P=BQP 证明可能威胁 RSA 和 Bitcoin 加密",
   "https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/": "OpenAI 最新的 AI 模型可以在无人干预的情况下破解复杂的模拟网络",
   "https://the-decoder.com/anthropic-refuses-to-give-the-uk-parliament-an-unredacted-metr-safety-report/": "Anthropic 拒绝向英国议会提供未编辑的 METR 安全报告",
-  "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party": "布鲁克林艺术空间因举办Palantir假日派对而面临反弹",
   "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography": "OpenAI和Anthropic发现互联网加密的“弱点”",
   "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/": "OpenAI和Anthropic称新发现的加密漏洞“不会立即构成威胁”",
   "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/": "YouTube称将停止向“完全AI”音轨支付订阅费",
@@ -59,5 +55,5 @@ window.AI_DESC_ZH = {
   "https://github.com/xintu1314/screenbench": "多屏UI设计系统和本地MCP视觉工作台，用于Claude Code、Cursor、Codex和Antigravity",
   "https://github.com/suki052/unspoken-heart": "一款用于对话式AI代理的轻量级情感和欲望状态引擎",
   "https://github.com/pihedy/laravel-cobol": "COBOL框架，用于雄心勃勃的主机应用程序。AI优先，1959年就绪。自信交付，选择性理解",
-  "https://github.com/Spymcconnector/hyperframes-studio-plus": "HyperFrames的社区分支 - 一款开源AI视频编辑器，您可以编写HTML并渲染MP4，附带便携式Studio应用程序，额外的渲染预设"
+  "https://github.com/coytx/gora": "一个整体的AI团队。在一个应用中，在你的服务器上。由亚美尼亚和俄罗斯制作."
 };
