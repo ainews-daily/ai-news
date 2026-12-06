@@ -2,17 +2,8 @@
 // AI_TITLE_ZH：AI 资讯的标题；AI_DESC_ZH：GitHub 新项目的简介
 window.AI_TITLE_ZH = {
   "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5qX0RRaWRJUzB0V2FOd1ltZWtfTUI4eENWTlZLSHBLMVNjZjFPYmx2TjRRUHAyVVRlbng1dF9hb0R4OTlrcE43NkhFQzI1SUdtdnZ2QmpmTXpPWXpi?oc=5": "回顾 2026 年中期选举",
-  "https://huggingface.co/blog/qwen4": "欢迎 Qwen 4：设备上的尖端智能",
-  "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress": "硅谷，这是你的王者吗？",
-  "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors": "关于加密AI末日的传闻不断",
-  "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate": "OpenAI因其气候污染被提出人权投诉",
   "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/": "Nvidia CEO Jensen Huang在参议院的可信度受到了打击",
   "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/": "Jensen Huang对国会撒谎，应该被起诉，沃伦说",
-  "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/": "Vibe-coding初创公司寻求通过广告增长，但存在垃圾邮件风险",
-  "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/": "AI中最重要的指标尚未变红",
-  "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/": "Nvidia CEO Jensen Huang 指责供应链“泄漏”导致芯片走私",
-  "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/": "亚马逊在 AI 玩具教孩子关于刀和性之后加强安全规则",
-  "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/": "微软被数据中心噪音和高音尖叫的家庭起诉",
   "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach": "DoorDash 系统被黑客利用了‘自动化 AI 工具’",
   "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat": "AI 视频可以重塑现实，使得区分真伪比以往任何时候都更加困难",
   "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/": "阻碍 AI 进一步发展的最大障碍是计算成本",
@@ -25,9 +16,6 @@ window.AI_TITLE_ZH = {
   "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/": "黄仁勋的证词使Nvidia的困境更加严重",
   "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/": "机器人士兵创业公司在联合创始人被解雇、错过工资单后面临崩溃",
   "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/": "Ars Live：如何确保AI造福社会",
-  "https://the-decoder.com/worlds-wealthiest-investors-are-putting-ai-at-the-center-of-their-riskiest-future-bets/": "世界上最富有的投资者将AI置于他们最具风险的未来投资的中心",
-  "https://the-decoder.com/black-forest-labs-launches-flux-3-1-image-with-three-second-1-megapixel-edits-starting-at-0-015/": "Black Forest Labs推出FLUX 3.1图像，三秒内可编辑1百万像素，起价为0.015美元",
-  "https://openai.com/business/customer-stories/sierra-internal-ai-codex": "Sierra仅用2天完成3个月的工作，得益于Codex",
   "https://news.google.com/rss/articles/CBMiXEFVX3lxTE96UDFGVngxQ2pGRnRoQWdOZEpfTGNlZmJrYnNNRjYwVy1ROTVCNGxlRFFacG1zUVRoaFppT29vSjlUenpKRkVOb0xRZWVOTEwydU9sbFBKeUZvZzh3?oc=5": "有帮助、诚实、无害的机器人",
   "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/": "Nvidia在新SEC文件中指责自己的高管，黄仁勋调查继续",
   "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/": "OpenAI的年收入据报约为500亿美元",
@@ -42,19 +30,23 @@ window.AI_TITLE_ZH = {
   "https://the-decoder.com/minimax-m4-ties-kimi-k3-1-pro-as-the-top-open-chinese-ai-model-while-cutting-task-costs-by-more-than-half/": "Minimax M4 与 Kimi K3.1 Pro 并列为顶级开源中文 AI 模型，同时将任务成本减少了超过一半",
   "https://the-decoder.com/openai-denies-martin-shkrelis-unsupported-claim-of-a-pbqp-proof-that-could-threaten-rsa-and-bitcoin-encryption/": "OpenAI 否认 Martin Shkreli 的无根据声明：P=BQP 证明可能威胁 RSA 和 Bitcoin 加密",
   "https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/": "OpenAI 最新的 AI 模型可以在无人干预的情况下破解复杂的模拟网络",
-  "https://the-decoder.com/anthropic-refuses-to-give-the-uk-parliament-an-unredacted-metr-safety-report/": "Anthropic 拒绝向英国议会提供未编辑的 METR 安全报告"
+  "https://the-decoder.com/anthropic-refuses-to-give-the-uk-parliament-an-unredacted-metr-safety-report/": "Anthropic 拒绝向英国议会提供未编辑的 METR 安全报告",
+  "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party": "布鲁克林艺术空间因举办Palantir假日派对而面临反弹",
+  "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography": "OpenAI和Anthropic发现互联网加密的“弱点”",
+  "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/": "OpenAI和Anthropic称新发现的加密漏洞“不会立即构成威胁”",
+  "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/": "YouTube称将停止向“完全AI”音轨支付订阅费",
+  "https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade/": "OpenAI和Anthropic确认未发布的AI模型发现互联网加密的弱点，促使2027年中期升级",
+  "https://the-decoder.com/the-bitter-lesson-lesson-now-applies-to-the-software-that-runs-ai-agents/": "“苦涩教训”现在适用于运行AI代理的软件",
+  "https://simonwillison.net/2026/Dec/5/datasette-agent/": "Datasette Agent - 一款用于分析SQLite（Datasette）数据的AI助手（Datasette冒险日4）",
+  "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/": "引用OpenAI和Anthropic的联合声明"
 };
 window.AI_DESC_ZH = {
-  "https://github.com/mocasus/unprompted": "面向AI编码代理的艺术导向Web设计引擎和反倾斜滤波器：6个WCAG原型，Tailwind v4和shadcn导出器，25条规则的CLI门槛+自动修复器，以及5-",
   "https://github.com/finiteloop/truss": "Truss是一种为代理编写的软件而设计的编程语言",
-  "https://github.com/Lilpez/LPZ-Framegen": "在越狱的基础PS5上为GTA VI生成帧：使用MihawkGen + Guard实现30 -> 60 FPS",
   "https://github.com/NebuSec/ArtexPot": "欺骗陷阱反击黑客代理",
   "https://github.com/wrong-nebula/forma": "1.2 MB 纯 Rust 重写的无头 Blender，用于 AI 代理 —— 3D B-rep 建模引擎、CLI 和 MCP 服务器",
-  "https://github.com/JamesDimachkie/make-the-film": "编码代理的代理技能，用于制作短片和动态片段，具有同步的图像和声音，从开放的简报中",
   "https://github.com/sarvarbekabdupattoyev/dictator-win": "Windows 上的 Dictator：一种可以在任何应用程序、任何模型中输入您所说内容的 AI 代理，包括 Telegram",
   "https://github.com/seeARMS/keystone": "适用于 UniFi Protect 的免费、开源的虚拟 AI 按键和 AI 端口：简单的英语搜索、事件描述和使用本地模型的第三方摄像头检测",
   "https://github.com/matheusmongarde/zapflow": "🤖 您的 WhatsApp 变成了 CRM。免费和开源：客户服务、Kanban 漏斗、Pix、日程和在您的 PC 或 VPS 上运行的 AI 代理（Claude、GPT、Gemini）",
-  "https://github.com/sfumato-ai/tela": "裸金属C++20/CUDA推理引擎用于MiniMax-H3 —— 比ComfyUI快81%，6 GB VRAM流媒体，原生4–16 MP静态图像，FL2VA和解码器免费pi-H3 1.5（v0",
   "https://github.com/rinbayconra1977/mit-institute-free-ai-api": "马萨诸塞理工学院-人工智能研究所。免费AI API：所有顶级模型（Claude、GPT、GLM）通过一个OpenAI兼容端点。永久免费。",
   "https://github.com/okimesem1983/blender-ai-mcp-addon": "Blender的AI助手和MCP服务器：视觉聊天、场景工具、多代理工作流。支持ChatGPT/GPT、Claude、Gemini、Ollama、OpenCode。Blender AI",
   "https://github.com/openai/mcpfs": "MCP文件系统工具",
@@ -62,5 +54,10 @@ window.AI_DESC_ZH = {
   "https://github.com/HappyFox001/CleanJepa": "为机器学习研究人员提供的干净、极简、纯PyTorch JEPA和潜在世界模型（LeWM、LpWM、I-JEPA、V-JEPA、DINO-WM）——零框架膨胀。",
   "https://github.com/xikhar/pixelcore": "一个用于制作像素艺术游戏和动画的代理技能",
   "https://github.com/viante-ai/free-face-recognition": "人脸识别，人脸识别 SDK，人脸检测，人脸匹配，人脸属性，开源人脸识别",
-  "https://github.com/ibelick/skills": "使用代理制作东西"
+  "https://github.com/ibelick/skills": "使用代理制作东西",
+  "https://github.com/theNetworkChuck/the-burrow": "一个本地优先的家庭门户和1920x1080厨房墙仪表板，您可以在任何地方运行并使用AI进行定制",
+  "https://github.com/xintu1314/screenbench": "多屏UI设计系统和本地MCP视觉工作台，用于Claude Code、Cursor、Codex和Antigravity",
+  "https://github.com/suki052/unspoken-heart": "一款用于对话式AI代理的轻量级情感和欲望状态引擎",
+  "https://github.com/pihedy/laravel-cobol": "COBOL框架，用于雄心勃勃的主机应用程序。AI优先，1959年就绪。自信交付，选择性理解",
+  "https://github.com/Spymcconnector/hyperframes-studio-plus": "HyperFrames的社区分支 - 一款开源AI视频编辑器，您可以编写HTML并渲染MP4，附带便携式Studio应用程序，额外的渲染预设"
 };
