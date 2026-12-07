@@ -1,17 +1,12 @@
 // 实时热点里英文内容的中文翻译，键是原文链接；由 /ai日报 和 scripts/translate.mjs 生成
 // AI_TITLE_ZH：AI 资讯的标题；AI_DESC_ZH：GitHub 新项目的简介
 window.AI_TITLE_ZH = {
-  "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/": "Nvidia在新SEC文件中指责自己的高管，黄仁勋调查继续",
-  "https://openai.com/index/joint-statement-recent-advances-cryptography": "OpenAI 和 Anthropic 联合声明：近期密码学领域的重大进展",
   "https://news.google.com/rss/articles/CBMia0FVX3lxTE90X09tUXlQQnU2emdNdXcycE5xWHVBTDV3aWdtZ1o2VWcxWTVGSk4tTnphU2ltTVVBZmZWbnlraGdSRTdyelNvTEd0M0ZhelpONmVRaHl3alkxUmpmS3p2WUNYQlB5VGZhVkFB?oc=5": "Anthropic 和 OpenAI 联合声明：近期密码学领域的重大进展",
   "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation": "Odyssey CEO Oliver Cameron 教你如何训练你的机器人",
   "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/": "Jensen Huang 不记得了",
-  "https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/": "中国 AI 开发者瞄准 Google 的 Gemini 4 进行蒸馏，Anthropic 和 OpenAI 已锁定其模型",
   "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography": "OpenAI和Anthropic发现互联网加密的“弱点”",
   "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/": "OpenAI和Anthropic称新发现的加密漏洞“不会立即构成威胁”",
   "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/": "YouTube称将停止向“完全AI”音轨支付订阅费",
-  "https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade/": "OpenAI和Anthropic确认未发布的AI模型发现互联网加密的弱点，促使2027年中期升级",
-  "https://the-decoder.com/the-bitter-lesson-lesson-now-applies-to-the-software-that-runs-ai-agents/": "“苦涩教训”现在适用于运行AI代理的软件",
   "https://simonwillison.net/2026/Dec/5/datasette-agent/": "Datasette Agent - 一款用于分析SQLite（Datasette）数据的AI助手（Datasette冒险日4）",
   "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/": "引用OpenAI和Anthropic的联合声明",
   "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music": "YouTube 正在取消 AI 音乐的盈利功能",
@@ -27,10 +22,16 @@ window.AI_TITLE_ZH = {
   "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store": "苹果可能会为AI代理构建应用商店",
   "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/": "情绪编码初创公司Anything在估值达到1亿美元一年后关闭了其AI应用构建器",
   "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/": "周六夜现场嘲笑了詹森·黄的参议院听证会的‘两党暴打’",
-  "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/": "司法部长托德·布兰奇并不认为英伟达犯了任何罪行"
+  "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/": "司法部长托德·布兰奇并不认为英伟达犯了任何罪行",
+  "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia": "欢迎来到人工智能偏执时代",
+  "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/": "QIZ Security 获 1900 万美元 A 轮融资，承诺在网络焦虑时代提供更好的加密",
+  "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/": "OpenAI 首席科学家：我们必须设定一个停止点",
+  "https://the-decoder.com/g42-ceo-peng-xiao-warns-global-ai-rules-will-arrive-too-late-to-stop-a-major-cybersecurity-or-biotech-incident/": "G42 CEO 彭晓警告全球人工智能规则将来得太晚，无法阻止重大网络安全或生物技术事件",
+  "https://the-decoder.com/investor-marc-ganzi-blasts-germanys-50-percent-renewable-rule-for-data-centers-while-warning-the-us-grid-is-tapped-out/": "投资者 Marc Ganzi 批评德国数据中心 50% 可再生能源规则，同时警告美国电网已经不堪重负",
+  "https://the-decoder.com/us-intelligence-wants-new-limits-on-ai-research-that-could-one-day-help-crack-the-internets-encryption/": "美国情报机构希望对可能有一天帮助破解互联网加密的人工智能研究施加新限制",
+  "https://simonwillison.net/2026/Dec/7/llm-ui-smells/": "LLM UI 臭味和如何避免它们"
 };
 window.AI_DESC_ZH = {
-  "https://github.com/wrong-nebula/forma": "1.2 MB 纯 Rust 重写的无头 Blender，用于 AI 代理 —— 3D B-rep 建模引擎、CLI 和 MCP 服务器",
   "https://github.com/sarvarbekabdupattoyev/dictator-win": "Windows 上的 Dictator：一种可以在任何应用程序、任何模型中输入您所说内容的 AI 代理，包括 Telegram",
   "https://github.com/seeARMS/keystone": "适用于 UniFi Protect 的免费、开源的虚拟 AI 按键和 AI 端口：简单的英语搜索、事件描述和使用本地模型的第三方摄像头检测",
   "https://github.com/matheusmongarde/zapflow": "🤖 您的 WhatsApp 变成了 CRM。免费和开源：客户服务、Kanban 漏斗、Pix、日程和在您的 PC 或 VPS 上运行的 AI 代理（Claude、GPT、Gemini）",
@@ -44,10 +45,9 @@ window.AI_DESC_ZH = {
   "https://github.com/HKUDS/Game-Anything": "Game-Anything：玩游戏，学习任何东西",
   "https://github.com/sidharthrajaram/walle": "清理编码代理后的残余。技能 + 本地实用工具，用于可靠地管理构件排放并节省存储空间",
   "https://github.com/pihedy/laravel-cobol": "COBOL框架，用于雄心勃勃的主机应用。AI优先，1959年就绪。自信地发布。可选地理解。",
-  "https://github.com/nazribenla/jastxmarket": "JASTX市场-由NOKI研究小组开发的AI原生量化交易系统。项目首页：https://jastx.com | 交易门户：https://www.jastxmarket.com/ | Bor",
-  "https://github.com/ForceCarpenterHearth/freellmapi-hub": "FreeLLMAPI的社区分支——每月跨87个免费LLM提供商的10亿令牌，通过一个兼容OpenAI的/v1端点，打包为一个便携式Window",
-  "https://github.com/Spymcconnector/hyperframes-studio-plus": "HyperFrames的社区分支——开源AI视频编辑器，您可以编写HTML并渲染MP4，附带一个便携式Studio应用程序，额外的渲染预设和",
-  "https://github.com/zellige-ai/basinkv": "为llama.cpp、SGLang和vLLM V1提供有界VRAM稀疏KV缓存",
-  "https://github.com/PrivateInverter/ComfyUI": "基于节点的GUI、API和后端，用于扩散模型。构建图像、视频和音频管道，并在Windows上100%本地运行。快速、模块化、",
-  "https://github.com/scarletdonorhovel/kiri-agent-extended": "kiri的扩展社区分支——快速增长的用Rust构建的开源代理，具有额外的提供商支持、内存插件和便携式Windows构建"
+  "https://github.com/wrong-nebula/sculta": "一个 1.2 MB 纯 Rust 重写的无头 Blender，适用于人工智能代理 —— 3D B-rep 建模引擎、CLI 和 MCP 服务器",
+  "https://github.com/EL4CTEO/rust-blender-mcp": "Blender MCP，使用 Rust 实现。工具调用速度提高 20 倍。",
+  "https://github.com/suyash-singh101/fast-dpdfnet": "将 CPU 使用率降低多达 82%-84%（速度提高 5.6-6.4 倍），并将 Ceva-IP/DPDFNet 实时语音增强模型大小降低 67%",
+  "https://github.com/mrnote-ai/MRNote": "除了 Notion、Miro 和 Microsoft Office 之外，还有更多选择。MRNote 是一款下一代人工智能工作空间，集写作、绘图、规划和真实 Word、Excel、PowerPoint 于一体",
+  "https://github.com/d3xvn/pawn": "一个 0.94M 参数的无搜索国际象棋变换器：在 DeepMind 的谜题基准测试中达到 74.6%"
 };
