@@ -1,16 +1,7 @@
 // 实时热点里英文内容的中文翻译，键是原文链接；由 /ai日报 和 scripts/translate.mjs 生成
 // AI_TITLE_ZH：AI 资讯的标题；AI_DESC_ZH：GitHub 新项目的简介
 window.AI_TITLE_ZH = {
-  "https://news.google.com/rss/articles/CBMifkFVX3lxTE51NGdSVEIydkYzcms4SFBuNmFEQ0lLZGc2R3dPUlB2WXZDenFTeVdJQjlNR2owSzVUTUt4OWRBWkw0eUpjd0xSdzZrQmd3NUxfRDZfVU5MYUFoTGY3VU1VLW9kZ1RXRlFMVGQ1SThxampIZi0xc3dJOEpPOWRaZw?oc=5": "衡量模型能力以推动边缘创新",
-  "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth": "特朗普对黄仁勋的态度发生了转变——或者只是表面如此？",
-  "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/": "台积电在亚利桑那州工厂追加1000亿美元投资，因为所有人都渴望芯片",
-  "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/": "OpenAI限制其独立评估人员，Apollo Research高管称",
-  "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/": "黄仁勋的证词使Nvidia的困境更加严重",
-  "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/": "机器人士兵创业公司在联合创始人被解雇、错过工资单后面临崩溃",
-  "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/": "Ars Live：如何确保AI造福社会",
-  "https://news.google.com/rss/articles/CBMiXEFVX3lxTE96UDFGVngxQ2pGRnRoQWdOZEpfTGNlZmJrYnNNRjYwVy1ROTVCNGxlRFFacG1zUVRoaFppT29vSjlUenpKRkVOb0xRZWVOTEwydU9sbFBKeUZvZzh3?oc=5": "有帮助、诚实、无害的机器人",
   "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/": "Nvidia在新SEC文件中指责自己的高管，黄仁勋调查继续",
-  "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/": "OpenAI的年收入据报约为500亿美元",
   "https://openai.com/index/joint-statement-recent-advances-cryptography": "OpenAI 和 Anthropic 联合声明：近期密码学领域的重大进展",
   "https://news.google.com/rss/articles/CBMia0FVX3lxTE90X09tUXlQQnU2emdNdXcycE5xWHVBTDV3aWdtZ1o2VWcxWTVGSk4tTnphU2ltTVVBZmZWbnlraGdSRTdyelNvTEd0M0ZhelpONmVRaHl3alkxUmpmS3p2WUNYQlB5VGZhVkFB?oc=5": "Anthropic 和 OpenAI 联合声明：近期密码学领域的重大进展",
   "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation": "Odyssey CEO Oliver Cameron 教你如何训练你的机器人",
@@ -32,11 +23,13 @@ window.AI_TITLE_ZH = {
   "https://the-decoder.com/pangrams-own-ceo-says-people-trust-the-ai-detector-more-than-they-should/": "Pangram 的 CEO 表示人们对 AI 检测器的信任超过了应有的程度",
   "https://the-decoder.com/ai-models-may-be-building-platos-vision-of-one-shared-factual-world/": "AI 模型可能正在构建柏拉图所设想的共享事实世界",
   "https://the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up/": "如果 OpenAI 模型的证明成立，它可能会结束数学领域超过一个世纪的探索",
-  "https://the-decoder.com/a-fake-mini-internet-built-for-under-20-can-train-ai-research-tools-that-outperform-systems-trained-on-the-live-web/": "一个不到 20 美元的迷你互联网可以训练出性能超过在真实网络上训练的 AI 研究工具"
+  "https://the-decoder.com/a-fake-mini-internet-built-for-under-20-can-train-ai-research-tools-that-outperform-systems-trained-on-the-live-web/": "一个不到 20 美元的迷你互联网可以训练出性能超过在真实网络上训练的 AI 研究工具",
+  "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store": "苹果可能会为AI代理构建应用商店",
+  "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/": "情绪编码初创公司Anything在估值达到1亿美元一年后关闭了其AI应用构建器",
+  "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/": "周六夜现场嘲笑了詹森·黄的参议院听证会的‘两党暴打’",
+  "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/": "司法部长托德·布兰奇并不认为英伟达犯了任何罪行"
 };
 window.AI_DESC_ZH = {
-  "https://github.com/finiteloop/truss": "Truss是一种为代理编写的软件而设计的编程语言",
-  "https://github.com/NebuSec/ArtexPot": "欺骗陷阱反击黑客代理",
   "https://github.com/wrong-nebula/forma": "1.2 MB 纯 Rust 重写的无头 Blender，用于 AI 代理 —— 3D B-rep 建模引擎、CLI 和 MCP 服务器",
   "https://github.com/sarvarbekabdupattoyev/dictator-win": "Windows 上的 Dictator：一种可以在任何应用程序、任何模型中输入您所说内容的 AI 代理，包括 Telegram",
   "https://github.com/seeARMS/keystone": "适用于 UniFi Protect 的免费、开源的虚拟 AI 按键和 AI 端口：简单的英语搜索、事件描述和使用本地模型的第三方摄像头检测",
@@ -44,14 +37,17 @@ window.AI_DESC_ZH = {
   "https://github.com/okimesem1983/blender-ai-mcp-addon": "Blender的AI助手和MCP服务器：视觉聊天、场景工具、多代理工作流。支持ChatGPT/GPT、Claude、Gemini、Ollama、OpenCode。Blender AI",
   "https://github.com/openai/mcpfs": "MCP文件系统工具",
   "https://github.com/DimitriFourny/vibeOS": "从头开始用Rust构建的arm64操作系统，带有桌面，完全由LLM编写。零依赖，739 KiB内核。",
-  "https://github.com/HappyFox001/CleanJepa": "为机器学习研究人员提供的干净、极简、纯PyTorch JEPA和潜在世界模型（LeWM、LpWM、I-JEPA、V-JEPA、DINO-WM）——零框架膨胀。",
   "https://github.com/xikhar/pixelcore": "一个用于制作像素艺术游戏和动画的代理技能",
   "https://github.com/viante-ai/free-face-recognition": "人脸识别，人脸识别 SDK，人脸检测，人脸匹配，人脸属性，开源人脸识别",
-  "https://github.com/ibelick/skills": "使用代理制作东西",
   "https://github.com/theNetworkChuck/the-burrow": "一个本地优先的家庭门户和1920x1080厨房墙仪表板，您可以在任何地方运行并使用AI进行定制",
-  "https://github.com/xintu1314/screenbench": "多屏UI设计系统和本地MCP视觉工作台，用于Claude Code、Cursor、Codex和Antigravity",
-  "https://github.com/suki052/unspoken-heart": "一款用于对话式AI代理的轻量级情感和欲望状态引擎",
   "https://github.com/coytx/gora": "一个整体的AI团队。在一个应用中，在你的服务器上。由亚美尼亚和俄罗斯制作.",
   "https://github.com/HKUDS/Game-Anything": "Game-Anything：玩游戏，学习任何东西",
-  "https://github.com/sidharthrajaram/walle": "清理编码代理后的残余。技能 + 本地实用工具，用于可靠地管理构件排放并节省存储空间"
+  "https://github.com/sidharthrajaram/walle": "清理编码代理后的残余。技能 + 本地实用工具，用于可靠地管理构件排放并节省存储空间",
+  "https://github.com/pihedy/laravel-cobol": "COBOL框架，用于雄心勃勃的主机应用。AI优先，1959年就绪。自信地发布。可选地理解。",
+  "https://github.com/nazribenla/jastxmarket": "JASTX市场-由NOKI研究小组开发的AI原生量化交易系统。项目首页：https://jastx.com | 交易门户：https://www.jastxmarket.com/ | Bor",
+  "https://github.com/ForceCarpenterHearth/freellmapi-hub": "FreeLLMAPI的社区分支——每月跨87个免费LLM提供商的10亿令牌，通过一个兼容OpenAI的/v1端点，打包为一个便携式Window",
+  "https://github.com/Spymcconnector/hyperframes-studio-plus": "HyperFrames的社区分支——开源AI视频编辑器，您可以编写HTML并渲染MP4，附带一个便携式Studio应用程序，额外的渲染预设和",
+  "https://github.com/zellige-ai/basinkv": "为llama.cpp、SGLang和vLLM V1提供有界VRAM稀疏KV缓存",
+  "https://github.com/PrivateInverter/ComfyUI": "基于节点的GUI、API和后端，用于扩散模型。构建图像、视频和音频管道，并在Windows上100%本地运行。快速、模块化、",
+  "https://github.com/scarletdonorhovel/kiri-agent-extended": "kiri的扩展社区分支——快速增长的用Rust构建的开源代理，具有额外的提供商支持、内存插件和便携式Windows构建"
 };
