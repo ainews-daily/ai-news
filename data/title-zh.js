@@ -1,11 +1,10 @@
-// 由 /ai日报 生成：实时热点里英文内容的中文翻译，键是原文链接
+// 实时热点里英文内容的中文翻译，键是原文链接；由 /ai日报 和 scripts/translate.mjs 生成
 // AI_TITLE_ZH：AI 资讯的标题；AI_DESC_ZH：GitHub 新项目的简介
 window.AI_TITLE_ZH = {
   "https://openai.com/index/violence-interventions-in-chatgpt": "OpenAI 与 Moonshot 合作推出早期干预措施，帮助防止暴力相关伤害",
   "https://openai.com/index/mazda-openai-automotive-design-astra": "马自达和 OpenAI 如何使用 Astra 重塑汽车设计",
   "https://openai.com/index/how-much-water-and-electricity-does-ai-use": "AI 消耗了多少水和电？",
   "https://openai.com/index/vulnerability-response-with-ai": "协调应对关键漏洞的扩展响应",
-  "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex": "Perplexity 利用 Codex 和 Daybreak 构建和保护 AI 搜索",
   "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/": "在合格的编码代理中尝试您的 Google AI Ultra 计划",
   "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/": "我们正在共同设计一款为政策制定者提供的 AI 研究助手",
   "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/": "使用我们的最佳图像模型 Nano Banana 3 在搜索中创建和编辑图像",
