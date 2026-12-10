@@ -60,13 +60,14 @@ window.AI_TITLE_ZH = {
   "https://the-decoder.com/unclear-ownership-and-superficial-security-checks-leave-companies-weeks-behind-ai-driven-attackers-sacr-finds/": "不明确的所有权和肤浅的安全检查使公司落后于 AI 驱动的攻击者数周，SACR 发现",
   "https://the-decoder.com/anthropic-bans-cryptanalysis-with-claude-as-its-own-mathematician-claims-breakthroughs-in-number-theory/": "Anthropic 禁止使用 Claude 进行密码分析，因为其数学家声称在数论方面取得了突破",
   "https://the-decoder.com/google-takes-aim-at-photoshop-with-its-new-nano-banana-3-image-model/": "Google 发布新图像模型 Nano Banana 3，瞄准 Photoshop",
-  "https://the-decoder.com/anthropic-tells-companies-to-check-whether-simple-code-will-do-before-building-an-ai-agent/": "Anthropic 告诉公司在构建 AI 代理之前检查是否可以使用简单的代码",
-  "https://the-decoder.com/ai-is-turning-the-search-for-anti-aging-pills-into-a-faster-cheaper-race-though-proof-remains-elusive/": "AI 正在将抗衰老药物的搜索变成一个更快、更便宜的竞赛，尽管证据仍然难以捉摸",
   "https://simonwillison.net/2026/Dec/10/claude-model-4/": "引用 Claude Model 4",
   "https://simonwillison.net/2026/Dec/9/running-local-llms/": "在 Datasette 中运行本地 LLMs（如 Qwen），分析数据并构建自定义应用（冒险日 9）",
   "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/": "Datasette Llama Server Mac 1.1.1a0 发布",
   "https://simonwillison.net/2026/Dec/9/datasette-llama-server/": "Datasette Llama Server 0.1a0 发布",
-  "https://simonwillison.net/2026/Dec/8/anthropic/": "引用 Anthropic"
+  "https://simonwillison.net/2026/Dec/8/anthropic/": "引用 Anthropic",
+  "https://huggingface.co/blog/qvac/transcribepsy2": "QVAC TranscribePsy2：更准确的多语言语音识别，从手机到GPU",
+  "https://the-decoder.com/anthropics-unreleased-internal-model-reasoned-about-how-its-answers-would-change-future-training-updates-before-post-training-even-started/": "Anthropic 的未发布内部模型在发布后训练更新开始前就推理了其答案将如何改变未来训练更新",
+  "https://the-decoder.com/meta-brings-the-foundation-model-approach-behind-modern-ai-to-brain-research/": "Meta 将现代 AI 背后的基础模型方法应用于脑研究"
 };
 window.AI_DESC_ZH = {
   "https://github.com/HKUDS/Game-Anything": "Game-Anything：玩游戏，学习任何东西",
