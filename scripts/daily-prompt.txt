@@ -1,4 +1,4 @@
 请阅读并严格执行 .claude/skills/ai日报/SKILL.md，完成今天的精选日报。
 
-这是 GitHub Actions 上的自动运行，没有人在旁边，不要提问。全程用简体中文。日期用 TZ=Asia/Shanghai date +%F。
+这是新闻专员的每日自动运行，没有人在旁边，不要提问。全程用简体中文。日期用 TZ=Asia/Shanghai date +%F。
 校验通过后直接提交并推送到 main。可靠新闻不足 8 条或校验始终不过时不要提交，在汇报里说明原因。

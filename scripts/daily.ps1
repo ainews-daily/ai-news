@@ -1,4 +1,4 @@
-# Local fallback for /ai日报. The daily schedule is GitHub Actions (.github/workflows/daily.yml), not Windows Task Scheduler.
+# Local fallback for /ai日报. The daily report is written by the news assistant, not by GitHub Actions or Windows Task Scheduler.
 # Usage: powershell -ExecutionPolicy Bypass -File scripts\daily.ps1 [-PromptFile <path>] [-CheckOnly]
 # Output goes to logs\daily-<time>.log (logs\ is git-ignored). Keeps the latest 30 logs.
 # Kept ASCII-only on purpose: Windows PowerShell 5.1 misreads non-ASCII in BOM-less scripts.

@@ -2,7 +2,7 @@
 
 每天看看 AI 圈和国内大厂发生了什么。网站分三块：
 
-- **精选日报**：由 Claude 生成并逐条核实的中文日报，包括 AI 新闻、国内企业动态、Windows 工具推荐、AI 落地观察。
+- **精选日报**：由新闻专员每天生成并逐条核实的中文日报，包括 AI 新闻、国内企业动态、Windows 工具推荐、AI 落地观察。
 - **实时热点**：GitHub Actions 每 3 小时自动抓取一次，来源是国内热榜、国内外 AI 资讯和 GitHub 新项目，再按关注词分组。不经过 AI 处理。
 - **工具库**：往期推荐过的所有工具。
 
@@ -12,18 +12,17 @@
 
 | 做什么 | 怎么做 |
 |---|---|
-| 生成今天的精选日报 | 每天北京时间 8:00 由 GitHub Actions 用 Grok 自动写。打开网站默认就是这一栏 |
+| 生成今天的精选日报 | 每天北京时间 8:00 左右由新闻专员在这台电脑上按 `.claude/skills/ai日报/SKILL.md` 生成并推送。打开网站默认就是这一栏 |
 | 手动抓一次实时热点 | `node scripts/crawl.mjs` |
 | 调整关注词 | 编辑 `config/topics.json` |
 | 增删数据源 | 编辑 `config/sources.json` |
 | 跑测试 | `node --test "scripts/**/*.test.mjs"` |
 | 校验某期日报 | `node scripts/validate.mjs data/2026-10-14.js` |
 | 生成 RSS 和 JSON Feed | `node scripts/build-feed.mjs _site`（发布流程会自动执行） |
-| 检查本机 Claude 登录 | `powershell -NoProfile -ExecutionPolicy Bypass -File scripts/daily.ps1 -CheckOnly` |
 
 订阅地址为 [RSS](https://aifresh.pages.dev/feed.xml) 和 [JSON Feed](https://aifresh.pages.dev/feed.json)，包含最近 10 期日报。网站上的「精选日报」打开最新一期，地址栏带日期可以打开往期。旧文件仍供工具库和设计页汇总使用。
 
-自动日报在 GitHub Actions 上跑（`.github/workflows/daily.yml`），由 Grok 按 `.claude/skills/ai日报/SKILL.md` 写稿，不依赖这台 Windows，也不再用 Claude。仓库 Secrets 里要有 `XAI_API_KEY`，到 [console.x.ai](https://console.x.ai) 创建 API Key 后存进去。本机任务计划里的「AI新鲜事-每日日报」保持禁用。
+精选日报不在 GitHub Actions 上生成，也不需要 `XAI_API_KEY` 或 Claude。它由新闻专员每天在这台电脑的本地仓库里按 `.claude/skills/ai日报/SKILL.md` 写稿、用 `node scripts/validate.mjs` 校验，然后提交并推送到 main；推送后 GitHub Actions 的「抓取热点并发布网站」会把新一期发布到 Cloudflare Pages。本机任务计划里的「AI新鲜事-每日日报」保持禁用。
 
 ## 目录
 
