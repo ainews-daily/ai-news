@@ -3,7 +3,6 @@
 window.AI_TITLE_ZH = {
   "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/": "Ars Live：如何确保AI造福社会",
   "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex": "Perplexity 利用 Codex 和 Daybreak 构建和保护 AI 搜索",
-  "https://openai.com/index/millennium-expands-openai-access": "Millennium 扩大对 OpenAI 模型和专业知识的访问",
   "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/": "使用我们的最佳图像模型 Nano Banana 3 在搜索中创建和编辑图像",
   "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/": "在 Google Analytics 中使用 Ask Advisor 查看 2026 年的成功经验，以规划 2027 年",
   "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/": "Nano Banana 3 为您的图像带来精确的创意控制",
