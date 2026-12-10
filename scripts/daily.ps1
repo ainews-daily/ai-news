@@ -1,4 +1,4 @@
-# Run /ai日报 headlessly with Claude Code. Called by Windows Task Scheduler every morning.
+# Local fallback for /ai日报. The daily schedule is GitHub Actions (.github/workflows/daily.yml), not Windows Task Scheduler.
 # Usage: powershell -ExecutionPolicy Bypass -File scripts\daily.ps1 [-PromptFile <path>] [-CheckOnly]
 # Output goes to logs\daily-<time>.log (logs\ is git-ignored). Keeps the latest 30 logs.
 # Kept ASCII-only on purpose: Windows PowerShell 5.1 misreads non-ASCII in BOM-less scripts.

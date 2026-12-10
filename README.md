@@ -12,18 +12,18 @@
 
 | 做什么 | 怎么做 |
 |---|---|
-| 生成今天的精选日报 | 在本目录打开 Claude Code，输入 `/ai日报`。生成完成后会自动推送，网站随之更新 |
+| 生成今天的精选日报 | 每天北京时间 8:00 由 GitHub Actions 自动运行。也可以在本目录打开 Claude Code，输入 `/ai日报` |
 | 手动抓一次实时热点 | `node scripts/crawl.mjs` |
 | 调整关注词 | 编辑 `config/topics.json` |
 | 增删数据源 | 编辑 `config/sources.json` |
 | 跑测试 | `node --test "scripts/**/*.test.mjs"` |
 | 校验某期日报 | `node scripts/validate.mjs data/2026-10-14.js` |
 | 生成 RSS 和 JSON Feed | `node scripts/build-feed.mjs _site`（发布流程会自动执行） |
-| 检查自动日报登录状态 | `powershell -NoProfile -ExecutionPolicy Bypass -File scripts/daily.ps1 -CheckOnly` |
+| 检查本机 Claude 登录 | `powershell -NoProfile -ExecutionPolicy Bypass -File scripts/daily.ps1 -CheckOnly` |
 
-订阅地址为 [RSS](https://aifresh.pages.dev/feed.xml) 和 [JSON Feed](https://aifresh.pages.dev/feed.json)，包含最近 10 期日报。历史日报菜单仅展示北京时间当月的日报，旧文件仍保留供工具库等功能使用。
+订阅地址为 [RSS](https://aifresh.pages.dev/feed.xml) 和 [JSON Feed](https://aifresh.pages.dev/feed.json)，包含最近 10 期日报。网站上的「精选日报」打开最新一期，地址栏带日期可以打开往期。旧文件仍供工具库和设计页汇总使用。
 
-自动日报在本机通过 Windows 任务计划运行，依赖 Claude Code 登录。日志提示认证失败时，先运行 `claude auth login` 完成登录，再执行上面的登录检查。脚本会从本机 CLI 和 VS Code 扩展中选择较新的版本；检查失败会给出该版本的登录命令。确认登录检查通过后，在任务计划程序中检查“AI新鲜事-每日日报”是否启用。
+自动日报在 GitHub Actions 上跑（`.github/workflows/daily.yml`），不依赖这台 Windows。仓库 Secrets 里要有 `CLAUDE_CODE_OAUTH_TOKEN`：在已登录的机器上执行 `claude setup-token`，把打印出来的令牌存进这个 Secret。令牌走 Claude 订阅，有效期一年。若改用 API 计费，改为只配置 `ANTHROPIC_API_KEY`。本机任务计划里的「AI新鲜事-每日日报」可以保持禁用。
 
 ## 目录
 
