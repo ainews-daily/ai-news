@@ -12,7 +12,7 @@
 
 | 做什么 | 怎么做 |
 |---|---|
-| 生成今天的精选日报 | 每天北京时间 8:00 由 GitHub Actions 自动运行。也可以在本目录打开 Claude Code，输入 `/ai日报` |
+| 生成今天的精选日报 | 每天北京时间 8:00 由 GitHub Actions 用 Grok 自动写。打开网站默认就是这一栏 |
 | 手动抓一次实时热点 | `node scripts/crawl.mjs` |
 | 调整关注词 | 编辑 `config/topics.json` |
 | 增删数据源 | 编辑 `config/sources.json` |
@@ -23,7 +23,7 @@
 
 订阅地址为 [RSS](https://aifresh.pages.dev/feed.xml) 和 [JSON Feed](https://aifresh.pages.dev/feed.json)，包含最近 10 期日报。网站上的「精选日报」打开最新一期，地址栏带日期可以打开往期。旧文件仍供工具库和设计页汇总使用。
 
-自动日报在 GitHub Actions 上跑（`.github/workflows/daily.yml`），不依赖这台 Windows。仓库 Secrets 里要有 `CLAUDE_CODE_OAUTH_TOKEN`：在已登录的机器上执行 `claude setup-token`，把打印出来的令牌存进这个 Secret。令牌走 Claude 订阅，有效期一年。若改用 API 计费，改为只配置 `ANTHROPIC_API_KEY`。本机任务计划里的「AI新鲜事-每日日报」可以保持禁用。
+自动日报在 GitHub Actions 上跑（`.github/workflows/daily.yml`），由 Grok 按 `.claude/skills/ai日报/SKILL.md` 写稿，不依赖这台 Windows，也不再用 Claude。仓库 Secrets 里要有 `XAI_API_KEY`，到 [console.x.ai](https://console.x.ai) 创建 API Key 后存进去。本机任务计划里的「AI新鲜事-每日日报」保持禁用。
 
 ## 目录
 
