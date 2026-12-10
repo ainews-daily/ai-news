@@ -64,7 +64,8 @@ window.AI_TITLE_ZH = {
   "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/": "Nvidia 将 CEO Jensen Huang 的薪水降至 1 美元",
   "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/": "World Mechanics 以 3000 万美元的资金启动，以深入了解为机器人提供动力的 AI",
   "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/": "未封存的文本显示了 Alice Huang 在将 Nvidia 芯片走私到中国中的所谓作用",
-  "https://simonwillison.net/2026/Dec/9/running-local-llms/": "在 Datasette 中运行本地 LLMs（如 Qwen），分析数据并构建自定义应用（冒险日 9）"
+  "https://simonwillison.net/2026/Dec/9/running-local-llms/": "在 Datasette 中运行本地 LLMs（如 Qwen），分析数据并构建自定义应用（冒险日 9）",
+  "https://simonwillison.net/2026/Dec/10/claude-model-4/": "引用 Claude Model 4"
 };
 window.AI_DESC_ZH = {
   "https://github.com/DimitriFourny/vibeOS": "从头开始用Rust构建的arm64操作系统，带有桌面，完全由LLM编写。零依赖，739 KiB内核。",
