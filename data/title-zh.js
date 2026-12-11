@@ -1,4 +1,4 @@
-// 实时热点里英文内容的中文翻译，键是原文链接；由 /ai日报 和 scripts/translate.mjs 生成
+// 由 /ai日报 生成：实时热点里英文内容的中文翻译，键是原文链接
 // AI_TITLE_ZH：AI 资讯的标题；AI_DESC_ZH：GitHub 新项目的简介
 window.AI_TITLE_ZH = {
   "https://openai.com/index/violence-interventions-in-chatgpt": "OpenAI 与 Moonshot 合作推出早期干预措施，帮助防止暴力相关伤害",
@@ -13,6 +13,7 @@ window.AI_TITLE_ZH = {
   "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9JX3JoVm00elE2V2JOd1gwYjBGeVM0cnkyc0E3UmpVZFVkVWhmZ3dQVV85UkZ4dUZVN1ZQMTdHNlJWUWppVTRUcEhTa0k2T1ZqNnFEMWY4OXk3T3l4enk0ZUhCQ2lXTnVl?oc=5": "多代理治理的政治经济学",
   "https://news.google.com/rss/articles/CBMib0FVX3lxTE9UTHN4dlctdGYtYUtXWWU1WlMyUml3Mkl3QWtaY2dhdXhsTlVmTVJpdFJWdDZ3blRNbGpMZ1hWVUs2S3pxSlR0YVBpVW13VGpUZlpvRnhFMmo1R0czelpQMU84QWViN2pMX3lxT3dDOA?oc=5": "预训练数据可能在错位中发挥重要作用",
   "https://news.google.com/rss/articles/CBMifkFVX3lxTE00T3NmSHpsdzdIQzRzQWF5eml0bDAtdU1ETzI2YWluM0thcWE2QWFyUE01cmZablJLQkR0cE5BRmJ1SkFVSjRuMDlsVnhIQXVMZ0gxbkJqOXVpeHZtZno5R2hoZWFGRVJuRnFhRkN2XzMtczZNMXhSU0VtYl80UQ?oc=5": "使用 Claude 在公共望远镜数据中找到新的矮行星候选者",
+  "https://huggingface.co/blog/qvac/transcribepsy2": "QVAC TranscribePsy2：更准确的多语言语音识别，从手机到GPU",
   "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx": "使用小型语言模型和 Lenovo ThinkStation PGX (NVIDIA GB10) 在 24 小时内可以构建什么",
   "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up": "唤醒代理：CUGA 如何监听、执行和报告",
   "https://huggingface.co/blog/recall-eval": "您的代理的内存能找到答案吗？介绍 recall-eval",
@@ -52,6 +53,8 @@ window.AI_TITLE_ZH = {
   "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/": "一份具有里程碑意义的报告预测，到 2030 年，AI 将带来厄运。我们检查了它是否正在按计划进行",
   "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/": "防欺诈作为增长的催化剂",
   "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/": "Pokémon Go 的创造者建立了一个镜像真实世界的 AI 模型",
+  "https://the-decoder.com/anthropics-unreleased-internal-model-reasoned-about-how-its-answers-would-change-future-training-updates-before-post-training-even-started/": "Anthropic 的未发布内部模型在发布后训练更新开始前就推理了其答案将如何改变未来训练更新",
+  "https://the-decoder.com/meta-brings-the-foundation-model-approach-behind-modern-ai-to-brain-research/": "Meta 将现代 AI 背后的基础模型方法应用于脑研究",
   "https://the-decoder.com/openais-chatgpt-text-watermark-is-too-unreliable-for-everyday-use/": "OpenAI 的 ChatGPT 文本水印在日常使用中不可靠",
   "https://the-decoder.com/the-cia-is-reportedly-sharing-top-secret-intelligence-with-private-us-ai-companies-for-the-first-time/": "据报道，中情局首次与美国私营 AI 公司共享最高机密情报",
   "https://the-decoder.com/openai-says-its-internal-models-compute-driven-jump-unlocks-exciting-frontier-capabilities/": "OpenAI 表示，其内部模型的计算驱动跳跃解锁了 \"令人兴奋的边疆能力\"",
@@ -64,10 +67,7 @@ window.AI_TITLE_ZH = {
   "https://simonwillison.net/2026/Dec/9/running-local-llms/": "在 Datasette 中运行本地 LLMs（如 Qwen），分析数据并构建自定义应用（冒险日 9）",
   "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/": "Datasette Llama Server Mac 1.1.1a0 发布",
   "https://simonwillison.net/2026/Dec/9/datasette-llama-server/": "Datasette Llama Server 0.1a0 发布",
-  "https://simonwillison.net/2026/Dec/8/anthropic/": "引用 Anthropic",
-  "https://huggingface.co/blog/qvac/transcribepsy2": "QVAC TranscribePsy2：更准确的多语言语音识别，从手机到GPU",
-  "https://the-decoder.com/anthropics-unreleased-internal-model-reasoned-about-how-its-answers-would-change-future-training-updates-before-post-training-even-started/": "Anthropic 的未发布内部模型在发布后训练更新开始前就推理了其答案将如何改变未来训练更新",
-  "https://the-decoder.com/meta-brings-the-foundation-model-approach-behind-modern-ai-to-brain-research/": "Meta 将现代 AI 背后的基础模型方法应用于脑研究"
+  "https://simonwillison.net/2026/Dec/8/anthropic/": "引用 Anthropic"
 };
 window.AI_DESC_ZH = {
   "https://github.com/HKUDS/Game-Anything": "Game-Anything：玩游戏，学习任何东西",
