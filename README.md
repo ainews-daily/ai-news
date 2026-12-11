@@ -20,7 +20,7 @@
 | 校验某期日报 | `node scripts/validate.mjs data/2026-10-14.js` |
 | 生成 RSS 和 JSON Feed | `node scripts/build-feed.mjs _site`（发布流程会自动执行） |
 
-订阅地址为 [RSS](https://aifresh.pages.dev/feed.xml) 和 [JSON Feed](https://aifresh.pages.dev/feed.json)，包含最近 10 期日报。网站上的「精选日报」打开最新一期，地址栏带日期可以打开往期。旧文件仍供工具库和设计页汇总使用。
+订阅地址为 [RSS](https://aifresh.pages.dev/feed.xml) 和 [JSON Feed](https://aifresh.pages.dev/feed.json)，包含最近 10 期日报。网站上的「精选日报」按北京时间只打开当天这一期：当天已经更新就显示当天的日报，当天还没有新一期就不显示旧日报。地址栏带日期仍可以打开往期。旧文件仍供工具库和设计页汇总使用。
 
 精选日报不在 GitHub Actions 上生成，也不需要 `XAI_API_KEY` 或 Claude。它由新闻专员每天在这台电脑的本地仓库里按 `.claude/skills/ai日报/SKILL.md` 写稿、用 `node scripts/validate.mjs` 校验，然后提交并推送到 main；推送后 GitHub Actions 的「抓取热点并发布网站」会把新一期发布到 Cloudflare Pages。本机任务计划里的「AI新鲜事-每日日报」保持禁用。
 
