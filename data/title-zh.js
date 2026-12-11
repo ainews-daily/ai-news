@@ -78,7 +78,8 @@ window.AI_TITLE_ZH = {
   "https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy/": "英国法院裁定，在版权照片上训练的AI模型本身并不是版权侵犯",
   "https://the-decoder.com/claude-helped-a-researcher-find-a-dwarf-planet-candidate-hiding-in-plain-sight-in-public-data/": "Claude帮助研究人员在公开数据中发现一个隐藏在众目睽睽之下的矮行星候选者",
   "https://the-decoder.com/how-a-swiss-startup-turned-50000-neural-networks-into-training-data-for-a-single-ai-model/": "瑞士初创公司如何将 50,000 个神经网络转化为单个 AI 模型的训练数据",
-  "https://the-decoder.com/ai-image-and-video-startup-black-forest-labs-moves-into-manufacturing-robots-by-acquiring-mimic-robotics/": "AI 图像和视频初创公司 Black Forest Labs 通过收购 mimic robotics 进入机器人制造领域"
+  "https://the-decoder.com/ai-image-and-video-startup-black-forest-labs-moves-into-manufacturing-robots-by-acquiring-mimic-robotics/": "AI 图像和视频初创公司 Black Forest Labs 通过收购 mimic robotics 进入机器人制造领域",
+  "https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/": "微软在 NeurIPS 2026 上塑造 AI 未来：研究与创新"
 };
 window.AI_DESC_ZH = {
   "https://github.com/HKUDS/Game-Anything": "Game-Anything：玩游戏，学习任何东西",
@@ -102,5 +103,5 @@ window.AI_DESC_ZH = {
   "https://github.com/mingzi206-gh/GemBridge": "将云端 AI 客户端（Gemini Web、Claude Web）连接到您的本地仓库，通过 HTTPS。支持本地远程 MCP（/mcp + OAuth 2.1）、本地 MCP Hub、循环回console 和自动",
   "https://github.com/DrCintas/quantum-safe": "代理技能可以将任何代码库迁移到后量子密码学（混合 ML-KEM、ML-DSA、SLH-DSA）而不破坏它。找到弱密码，修复它，验证",
   "https://github.com/sarwarner/dark-social-attribution": "Claude Code 技能重建未标记的（\"暗社交\"）流量、品牌搜索提升和转换峰值来自间接时间序列信号时 UT",
-  "https://github.com/borealisalastor-byte/ai-vision-lab": "Vestra：在浏览器中检测任何照片中的 191 个日常物体。YOLO-World + ONNX Runtime Web"
+  "https://github.com/RitOnchain/awesome-free-ai-apis": "精选的免费 AI API 工厂：89 个验证提供商，458 个免费模型，每月最高 20 万次免费请求"
 };
