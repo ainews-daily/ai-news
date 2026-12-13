@@ -1,35 +1,13 @@
 // 实时热点里英文内容的中文翻译，键是原文链接；由 /ai日报 和 scripts/translate.mjs 生成
 // AI_TITLE_ZH：AI 资讯的标题；AI_DESC_ZH：GitHub 新项目的简介
 window.AI_TITLE_ZH = {
-  "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOdEdsZW1BSXl4bmx1UDQzN3NLUzJMNDN0TElXdkIxUXRIczFSM1daSmhKOGw5U2JxZEZJNW0tM2Vxb2xNd0hPbXAxWTdZLUYzS0VON1p3aUpVUWRHWE0w?oc=5": "更新我们8月风险报告中的对齐和AI R&D风险评估",
   "https://news.google.com/rss/articles/CBMiXEFVX3lxTE96UDFGVngxQ2pGRnRoQWdOZEpfTGNlZmJrYnNNRjYwVy1ROTVCNGxlRFFacG1zUVRoaFppT29vSjlUenpKRkVOb0xRZWVOTEwydU9sbFBKeUZvZzh3?oc=5": "有帮助、诚实、无害的机器人",
-  "https://openai.com/index/introducing-gpt-6-3-astra": "介绍 GPT‑6.3 Astra",
-  "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/": "缓解电网拥堵",
-  "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5xMWIyUWxOU050WjNLeXFEZ1VqMS1sSjVzV3FYdEszRGQ3c2ltMThpbktoVlBCTHVwbFVPWmNEV1lndTVwaGlKOA?oc=5": "深入 Anthropic  - 我们的新播客",
-  "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5nM2lWZGJrSkhNdTh2MlVoc0pFZElGZmpxN2hGY3hqQjFpWGVjdk1pdFViMVhuSFRVeEw4c0E4Um1salBoWG9SS1NJMGdHWUtqWDJ5a2JYZ1JwdE5IUUJLS1Z5Nkk?oc=5": "深入 Anthropic  - 第 1 集",
   "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video": "Google 的 SynthID 检测器现在检查 C2PA 元数据",
-  "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra": "OpenAI 表示 GPT-6.3 Astra 现在原生支持视频和音频",
-  "https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore": "极简手机开始找到方向",
-  "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review": "Meta 的 Muse Charm 太可爱了",
-  "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang": "Elizabeth Warren 正在为人工智能行业磨刀",
-  "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property": "在强烈反对后，Chamberlain 决定不拥有您的数据",
-  "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/": "SpaceX 正在其数据中心周围建造一堵 64 英尺高的墙。它能否解决投诉？",
-  "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/": "受 SpaceX 启发的热泵创业公司获得 3.2 亿美元资金用于冷却数据中心",
-  "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/": "性、毒品和安全许可：将 AI 国有化的麻烦",
-  "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/": "Jensen Huang 在国会又过了一天糟糕的日子",
-  "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/": "AI 代理 Instinct 在 WhatsApp 删除之前推出了自己的应用程序",
-  "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/": "为什么昏暗的软件工厂是未来的方向",
-  "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/": "OpenAI 发布 GPT-6.3 Astra，支持直接音频-视频处理和长达一天的持久模式",
-  "https://the-decoder.com/midjourney-is-back-with-a-major-v9-update-to-its-ai-image-generator/": "Midjourney 回归，带来了其 AI 图像生成器的重大 V9 更新",
-  "https://the-decoder.com/nearly-every-scenario-in-anthropics-new-paper-ends-in-an-ai-explosion-by-2029/": "Anthropic 的新论文中几乎每种情景都以 2029 年的 AI 爆炸告终",
-  "https://the-decoder.com/alibabas-qwen-team-unveils-qwen-svg-an-ai-model-that-generates-images-animation-text-and-sound-as-code/": "阿里巴巴的 Qwen 团队推出了 Qwen-SVG，一种可以生成图像、动画、文本和声音的 AI 模型，所有这些都以代码形式呈现",
   "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9hT1l0cXd3QjZGMmFiTlhwNjBOdUZFSTJFU2YxeEUtZTJobk94LWx2RUd0WS1pSjJxdGFwT3RYOTU0REdaa0Vpank2azlIN3FwUXYxSWVR?oc=5": "- 人工智能公司 Anthropic",
   "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman": "人工智能粉丝电影缺乏低预算前辈的魅力",
   "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/": "Zoox 联合创始人的最新项目是一款变形的送货机器人",
   "https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models/": "Molmo 3 为紧凑的视觉模型带来了开源的 3D 空间理解能力",
   "https://the-decoder.com/openai-google-and-anthropic-rely-on-the-same-small-group-of-data-suppliers-study-finds/": "研究发现 OpenAI、Google 和 Anthropic 都依赖同一小群数据供应商",
-  "https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money/": "现实世界商业测试显示领先的 AI 代理仍然无法盈利",
-  "https://the-decoder.com/openai-reportedly-misses-nearly-all-november-targets-while-still-eyeing-a-2027-ipo/": "据报道 OpenAI几乎错失所有 11 月目标，但仍然计划 2027 年 IPO",
   "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/": "为 Datasette 添加 GraphQL 支持，并使用 Datasette Agent 组装查询（冒险日 11）",
   "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games": "研究人员利用视频游戏破坏了AI网络攻击",
   "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures": "OpenAI的新水和电力数据忽略了大局",
@@ -37,7 +15,16 @@ window.AI_TITLE_ZH = {
   "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/": "前OpenAI和Anthropic安全内部人员转向立法者以限制前雇主",
   "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/": "OpenAI据报道面临着重大收入放缓",
   "https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/": "OpenAI详细介绍了Codex的持久模式，以保持GPT-6.3 Astra在没有重复提示的情况下运行",
-  "https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models/": "英国AI安全监管机构制定了其第一个前沿模型的规则集"
+  "https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models/": "英国AI安全监管机构制定了其第一个前沿模型的规则集",
+  "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/": "Claude 用户最大的需求是 AI 安全",
+  "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/": "互联网上流传的 AI 维京人食物还有更多的含义",
+  "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/": "研究人员发现像俄罗斯方块这样的视频游戏可以阻碍 AI 网络攻击",
+  "https://the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds/": "Anthropic 调查发现人们担心会忘记如何自己思考",
+  "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/": "Nvidia 的 Nanolize 使用 AI代理从头开始重建臃肿的代码库",
+  "https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes/": "GPT-6.3 Astra 在 20 分钟内学会运行机器人微胶片扫描仪",
+  "https://the-decoder.com/messy-open-ended-tasks-might-not-be-the-permanent-wall-for-ai-that-critics-expect/": "混乱、开放式任务可能不是 AI 的永久障碍，正如批评者所期望的",
+  "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/": "数学教授称 OpenAI 的新扩展黎曼假设证明为\"超人 AI 编造的迷幻梦\"",
+  "https://the-decoder.com/how-decades-of-human-management-research-could-guide-the-design-of-ai-agent-teams/": "几十年的人类管理研究如何指导 AI 代理团队的设计"
 };
 window.AI_DESC_ZH = {
   "https://github.com/RitOnchain/awesome-claude-trading": "精选的 Claude 交易资源列表",
@@ -58,8 +45,8 @@ window.AI_DESC_ZH = {
   "https://github.com/Jaksenc/icon-design": "Claude Code、Codex 和 Cursor 的一个图标技能。匹配应用程序的图标或从头开始绘制清晰的自定义图标集",
   "https://github.com/ACE-Music/ACE-Music-V1-Flash": "ACE Music V1 Flash：在您的计算机上将文本转换为完整的歌曲，流媒体播放速度比实际播放速度更快。一个 2B 语言模型，一个 DiT 和一个用于 MLX、Py 的音频解码器",
   "https://github.com/51bodila/awesome-chatgpt-trading": "两个路径在一个仓库中：从零开始学习量化交易，或者使用 AI 交易代理（Vibe-Trading、TradingAgents、OpenAI Agents SDK）和 GPT-6.3 进行交易",
-  "https://github.com/ThinkOffApp/tensorfold-iphone": "TensorFold for iPhone：在 8 GB 的 iPhone 上运行 Qwen4-35B-A3B 的离线语音和文本聊天（预览）。应用程序：AGPL-3.0。TensorFold 引擎：Apache 2.0.",
-  "https://github.com/Jonnyhlkw/muse-xkit": "免费、无需登录的X工具包，用于AI代理：阅读帖子和评论、以5种语言搜索X、跟踪趋势和热门列表。无需API密钥、无需cookies —— 仅使用Python标准库。",
   "https://github.com/ShintoKosei/Opusetta": "LSPosed（API 102）Android设备区域和环境保护模块",
-  "https://github.com/lmdk321321/AI-API-Gateway-Rankings": "全球比较AI API网关的价格和整体价值"
+  "https://github.com/mikutyan4/P-Accept": "校准论文接受概率和顶级 AI 会议（ICLR、NeurIPS、ICML）的定位，实现零样本转移至建筑场馆 —— 盲同行评审",
+  "https://github.com/O2eg/prompt-and-agent-engineering": "提示工程和代理软件开发的实用指南，从编写和评估提示到使用规格、项目说明指导编码代理",
+  "https://github.com/anomalyco/baku": "代理优先的无头 Blender：温暖守护进程、CLI + MCP，使用 JavaScript 的 bpy API（Psychoscript，无 Python）"
 };
