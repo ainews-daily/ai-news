@@ -1,14 +1,7 @@
 // 实时热点里英文内容的中文翻译，键是原文链接；由 /ai日报 和 scripts/translate.mjs 生成
 // AI_TITLE_ZH：AI 资讯的标题；AI_DESC_ZH：GitHub 新项目的简介
 window.AI_TITLE_ZH = {
-  "https://news.google.com/rss/articles/CBMiXEFVX3lxTE96UDFGVngxQ2pGRnRoQWdOZEpfTGNlZmJrYnNNRjYwVy1ROTVCNGxlRFFacG1zUVRoaFppT29vSjlUenpKRkVOb0xRZWVOTEwydU9sbFBKeUZvZzh3?oc=5": "有帮助、诚实、无害的机器人",
-  "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video": "Google 的 SynthID 检测器现在检查 C2PA 元数据",
   "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9hT1l0cXd3QjZGMmFiTlhwNjBOdUZFSTJFU2YxeEUtZTJobk94LWx2RUd0WS1pSjJxdGFwT3RYOTU0REdaa0Vpank2azlIN3FwUXYxSWVR?oc=5": "- 人工智能公司 Anthropic",
-  "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman": "人工智能粉丝电影缺乏低预算前辈的魅力",
-  "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/": "Zoox 联合创始人的最新项目是一款变形的送货机器人",
-  "https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models/": "Molmo 3 为紧凑的视觉模型带来了开源的 3D 空间理解能力",
-  "https://the-decoder.com/openai-google-and-anthropic-rely-on-the-same-small-group-of-data-suppliers-study-finds/": "研究发现 OpenAI、Google 和 Anthropic 都依赖同一小群数据供应商",
-  "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/": "为 Datasette 添加 GraphQL 支持，并使用 Datasette Agent 组装查询（冒险日 11）",
   "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games": "研究人员利用视频游戏破坏了AI网络攻击",
   "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures": "OpenAI的新水和电力数据忽略了大局",
   "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/": "Google可能已经暂停了与数据标注初创公司Mercor的合作",
@@ -24,29 +17,35 @@ window.AI_TITLE_ZH = {
   "https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes/": "GPT-6.3 Astra 在 20 分钟内学会运行机器人微胶片扫描仪",
   "https://the-decoder.com/messy-open-ended-tasks-might-not-be-the-permanent-wall-for-ai-that-critics-expect/": "混乱、开放式任务可能不是 AI 的永久障碍，正如批评者所期望的",
   "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/": "数学教授称 OpenAI 的新扩展黎曼假设证明为\"超人 AI 编造的迷幻梦\"",
-  "https://the-decoder.com/how-decades-of-human-management-research-could-guide-the-design-of-ai-agent-teams/": "几十年的人类管理研究如何指导 AI 代理团队的设计"
+  "https://the-decoder.com/how-decades-of-human-management-research-could-guide-the-design-of-ai-agent-teams/": "几十年的人类管理研究如何指导 AI 代理团队的设计",
+  "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/": "2027年，苹果可能会发布智能眼镜和众多新款iPhone",
+  "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/": "人工智能“秃鹫”吞噬破产公司的残余资产并大餐员工数据",
+  "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/": "医生们每小时可获得500美元的报酬来创建自己的AI克隆",
+  "https://the-decoder.com/video-game-traps-can-delay-autonomous-ai-hackers-though-newer-models-are-already-finding-ways-around-them/": "视频游戏陷阱可以延缓自主AI黑客的进攻，尽管新款模型已经找到绕过的方法",
+  "https://the-decoder.com/what-happened-when-shanghais-ai-industry-grew-too-fast-for-the-party-to-keep-up/": "上海人工智能行业发展过快，党无法跟上：发生了什么",
+  "https://simonwillison.net/2026/Dec/13/shot-scraper-video/": "shot-scraper视频，帮助代理创建工作视频（Datasette 冬季第13天）",
+  "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/": "GPT-6.3 Astra在视频创作和3D建模方面表现出色"
 };
 window.AI_DESC_ZH = {
   "https://github.com/RitOnchain/awesome-claude-trading": "精选的 Claude 交易资源列表",
-  "https://github.com/sai2fast/zword": "为 AI 代理构建的逆向工程引擎。仅需几秒钟即可解编译整个二进制文件；每个答案都由原始字节支持",
-  "https://github.com/liebridunin1973/meshmuse": "Blender 的 AI 助手和 MCP 桥接器：与本地或云模型聊天，构建场景中的对象、材料和灯光，并允许外部 AI 客户端",
-  "https://github.com/shengshu-ai/Vidu-S3": "Vidu S3 的开源存储库：实时交互、编辑和代码驱动的游戏",
   "https://github.com/Misakago/langcore-live2d-studio": "Zero-SDK WebGL2 Live2D Studio 面向 LangCore（47 部分 Nano Banana 3 骨架，Physics3，局部 ARKit 52 隐私面部跟踪，5 种语言桌面和移动 UI + Agent Sk",
   "https://github.com/bunnymarcus/nano-banana-3-api": "🍌👉 Nano Banana 3 API — Python、Node.js 和 cURL 客户端，支持 Gemini Nano Banana 3、Nano Banana Pro 和 Nano Banana 2.1，透明 PNG、图层、SVG、8K",
-  "https://github.com/onuncapca1973/patchmind-free-api-for-blender": "Blender 的免费 AI ，仅编辑您选择的内容：绘制一个区域、选择面或点击一个对象以重新纹理、重新样式、雕刻或交换它。无需 API 密钥",
-  "https://github.com/DominikScholz/walzer": "音频的 three.js：在 live 编辑器中用几行 JavaScript 编写歌曲，然后在任何带有小型 Rust/WASM 引擎的应用中播放。AI 第一，MIT 许可",
   "https://github.com/erkamyaman/sleepytoken": "在你睡眠时使用剩余的 AI 代币，将笔记中的想法转化为项目",
   "https://github.com/51bodila/all-uncensored-ai": "在您的计算机或手机上拥有自己的无审查 AI。一条命令检查您的设备，选择最佳排名模型，安装并在 Ollama 中调整它。免费、离线、",
   "https://github.com/maobao-ai/banana3-25d-parallax": "使用 Nano Banana 3 的本地 RGBA 层分解将一张 2D 图片转化为 60fps 2.5D 视差视频 —— 真实的 3D 深度、自动填充遮挡、零 AI 变形",
   "https://github.com/RitOnchain/awesome-free-ai-apis": "精选的免费 AI API 工厂：89 个验证提供商，458 个免费模型，每月最高 20 万次免费请求",
-  "https://github.com/vovanphuc/HarmoChrono": "48 kHz 实时流媒体语音隔离器（CPU 上 < 9 ms，零 PyTorch，纯 Opset-17 ONNX，WebGPU/WASM）",
   "https://github.com/warpdotdev/open-factory-spec": "Open Factory Spec 是一个开放的、声明式的软件工厂构建规范",
-  "https://github.com/papapitufo/atlas": "Claude Code 插件：以嵌套盒子的形式查看代码库，并查看更改内容",
   "https://github.com/Jaksenc/icon-design": "Claude Code、Codex 和 Cursor 的一个图标技能。匹配应用程序的图标或从头开始绘制清晰的自定义图标集",
   "https://github.com/ACE-Music/ACE-Music-V1-Flash": "ACE Music V1 Flash：在您的计算机上将文本转换为完整的歌曲，流媒体播放速度比实际播放速度更快。一个 2B 语言模型，一个 DiT 和一个用于 MLX、Py 的音频解码器",
   "https://github.com/51bodila/awesome-chatgpt-trading": "两个路径在一个仓库中：从零开始学习量化交易，或者使用 AI 交易代理（Vibe-Trading、TradingAgents、OpenAI Agents SDK）和 GPT-6.3 进行交易",
   "https://github.com/ShintoKosei/Opusetta": "LSPosed（API 102）Android设备区域和环境保护模块",
   "https://github.com/mikutyan4/P-Accept": "校准论文接受概率和顶级 AI 会议（ICLR、NeurIPS、ICML）的定位，实现零样本转移至建筑场馆 —— 盲同行评审",
   "https://github.com/O2eg/prompt-and-agent-engineering": "提示工程和代理软件开发的实用指南，从编写和评估提示到使用规格、项目说明指导编码代理",
-  "https://github.com/anomalyco/baku": "代理优先的无头 Blender：温暖守护进程、CLI + MCP，使用 JavaScript 的 bpy API（Psychoscript，无 Python）"
+  "https://github.com/anomalyco/baku": "代理优先的无头 Blender：温暖守护进程、CLI + MCP，使用 JavaScript 的 bpy API（Psychoscript，无 Python）",
+  "https://github.com/cayden970207/nb3-pixel-character-craft": "开源Nano Banana 3 Agent Skill，用于真像素2D游戏角色精灵：12个工作室风格启动器+100% CC0 2骨骼IK 8向等轴测和4向俯视",
+  "https://github.com/Exploit-Garbage/Plumb": "自主多代理0day漏洞研究系统，用于闭源、自托管软件——真实部署、实时RCE验证和完整推理",
+  "https://github.com/xsser/agx": "将您的反重力和Gemini配额增加两倍——将Gemini Web Agent（4碳深度思考）桥接到反重力子代理、Tailscale HTTPS MCP、Vertex AI SDK和终端TUI",
+  "https://github.com/lmdk321321/AI-API-Gateway-Rankings": "人工智能API网关排名·OpenAI API转售商·Claude API中继·最便宜的OpenAI API网关·Claude API折扣·人工智能API代理排名·GPT API网关工作",
+  "https://github.com/ThinkOffApp/tensorfold-iphone": "TensorFold for iPhone：在8 GB iPhone上运行Qwen4-35B-A3B的离线语音和文本聊天（预览）。应用程序：AGPL-3.0。TensorFold引擎：Apache 2.0。",
+  "https://github.com/Intelfy-Co/virality-skills": "用于制作人们会点击的游戏的代理技能，建立在Intelfy的免费游戏数据API之上。首先：Roblox缩略图和图标来自您领域的顶级游戏"
 };
