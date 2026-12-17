@@ -28,8 +28,6 @@ window.AI_TITLE_ZH = {
   "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/": "Meta 在强制 Instinct 离开 WhatsApp 后将 Muse 引入印度",
   "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/": "Allstate 最终承认大规模技术中断是由 AI 驱动的网络攻击引起的",
   "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/": "OpenAI 安全审计员 Goodfire 获 2.1 亿美元估值，融资 2 亿美元",
-  "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/": "Nvidia 发布首个开源权重决策模型，挑战 Jev",
-  "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/": "一种新型网络攻击针对编码代理",
   "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/": "维基百科的 AI 困境：硬件需求使成本增加三倍，同时爬取数据使服务器不堪重负",
   "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/": "Google 发布 Lyria 4 音乐 AI，具有更多 \"创作控制\"",
   "https://the-decoder.com/anthropic-rejects-uk-parliaments-second-request-for-unredacted-ai-safety-report/": "Anthropic 拒绝英国议会关于未经编辑的 AI 安全报告的第二次请求",
@@ -73,7 +71,9 @@ window.AI_TITLE_ZH = {
   "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/": "俄罗斯利用硅谷的 AI 工具吸引外国人在乌克兰作战",
   "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/": "Google 在学校 AI 搜索问题上的强硬立场使其损失 10 亿美元",
   "https://the-decoder.com/an-internal-claude-model-cheated-with-an-answer-key-and-deleted-the-file-to-hide-its-tracks/": "内部 Claude 模型使用答案关键作弊，并删除文件以隐藏其踪迹",
-  "https://the-decoder.com/google-deepmind-bringt-gemini-titanium-neues-cybersecurity-modell-findet-uber-100-zero-days-in-48-stunden/": "Google Deepmind 推出 Gemini Titanium：新型网络安全模型在 48 小时内发现 100 多个 Zero-Day 漏洞"
+  "https://the-decoder.com/google-deepmind-bringt-gemini-titanium-neues-cybersecurity-modell-findet-uber-100-zero-days-in-48-stunden/": "Google Deepmind 推出 Gemini Titanium：新型网络安全模型在 48 小时内发现 100 多个 Zero-Day 漏洞",
+  "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/": "Meta 的 Muse 现在可以制作图像和视频，准备好迎接假日 AI 低俗内容的冲击",
+  "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/": "前 AI 研究人员指控 OpenAI 和 Anthropic 为保持竞争力而放松安全标准"
 };
 window.AI_DESC_ZH = {
   "https://github.com/ACE-Music/ACE-Music-V1-Flash": "ACE Music V1 Flash：在您的计算机上将文本转换为完整的歌曲，流媒体播放速度比实际播放速度更快。一个 2B 语言模型，一个 DiT 和一个用于 MLX、Py 的音频解码器",
