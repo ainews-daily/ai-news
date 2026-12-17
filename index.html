@@ -196,6 +196,7 @@
   .tabs::-webkit-scrollbar { display: none; }
   .tabs a { flex: none; white-space: nowrap; padding: 6px 16px; border-radius: 9px; text-decoration: none; color: var(--muted); font-size: 14px; font-weight: 600; }
   .tabs a:hover { color: var(--text); }
+  .tabs a[hidden] { display: none; }
   .tabs a[aria-current="true"] { background: var(--surface); color: var(--text); box-shadow: var(--shadow); }
 
   /* 板块标题 */
@@ -407,6 +408,16 @@
   }
 
   // 当天按北京时间算，不看访问者电脑的时区
+  // 精选日报和今日速览二选一：今天已有精选日报时显示精选日报、隐藏今日速览；
+  // 今天还没有精选日报时显示今日速览、隐藏精选日报
+  function todayBriefHidden() {
+    return state.dates.indexOf(beijingToday()) >= 0;
+  }
+
+  function dailyHidden() {
+    return !todayBriefHidden();
+  }
+
   function beijingToday() {
     var parts = new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Shanghai", year: "numeric", month: "2-digit", day: "2-digit" }).formatToParts(new Date());
     var get = function (type) { return parts.filter(function (p) { return p.type === type; })[0].value; };
@@ -547,10 +558,17 @@
       clearTimeout(timer);
       timer = setTimeout(function () { pending = 0; hideHint(); }, 2200);
     }
+    function swipeViews() {
+      return views.filter(function (v) {
+        if (v.hash === "today") return !todayBriefHidden();
+        if (v.hash === "") return !dailyHidden();
+        return true;
+      });
+    }
     function viewIndex() {
       var h = decodeURIComponent(location.hash.slice(1));
-      if (h === "daily" || /^\d{4}-\d{2}-\d{2}$/.test(h)) h = "";
-      var i = views.findIndex(function (v) { return v.hash === h; });
+      if (h === "daily" || /^\d{4}-\d{2}-\d{2}$/.test(h)) h = dailyHidden() ? "today" : "";
+      var i = swipeViews().findIndex(function (v) { return v.hash === h; });
       return i < 0 ? 0 : i;
     }
     function horizontalScroller(node) {
@@ -568,16 +586,17 @@
       openView(hash);
     }
     function onSwipe(delta) {
+      var list = swipeViews();
       var i = viewIndex();
       var n = i + delta;
-      if (n < 0 || n >= views.length) {
+      if (n < 0 || n >= list.length) {
         pending = 0;
         showHint(n < 0 ? "已经是最左边了" : "已经是最右边了", 0);
         return;
       }
-      if (pending === delta) { go(views[n].hash); return; }
+      if (pending === delta) { go(list[n].hash); return; }
       pending = delta;
-      showHint((delta > 0 ? "再向左滑一次，就会换到" : "再向右滑一次，就会换到"), delta, views[n].name);
+      showHint((delta > 0 ? "再向左滑一次，就会换到" : "再向右滑一次，就会换到"), delta, list[n].name);
     }
 
     ok.addEventListener("click", function () { markSeen(); hideHint(); });
@@ -1277,6 +1296,19 @@
   function show() {
     var wanted = decodeURIComponent(location.hash.slice(1));
     if (window.scrollY > 0) window.scrollTo(0, 0);
+    syncTabs();
+    var isDate = /^\d{4}-\d{2}-\d{2}$/.test(wanted);
+    var known = /^(daily|today|hot|tools|nation|local|design)?$/.test(wanted) || isDate;
+    // 今天已有精选日报时，#today 和未知地址都改开精选日报
+    if (todayBriefHidden() && (wanted === "today" || !known)) {
+      history.replaceState(null, "", location.pathname + location.search);
+      wanted = "";
+    }
+    // 今天还没有精选日报时，默认入口（空地址、#daily）和未知地址都改开今日速览；带日期的往期地址照常打开
+    if (dailyHidden() && !isDate && (wanted === "" || wanted === "daily" || !known)) {
+      history.replaceState(null, "", location.pathname + location.search + "#today");
+      wanted = "today";
+    }
     if (wanted === "" || wanted === "daily" || /^\d{4}-\d{2}-\d{2}$/.test(wanted)) {
       setTabs("daily");
       var isDefault = wanted === "" || wanted === "daily";
@@ -1324,11 +1356,17 @@
     showToday();
   }
 
+  function syncTabs() {
+    document.getElementById("tab-today").hidden = todayBriefHidden();
+    document.getElementById("tab-daily").hidden = dailyHidden();
+  }
+
   renderTitle();
   initMobile();
   loadScript("data/manifest.js?t=" + Date.now()).catch(function () {}).then(function () {
     var m = window.AI_DAILY_MANIFEST;
     state.dates = Array.isArray(m) ? m.slice() : [];
+    syncTabs();
     window.addEventListener("hashchange", show);
     show();
   });
