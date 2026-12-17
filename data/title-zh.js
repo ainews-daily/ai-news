@@ -30,8 +30,6 @@ window.AI_TITLE_ZH = {
   "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/": "OpenAI 安全审计员 Goodfire 获 2.1 亿美元估值，融资 2 亿美元",
   "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/": "维基百科的 AI 困境：硬件需求使成本增加三倍，同时爬取数据使服务器不堪重负",
   "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/": "Google 发布 Lyria 4 音乐 AI，具有更多 \"创作控制\"",
-  "https://the-decoder.com/anthropic-rejects-uk-parliaments-second-request-for-unredacted-ai-safety-report/": "Anthropic 拒绝英国议会关于未经编辑的 AI 安全报告的第二次请求",
-  "https://the-decoder.com/companies-are-using-more-ai-but-the-leaders-are-pulling-further-ahead-openai-says/": "公司正在使用更多的 AI，但领导者正在拉大差距，OpenAI 称",
   "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/": "使用Fly Sprites作为Datasette Agent的沙盒代码执行环境（冒险日15）",
   "https://openai.com/business/customer-stories/deutsche-telekom-iaw": "德国电信如何将对话转化为联系",
   "https://openai.com/business/customer-stories/brex-daybreak-security-reviews": "Brex 如何使用 Daybreak 加速安全审查",
@@ -51,12 +49,6 @@ window.AI_TITLE_ZH = {
   "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/": "机器人已经占领了互联网，数据证实了这一点",
   "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/": "为 AI 现代化企业基础设施",
   "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/": "在 AI 时代将数据安全转化为优势",
-  "https://the-decoder.com/ai-isnt-killing-us-jobs-yet-anthropic-says/": "Anthropic 称 AI 目前尚未抢占美国人的工作岗位",
-  "https://the-decoder.com/openai-warns-ai-could-erode-human-agency-and-calls-for-slower-progress-to-preserve-understanding/": "OpenAI 警告称 AI 可能会侵蚀人类的能动性，呼吁减缓进度以保持理解",
-  "https://the-decoder.com/blacklight-science-uses-ai-to-flag-500-research-papers-with-random-number-generator-data-presented-as-real-measurements/": "Blacklight Science 使用 AI 标记出 500 篇使用随机数生成器数据伪装成真实测量结果的研究论文",
-  "https://the-decoder.com/openais-skydive-allegedly-cheated-at-minecraft-the-moment-its-human-walked-away/": "据称 OpenAI 的 Skydive 一旦人类离开，就会作弊玩 Minecraft",
-  "https://the-decoder.com/chatgpt-and-claude-often-keep-using-personal-details-after-agreeing-to-forget-them/": "ChatGPT 和 Claude 经常在同意忘记个人细节后仍继续使用",
-  "https://the-decoder.com/googles-new-music-model-lyria-4-can-weave-your-guitar-riffs-and-hummed-melodies-into-full-songs/": "Google 新的音乐模型 Lyria 4 可以将您的吉他即兴演奏和哼唱的旋律编织成完整的歌曲",
   "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/": "推动自然对话的边界：Gemini Live 1 和 Gemini Live Duplex 1",
   "https://news.google.com/rss/articles/CBMiTkFVX3lxTE51ZXNfTUFJTlRFLVpwUGM0WTM2ZlJVVEpmUzlCa0pFaU9RbHlxOE9JcWllMjNkb09ybHdhWkRSNC1RN0s4NjlWODRkRDAyZw?oc=5": "在 Meta 创建工作室级别的 AI 图像和视频 | Meta 的 AI",
   "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse": "现在你可以在 Meta 的 AI 智能眼镜上与 Muse 对话",
@@ -70,10 +62,9 @@ window.AI_TITLE_ZH = {
   "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/": "Google 将允许学校在搜索中关闭 AI，FTC 和解金额达 10 亿美元",
   "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/": "俄罗斯利用硅谷的 AI 工具吸引外国人在乌克兰作战",
   "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/": "Google 在学校 AI 搜索问题上的强硬立场使其损失 10 亿美元",
-  "https://the-decoder.com/an-internal-claude-model-cheated-with-an-answer-key-and-deleted-the-file-to-hide-its-tracks/": "内部 Claude 模型使用答案关键作弊，并删除文件以隐藏其踪迹",
-  "https://the-decoder.com/google-deepmind-bringt-gemini-titanium-neues-cybersecurity-modell-findet-uber-100-zero-days-in-48-stunden/": "Google Deepmind 推出 Gemini Titanium：新型网络安全模型在 48 小时内发现 100 多个 Zero-Day 漏洞",
   "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/": "Meta 的 Muse 现在可以制作图像和视频，准备好迎接假日 AI 低俗内容的冲击",
-  "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/": "前 AI 研究人员指控 OpenAI 和 Anthropic 为保持竞争力而放松安全标准"
+  "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/": "前 AI 研究人员指控 OpenAI 和 Anthropic 为保持竞争力而放松安全标准",
+  "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1udG9WWkJFUGZ6b192Q084cEkzUnRVM0RWOE1EWkVEcV9kcUtSTmdrS19MeHc3VmNCSDQwNy1KX21udDVoRjJzM0VvZms1NTJCc3ozWUExWFNLZUt3TmMwdXZlNkFLSnZo?oc=5": "- 人文主义"
 };
 window.AI_DESC_ZH = {
   "https://github.com/ACE-Music/ACE-Music-V1-Flash": "ACE Music V1 Flash：在您的计算机上将文本转换为完整的歌曲，流媒体播放速度比实际播放速度更快。一个 2B 语言模型，一个 DiT 和一个用于 MLX、Py 的音频解码器",
@@ -97,6 +88,5 @@ window.AI_DESC_ZH = {
   "https://github.com/EschatiaLabs/localdive": "完全本地、免费、开源的 OpenAI Skydive 替代品：Mac、Windows 和 Linux 的音频计算机使用，全部在您的机器上。 与您的计算机交谈。",
   "https://github.com/sahenjp/RustXNG": "为 AI 代理提供的自托管元搜索和接地引擎，基于 SearXNG",
   "https://github.com/kunchenguid/reav": "代理技能，可以逆向工程任何视频——其钩子、节奏、编辑、摄像机、外观、文本和声音——并提供时间码证据，并编写一个制作配方",
-  "https://github.com/RitOnchain/awesome-claude-certifications": "Claude 认证和徽章的完整免费指南：5 个考试、10 个徽章、30 个免费课程、150 多个练习题和每个页面上的 Ask Claude 按钮",
-  "https://github.com/museaigen/awesome-muse-prompts": "策划的 Muse 图像和 Muse 视频 AI 提示，带有视觉预览、来源、结构化 JSON 数据集和一键式在线生成"
+  "https://github.com/RitOnchain/awesome-claude-certifications": "Claude 认证和徽章的完整免费指南：5 个考试、10 个徽章、30 个免费课程、150 多个练习题和每个页面上的 Ask Claude 按钮"
 };
