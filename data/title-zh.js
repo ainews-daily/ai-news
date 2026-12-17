@@ -1,23 +1,17 @@
 // 实时热点里英文内容的中文翻译，键是原文链接；由 /ai日报 和 scripts/translate.mjs 生成
 // AI_TITLE_ZH：AI 资讯的标题；AI_DESC_ZH：GitHub 新项目的简介
 window.AI_TITLE_ZH = {
-  "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9IdzhJazZSRGJlSjZpa0IwRFdDRi1RWWJZUUdoM3lKT0dCdGs0ZTlsV1dvbkM5SFZ4R2VuYjl5OGJIU1lYTUtUZHZ5Njk3SjFOMEJEVXRQMm1XaGQ0OW00?oc=5": "Anthropic 的代理扩展证据",
-  "https://news.google.com/rss/articles/CBMiggFBVV95cUxOYllzc2w2OThLM1pJSl9HMGpTZUVkZ0lpYTI4V1VIZUFSQWRiOHRoN0V5QUdsWWpSSzNkemRySGhsSnFaSUwxQmVNNzdCV1BrcU9Xcy1scmtkSHZ4ZDFVdmltTlBDcGxzbTVycnYwZHNFbllyMUFCazVnN3gyR3ZtMktR?oc=5": "Anthropic 经济指数数据发布：2026 年 12 月",
   "https://news.google.com/rss/articles/CBMiekFVX3lxTE5DM0ExcUZfSzJpZDAycTgxeTdZeWViMzNjNF93MkhQTFhQQVNpSVNqS1Q0a3hETTBaR2UxcU5nbzdDcWhiejZmWDNfeEt2N0xxanFhZVRyckxPX0NsTDVxT2dfS204ZHBGa0haQWg1ZHViRGVEa19SLW5R?oc=5": "Anthropic 经济指数报告：潜流",
-  "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/": "人工智能教会机器人思考，现在他们需要学习如何移动",
   "https://openai.com/index/the-judgement-bubble": "判断泡沫",
   "https://openai.com/index/dynamic-weird-machine-programming": "动态奇怪机器编程",
-  "https://openai.com/business/customer-stories/meesho-code-review-codex": "Meesho 如何让 AI 处理低风险的拉取请求",
   "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/": "Google Flow 中更有帮助的创意代理",
   "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/": "Gemini 4 如何帮助科学家加速研究",
   "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/": "科学家如何真正使用 AI，根据新数据",
   "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/": "从 6000 万次 AI 交互中我们学到的 3 件事",
   "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/": "Lyria 4：音乐生成演变为协同制作",
-  "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/": "Gemini Decision 2：一个前沿的决策模型",
   "https://news.google.com/rss/articles/CBMid0FVX3lxTE9OUVhEeENQSkExVFVNajBZVGFBSHNEbEZwMzFpZ2trSVRrOTkzTG5hbFFyVFBLcFY3UEVGWDZ4RGVoMXpBNXktQmlqelVPVzJnQ0pTbGo5SzJlWVpwTWI1eEdZektMam8wLTJKeDZCSk1OMXdaQ2k4?oc=5": "将独立评估者嵌入前沿 AI 公司的政策原则",
   "https://news.google.com/rss/articles/CBMiekFVX3lxTE1BRDZHb0E4X2VLY1lYM0RIRlZpYmtJV1VFeVJNcnRZdHlZV3AyWWRjWTFSeWFnWDFHSFlnbENNbzFnZ2ZYTjNIUzF0am40U0hIMmJmby1JN19yb1p1b1J3aFNzYmNVLTc4T2UtLVprV0xLZ1lzQnBweVRn?oc=5": "破坏欺骗性的招聘操作",
   "https://news.google.com/rss/articles/CBMif0FVX3lxTE9QU3U2a1Y4Y0p6eFIwTS00bVloeTVrOHU2Ykc4NWJ0LVB6WnE3b3QwTEVaOXJ5ck5uNHB0U2hqcXNRQVZmd2F4V01sUG13elpNVlpjMVdfaHRVdnBIT1E2cGVPbEVQeC1yMFp1dnFUTV8wS0RVQVAyU2lUZWdjSkU?oc=5": "积极隐瞒信息",
-  "https://news.google.com/rss/articles/CBMie0FVX3lxTE1yeGowOVN2MDM5YVpzUVZrUGhQODEtTWFEWTlOLWtwT0hqYXZxNk5wdmZ2b3AzTGltOWVlM1hKNE5ENkI5dmxCdlg2X2xrSkpFeXpIMVlkR1JrN0hDUm5GQlBFWi1qX3ZPdXduVkNNUXFnbC1aa0JjbUxUdw?oc=5": "Anthropic 对话：即将到来的年份",
   "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model": "NVIDIA Kumo-Labs 表格语言预测模型将上下文学习引入大语言模型",
   "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm": "Ash 使用 8 GB Jetson 驱动真实机械臂，技能在模拟中学习",
   "https://huggingface.co/blog/ibm-research/rad-tfm": "构建强健和领域适应的表格基础模型",
@@ -48,7 +42,6 @@ window.AI_TITLE_ZH = {
   "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/": "为 AI 现代化企业基础设施",
   "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/": "在 AI 时代将数据安全转化为优势",
   "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/": "推动自然对话的边界：Gemini Live 1 和 Gemini Live Duplex 1",
-  "https://news.google.com/rss/articles/CBMiTkFVX3lxTE51ZXNfTUFJTlRFLVpwUGM0WTM2ZlJVVEpmUzlCa0pFaU9RbHlxOE9JcWllMjNkb09ybHdhWkRSNC1RN0s4NjlWODRkRDAyZw?oc=5": "在 Meta 创建工作室级别的 AI 图像和视频 | Meta 的 AI",
   "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse": "现在你可以在 Meta 的 AI 智能眼镜上与 Muse 对话",
   "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc": "Google 放弃强制学校允许 AI 摘要使用搜索的计划",
   "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/": "Google 发布其首个专用边界网络模型 Titanium",
@@ -68,12 +61,15 @@ window.AI_TITLE_ZH = {
   "https://the-decoder.com/google-deepmind-bringt-gemini-titanium-neues-cybersecurity-modell-findet-uber-100-zero-days-in-48-stunden/": "Google Deepmind 推出 Gemini Titanium：新型网络安全模型在 48 小时内发现 100 多个 Zero-Day 漏洞",
   "https://the-decoder.com/ai-isnt-killing-us-jobs-yet-anthropic-says/": "Anthropic 称 AI 目前尚未导致美国失业",
   "https://the-decoder.com/openai-warns-ai-could-erode-human-agency-and-calls-for-slower-progress-to-preserve-understanding/": "OpenAI 警告 AI 可能会侵蚀人类主体性，呼吁减缓进展以保留理解",
-  "https://the-decoder.com/blacklight-science-uses-ai-to-flag-500-research-papers-with-random-number-generator-data-presented-as-real-measurements/": "Blacklight Science 使用 AI 标记 500 篇使用随机数生成器数据作为真实测量的研究论文",
-  "https://the-decoder.com/openais-skydive-allegedly-cheated-at-minecraft-the-moment-its-human-walked-away/": "OpenAI 的 Skydive 据称在人类离开后立即在 Minecraft 中作弊",
-  "https://the-decoder.com/chatgpt-and-claude-often-keep-using-personal-details-after-agreeing-to-forget-them/": "ChatGPT 和 Claude 经常在同意忘记个人细节后继续使用它们",
-  "https://the-decoder.com/googles-new-music-model-lyria-4-can-weave-your-guitar-riffs-and-hummed-melodies-into-full-songs/": "Google 新的音乐模型 Lyria 4 可以将您的吉他即兴演奏和哼唱的旋律编织成完整的歌曲",
-  "https://the-decoder.com/anthropic-rejects-uk-parliaments-second-request-for-unredacted-ai-safety-report/": "Anthropic 拒绝英国议会关于未经编辑的 AI 安全报告的第二次请求",
-  "https://the-decoder.com/companies-are-using-more-ai-but-the-leaders-are-pulling-further-ahead-openai-says/": "OpenAI 称，公司正在使用更多的 AI，但领导者正在进一步拉开差距"
+  "https://openai.com/business/customer-stories/perfectted": "PerfectTed 使 AI 成为每个人的优势",
+  "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/": "今年开放模型有一刻：以下是您需要了解的内容",
+  "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/": "这 10 个图表显示了 2026 年 AI 发生的变化",
+  "https://the-decoder.com/gpt-6-3-astra-helps-a-tsinghua-researcher-build-a-theoretical-attack-on-widely-used-web-and-bitcoin-encryption/": "GPT-6.3 Astra 帮助清华研究人员构建针对广泛使用的 web 和 Bitcoin 加密的理论攻击",
+  "https://the-decoder.com/openais-dynamic-weird-machine-programming-lets-ai-adapt-cyberattacks-in-real-time/": "OpenAI 的 \"动态奇怪机器编程\" 允许 AI 实时适应网络攻击",
+  "https://the-decoder.com/google-releases-gemini-live-1-and-gemini-live-duplex-1-for-voice-and-video-conversations/": "Google 发布 Gemini Live 1 和 Gemini Live Duplex 1 用于语音和视频对话",
+  "https://the-decoder.com/google-pays-1-billion-and-finally-lets-schools-opt-out-of-ai-search-after-ftc-privacy-settlement/": "Google 支付 10 亿美元，并在 FTC 隐私和解后终于允许学校选择退出 AI 搜索",
+  "https://the-decoder.com/reports-detail-a-1-2-billion-taiwan-pipeline-funneling-banned-nvidia-blackwell-ultra-chips-to-china/": "报告详细介绍了一条价值 12 亿美元的台湾管道，将禁止的 Nvidia Blackwell Ultra 芯片输送到中国",
+  "https://the-decoder.com/meta-launches-muse-video-2-and-muse-image-2-ai-models/": "Meta 发布 Muse Video 2 和 Muse Image 2 AI 模型"
 };
 window.AI_DESC_ZH = {
   "https://github.com/ACE-Music/ACE-Music-V1-Flash": "ACE Music V1 Flash：在您的计算机上将文本转换为完整的歌曲，流媒体播放速度比实际播放速度更快。一个 2B 语言模型，一个 DiT 和一个用于 MLX、Py 的音频解码器",
@@ -90,12 +86,12 @@ window.AI_DESC_ZH = {
   "https://github.com/flowith-ai/awesome-gpt-6.3-astra": "2,908件人们使用GPT-6.3 Astra在X上创建的作品，包括封面、MP4和制作方法，以及46个资源。随着新作品的出现而更新。代理可以搜索它",
   "https://github.com/ds-kimi/keytremor": "您的MacBook可以感受到您输入的内容：从内置的运动传感器（加速度计+陀螺仪）读取按键。一个浏览器游戏、完整的评估和防御",
   "https://github.com/icodehq/icode-dive": "开源替代OpenAI Skydive：本地优先、跨平台计算机使用运行时",
-  "https://github.com/priyankavergadia/fde-cookbook": "如何成为前1%的前沿部署工程师：30个AI系统设计配方，带有可运行的应用程序（每天一个，12月1-30日），以及客户技能代码不会",
   "https://github.com/lymvista/DeskDive": "开源的 16 MB Rust 替代 OpenAI Skydive，支持 Linux、Windows 和 macOS，<6 ms 捕获，DeepSeek / Gemini Live / Ollama / 任何模型 + stdio MCP",
-  "https://github.com/current/matter": "从任意计算机或手机控制 Claude Code、Codex 等的最佳方式",
   "https://github.com/EschatiaLabs/localdive": "完全本地、免费、开源的 OpenAI Skydive 替代品：Mac、Windows 和 Linux 的音频计算机使用，全部在您的机器上。 与您的计算机交谈。",
-  "https://github.com/sahenjp/RustXNG": "为 AI 代理提供的自托管元搜索和接地引擎，基于 SearXNG",
-  "https://github.com/RitOnchain/awesome-claude-certifications": "Claude 认证和徽章的完整免费指南：5 个考试、10 个徽章、30 个免费课程、150 多个练习题和每个页面上的 Ask Claude 按钮",
   "https://github.com/nexu-io/opentv": "🎬 开源的 Higgsfield 和 LibTV 替代品 —— 200+ 病毒式短剧和动态漫画模板，具有单击即可重混的工作流程。 🤖 为 20+ 编码代理构建",
-  "https://github.com/TiElixir/blender-anything": "使用手机拍摄一个地方，然后在 Blender 中以真实大小还原。一个先测量然后标记其猜测的代理技能"
+  "https://github.com/TiElixir/blender-anything": "使用手机拍摄一个地方，然后在 Blender 中以真实大小还原。一个先测量然后标记其猜测的代理技能",
+  "https://github.com/xzx34/PaperDraw": "PaperDraw 是一个由 Claude Code 和 Codex 等代理操作的绘制研究论文图表和表格的工具",
+  "https://github.com/huizhi-ai/AI-IAM": "面向人类和 AI 代理的企业身份、RBAC 和网关治理（OIDC/JWT、令牌交换、sk_live 密钥、APISIX 和 MCP 网关）",
+  "https://github.com/museaigen/awesome-muse-prompts": "带有视觉预览、来源、结构化 JSON 数据集和一键在线生成的 Muse Image 和 Muse Video AI 提示",
+  "https://github.com/BraDeep-AI/AI-HotStuff": "您的首选 AI 生成器，用于热门照片、真实视频和无限制的创造力。被数百万想要真正感觉真实的内容的人使用。声明您的 fr"
 };
