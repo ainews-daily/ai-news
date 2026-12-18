@@ -1,11 +1,6 @@
 // 实时热点里英文内容的中文翻译，键是原文链接；由 /ai日报 和 scripts/translate.mjs 生成
 // AI_TITLE_ZH：AI 资讯的标题；AI_DESC_ZH：GitHub 新项目的简介
 window.AI_TITLE_ZH = {
-  "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/": "推动自然对话的边界：Gemini Live 1 和 Gemini Live Duplex 1",
-  "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse": "现在你可以在 Meta 的 AI 智能眼镜上与 Muse 对话",
-  "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc": "Google 放弃强制学校允许 AI 摘要使用搜索的计划",
-  "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/": "俄罗斯利用硅谷的 AI 工具吸引外国人在乌克兰作战",
-  "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/": "Google 在学校 AI 搜索问题上的强硬立场使其损失 10 亿美元",
   "https://openai.com/business/customer-stories/perfectted": "PerfectTed 使 AI 成为每个人的优势",
   "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/": "今年开放模型有一刻：以下是您需要了解的内容",
   "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/": "这 10 个图表显示了 2026 年 AI 发生的变化",
@@ -30,7 +25,6 @@ window.AI_TITLE_ZH = {
   "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/": "Claude现在允许你通过语音触发任务和撰写电子邮件",
   "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/": "Nvidia的董事会被要求明年公开就芯片走私作证",
   "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/": "Pocket表示已售出60万台设备，同时准备推出工作自动化代理",
-  "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/": "Frontier实验室没有开放AI聊天机器人进行用户安全测试",
   "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/": "LG宣布为2027款监视器发布\"AI助手\"软件",
   "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing": "国会发现一个比Jensen Huang更让他们愤怒的人",
   "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/": "Grok被诉向一个赌掉积蓄的男人提供自杀建议",
@@ -60,10 +54,7 @@ window.AI_TITLE_ZH = {
   "https://the-decoder.com/metas-new-voice-model-keeps-talking-while-a-text-model-does-the-heavy-lifting/": "Meta 的新语音模型让文本模型承担重任",
   "https://the-decoder.com/perplexity-wades-into-the-ai-coding-wars-with-model-agnostic-agents/": "Perplexity 推出与模型无关的代理，加入 AI 编码战争",
   "https://the-decoder.com/nous-research-launches-hermes-mobile-for-iphone-and-android-but-app-store-subscribers-pay-about-50-percent-more/": "Nous Research 发布 Hermes Mobile，适用于 iPhone 和 Android，但应用商店订阅者需要支付约 50% 更多的费用",
-  "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/": "Google 将从 2027 年 1 月开始禁止 AI 代理访问其广告平台",
-  "https://the-decoder.com/claudes-new-quick-write-feature-lets-you-dictate-into-almost-any-desktop-app/": "Claude 的新 Quick Write 功能允许用户在几乎任何桌面应用中进行语音输入",
-  "https://the-decoder.com/suspected-ai-powered-cyberattacks-continue-to-hit-the-private-sector-and-us-government/": "疑似 AI 驱动的网络攻击继续袭击私营部门和美国政府",
-  "https://the-decoder.com/anthropic-publishes-hundreds-of-ai-generated-biology-hypotheses/": "Anthropic 发布数百个 AI 生成的生物学假设"
+  "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/": "Google 将从 2027 年 1 月开始禁止 AI 代理访问其广告平台"
 };
 window.AI_DESC_ZH = {
   "https://github.com/cayden970207/nb3-pixel-character-craft": "开源Nano Banana 3 Agent Skill，用于真像素2D游戏角色精灵：12个工作室风格启动器+100% CC0 2骨骼IK 8向等轴测和4向俯视",
@@ -83,8 +74,6 @@ window.AI_DESC_ZH = {
   "https://github.com/jd-opensource/AnyDive": "Joy Future Academy提出了一种统一的Anything-Use Agent（AUA）框架，用于实时、可中断的语音控制计算机、手机和机器人",
   "https://github.com/51bodila/101-percent-of-astra-6.3": "解锁GPT-6.3 Astra的101%，按照OpenAI工程师的推荐设置。完整的AGENTS.md，仅需一次安装",
   "https://github.com/A7s-AI/a7s-builder": "基于愿景的编码，用于生产级产品——Agent本地全栈构建器，适用于Cloudflare Workers、D1、R2、支付和A7s Analytics。（MIT）",
-  "https://github.com/kesnsandi/Uncensored-AI-Image-Video-Generator": "面向成年人的无审查 AI 图像和视频生成器（18+）。在聊天中设计一个真实或动漫角色，然后获取他们的照片和短视频。无 GP",
-  "https://github.com/jasersandi/AI-Girlfriend-Photo-Video-Generator": "AI 女友照片和视频生成器：创建自己的 AI 女友或男友，聊天，并要求定制照片和短视频。真实或动漫，未经审查",
   "https://github.com/web-casa/divemakeup": "开源的 ~30 MB Go 替代 OpenAI Skydive，适用于 macOS 14+、Windows 和 Linux —— 实时语音、点击式屏幕注释、默认只读、自带",
   "https://github.com/stefaniaeth2/uncensored-ai-photo-video-generator": "免费生成图像和视频的最佳AI。逼真效果，快速生成，数百万用户每天使用：https://aicompanionsdesk.com"
 };
