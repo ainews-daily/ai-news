@@ -1,9 +1,7 @@
 // 实时热点里英文内容的中文翻译，键是原文链接；由 /ai日报 和 scripts/translate.mjs 生成
 // AI_TITLE_ZH：AI 资讯的标题；AI_DESC_ZH：GitHub 新项目的简介
 window.AI_TITLE_ZH = {
-  "https://news.google.com/rss/articles/CBMid0FVX3lxTE9OUVhEeENQSkExVFVNajBZVGFBSHNEbEZwMzFpZ2trSVRrOTkzTG5hbFFyVFBLcFY3UEVGWDZ4RGVoMXpBNXktQmlqelVPVzJnQ0pTbGo5SzJlWVpwTWI1eEdZektMam8wLTJKeDZCSk1OMXdaQ2k4?oc=5": "将独立评估者嵌入前沿 AI 公司的政策原则",
   "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/": "以 Gemini Titanium 推进网络安全防御",
-  "https://news.google.com/rss/articles/CBMiakFVX3lxTE5oc3pzQ3E5OFBwaUl2bXZPUGVmY0szMVc0Zk41c3ZxOWFULWoxY0FuZTJPZ1JINGVxYnh4c0lrOWd1LVdib0JPdEdSaHMyelR1dGhia0psYy1aRmJBY0FvSksycS1zUlBUUUE?oc=5": "Arm 推进模型硬件标准",
   "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security": "Hugging Face 备忘录系列",
   "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview": "OpenAI 认为 AI 代理需要变得更简单",
   "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai": "Photoshop 和 Lightroom 将允许您禁用生成式 AI",
@@ -17,19 +15,14 @@ window.AI_TITLE_ZH = {
   "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc": "Google 放弃强制学校允许 AI 摘要使用搜索的计划",
   "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/": "俄罗斯利用硅谷的 AI 工具吸引外国人在乌克兰作战",
   "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/": "Google 在学校 AI 搜索问题上的强硬立场使其损失 10 亿美元",
-  "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/": "Meta 的 Muse 现在可以制作图像和视频，准备好迎接假日 AI 低俗内容的冲击",
-  "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1udG9WWkJFUGZ6b192Q084cEkzUnRVM0RWOE1EWkVEcV9kcUtSTmdrS19MeHc3VmNCSDQwNy1KX21udDVoRjJzM0VvZms1NTJCc3ozWUExWFNLZUt3TmMwdXZlNkFLSnZo?oc=5": "- 人文主义",
   "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/": "Higgsfield 如何围绕 AI 视频建立快速增长的业务",
   "https://openai.com/business/customer-stories/perfectted": "PerfectTed 使 AI 成为每个人的优势",
   "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/": "今年开放模型有一刻：以下是您需要了解的内容",
   "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/": "这 10 个图表显示了 2026 年 AI 发生的变化",
-  "https://the-decoder.com/gpt-6-3-astra-helps-a-tsinghua-researcher-build-a-theoretical-attack-on-widely-used-web-and-bitcoin-encryption/": "GPT-6.3 Astra 帮助清华研究人员构建针对广泛使用的 web 和 Bitcoin 加密的理论攻击",
-  "https://the-decoder.com/openais-dynamic-weird-machine-programming-lets-ai-adapt-cyberattacks-in-real-time/": "OpenAI 的 \"动态奇怪机器编程\" 允许 AI 实时适应网络攻击",
   "https://openai.com/index/global-post-election-report": "全球大选后报告",
   "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/": "介绍 EmbeddingGemma 用于生物医学",
   "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/": "在 iOS 上试用新的 Google Finance 应用，获取实时市场数据和瞬间洞察",
   "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/": "2026 年艺术家们教会我们关于创意工具的知识",
-  "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBDQUtFWjJRTmh1ZGNLdDNvRVN3Rnc5dHhsTENUZUV4dFBOYWJkbTlTbGZmdVo1RWxfT3RqbnhMR0d1ZEd0LXIzYXdRcEdJQQ?oc=5": "介绍 Claude Conjectures",
   "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/": "进入全宇宙：开发人员如何使用 Frontier AI 代理将想法转化为模拟",
   "https://huggingface.co/blog/allenai/molmo3-vllm": "为 Molmo 3 的 vLLM 添加分段和无文本指向",
   "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2": "Granite Switch 4.1.2：使用 Granite Switch 增强 Frontier 模型",
@@ -50,14 +43,6 @@ window.AI_TITLE_ZH = {
   "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/": "Frontier实验室没有开放AI聊天机器人进行用户安全测试",
   "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/": "Lutnick就Megaspeed延迟作证，参议员询问'谁知道什么以及何时？'",
   "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/": "LG宣布为2027款监视器发布\"AI助手\"软件",
-  "https://the-decoder.com/suspected-ai-powered-cyberattacks-continue-to-hit-the-private-sector-and-us-government/": "涉嫌AI驱动的网络攻击继续袭击私营部门和美国政府",
-  "https://the-decoder.com/anthropic-publishes-hundreds-of-ai-generated-biology-hypotheses/": "Anthropic发布数百个AI生成的生物学假设",
-  "https://the-decoder.com/arm-and-anthropic-want-one-standard-for-ai-agents-in-robotics-and-industry/": "Arm和Anthropic希望在机器人和工业领域为AI代理制定一个标准",
-  "https://the-decoder.com/google-finance-lands-on-iphone-with-ai-answers-about-your-portfolio/": "Google Finance登陆iPhone，提供关于你的投资组合的AI答案",
-  "https://the-decoder.com/openais-donut-shaped-ai-speaker-reportedly-slips-to-march-or-april-amid-supply-chain-issues/": "OpenAI 的环形 AI 扬声器因供应链问题可能推迟到三月或四月发布",
-  "https://the-decoder.com/ai-models-uncover-earliest-known-shakespeare-court-document-from-1593-in-digitized-legal-records/": "AI 模型在数字化法律记录中发现 1593 年最早已知的莎士比亚法庭文件",
-  "https://the-decoder.com/physical-intelligence-reveals-new-robotic-model-%cf%801-hitting-a-nearly-seven-minute-task-horizon/": "Physical Intelligence 公布新型机器人 π1，任务地平线几乎达到七分钟",
-  "https://news.google.com/rss/articles/CBMidEFVX3lxTE9hMFg2WTBVTm9tUTZEYnVWMWV4TFdnNExwa3Z1Z3dVd3I3dkxnQ1ZhbjVYZUJ6eHp1WGlZS091WC1DOU1vSGRwUm9MUV9ZNnRSbGdFcEZjc1ExRmVCZGlRb2xpbVlKNkpqdmZ6WHBVcHRlc2pX?oc=5": "探秘Anthropic第三集",
   "https://huggingface.co/blog/nvidia/nemotron-decide-handoff": "为NVIDIA Nemotron 3.5决策模型移交优化代理",
   "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing": "国会发现一个比Jensen Huang更让他们愤怒的人",
   "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/": "Grok被诉向一个赌掉积蓄的男人提供自杀建议",
@@ -65,7 +50,7 @@ window.AI_TITLE_ZH = {
   "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/": "Lutnick支持陷入困境的NVIDIA CEO Jensen Huang",
   "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/": "Lutnick称将要求技术使偷运到中国的芯片和GPU无法使用",
   "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/": "OpenAI据称推迟智能扬声器发布，考虑潜在商业用途",
-  "https://the-decoder.com/claudes-new-quick-write-feature-lets-you-dictate-into-almost-any-desktop-app/": "Claude的新快速写作功能允许你在几乎任何桌面应用中输入"
+  "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/": "印度的深科技雄心与其风险投资者的风险偏好相碰撞"
 };
 window.AI_DESC_ZH = {
   "https://github.com/cayden970207/nb3-pixel-character-craft": "开源Nano Banana 3 Agent Skill，用于真像素2D游戏角色精灵：12个工作室风格启动器+100% CC0 2骨骼IK 8向等轴测和4向俯视",
