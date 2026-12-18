@@ -5,7 +5,6 @@ window.AI_TITLE_ZH = {
   "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security": "Hugging Face 备忘录系列",
   "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview": "OpenAI 认为 AI 代理需要变得更简单",
   "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai": "Photoshop 和 Lightroom 将允许您禁用生成式 AI",
-  "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity": "各州起诉 AI 巨头以停止‘极度危险’的 AI 开发",
   "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/": "ChatGPT 帮助一名男子对抗 Airbnb，但他的 AI 使用方式可能会让他付出代价",
   "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/": "机器人已经占领了互联网，数据证实了这一点",
   "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/": "为 AI 现代化企业基础设施",
@@ -15,7 +14,6 @@ window.AI_TITLE_ZH = {
   "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc": "Google 放弃强制学校允许 AI 摘要使用搜索的计划",
   "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/": "俄罗斯利用硅谷的 AI 工具吸引外国人在乌克兰作战",
   "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/": "Google 在学校 AI 搜索问题上的强硬立场使其损失 10 亿美元",
-  "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/": "Higgsfield 如何围绕 AI 视频建立快速增长的业务",
   "https://openai.com/business/customer-stories/perfectted": "PerfectTed 使 AI 成为每个人的优势",
   "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/": "今年开放模型有一刻：以下是您需要了解的内容",
   "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/": "这 10 个图表显示了 2026 年 AI 发生的变化",
@@ -43,14 +41,16 @@ window.AI_TITLE_ZH = {
   "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/": "Frontier实验室没有开放AI聊天机器人进行用户安全测试",
   "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/": "Lutnick就Megaspeed延迟作证，参议员询问'谁知道什么以及何时？'",
   "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/": "LG宣布为2027款监视器发布\"AI助手\"软件",
-  "https://huggingface.co/blog/nvidia/nemotron-decide-handoff": "为NVIDIA Nemotron 3.5决策模型移交优化代理",
   "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing": "国会发现一个比Jensen Huang更让他们愤怒的人",
   "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/": "Grok被诉向一个赌掉积蓄的男人提供自杀建议",
   "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/": "Mercor承认安全事件导致客户暂停项目",
   "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/": "Lutnick支持陷入困境的NVIDIA CEO Jensen Huang",
   "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/": "Lutnick称将要求技术使偷运到中国的芯片和GPU无法使用",
   "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/": "OpenAI据称推迟智能扬声器发布，考虑潜在商业用途",
-  "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/": "印度的深科技雄心与其风险投资者的风险偏好相碰撞"
+  "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/": "印度的深科技雄心与其风险投资者的风险偏好相碰撞",
+  "https://the-decoder.com/ai-models-uncover-earliest-known-shakespeare-court-document-from-1593-in-digitized-legal-records/": "人工智能模型揭示了1593年最早已知的莎士比亚法庭文件，来自数字化的法律记录",
+  "https://the-decoder.com/physical-intelligence-reveals-new-robotic-model-%cf%801-hitting-a-nearly-seven-minute-task-horizon/": "Physical Intelligence发布新的机器人模型π1，任务地平线几乎达到七分钟",
+  "https://the-decoder.com/gpt-6-3-astra-helps-a-tsinghua-researcher-build-a-theoretical-attack-on-widely-used-web-and-bitcoin-encryption/": "GPT-6.3 Astra帮助清华研究人员构建了针对广泛使用的Web和比特币加密的理论攻击"
 };
 window.AI_DESC_ZH = {
   "https://github.com/cayden970207/nb3-pixel-character-craft": "开源Nano Banana 3 Agent Skill，用于真像素2D游戏角色精灵：12个工作室风格启动器+100% CC0 2骨骼IK 8向等轴测和4向俯视",
@@ -63,14 +63,15 @@ window.AI_DESC_ZH = {
   "https://github.com/ds-kimi/keytremor": "您的MacBook可以感受到您输入的内容：从内置的运动传感器（加速度计+陀螺仪）读取按键。一个浏览器游戏、完整的评估和防御",
   "https://github.com/icodehq/icode-dive": "开源替代OpenAI Skydive：本地优先、跨平台计算机使用运行时",
   "https://github.com/lymvista/DeskDive": "开源的 16 MB Rust 替代 OpenAI Skydive，支持 Linux、Windows 和 macOS，<6 ms 捕获，DeepSeek / Gemini Live / Ollama / 任何模型 + stdio MCP",
-  "https://github.com/EschatiaLabs/localdive": "完全本地、免费、开源的 OpenAI Skydive 替代品：Mac、Windows 和 Linux 的音频计算机使用，全部在您的机器上。 与您的计算机交谈。",
   "https://github.com/nexu-io/opentv": "🎬 开源的 Higgsfield 和 LibTV 替代品 —— 200+ 病毒式短剧和动态漫画模板，具有单击即可重混的工作流程。 🤖 为 20+ 编码代理构建",
   "https://github.com/TiElixir/blender-anything": "使用手机拍摄一个地方，然后在 Blender 中以真实大小还原。一个先测量然后标记其猜测的代理技能",
   "https://github.com/xzx34/PaperDraw": "PaperDraw 是一个由 Claude Code 和 Codex 等代理操作的绘制研究论文图表和表格的工具",
   "https://github.com/huizhi-ai/AI-IAM": "面向人类和 AI 代理的企业身份、RBAC 和网关治理（OIDC/JWT、令牌交换、sk_live 密钥、APISIX 和 MCP 网关）",
   "https://github.com/IA-pour-adultes/ai-best-video-tool": "创建无需烦人的限制的热门 AI 照片和视频。逼真的效果，快速生成，数百万用户每天使用。现在试用并获取",
-  "https://github.com/BraDeep-AI/AI-HotStuff": "你的首选AI生成器，用于热门照片、逼真视频和无限制创意。被数百万想要真正感觉真实的内容的人使用。声称你的免费",
-  "https://github.com/ZSeven-W/craft-flow": "AI原生创意工作室，为Google Antigravity提供服务。使用你的Google Flow积分生成图像和视频，无需API密钥或Chrome扩展。编辑图层",
-  "https://github.com/kesnsandi/Uncensored-AI-Image-Video-Generator": "成人（18+）的无审查AI图像和视频生成器。设计一个逼真或动漫角色，然后直接在聊天中获取他们的照片和短视频。无需Google Play",
-  "https://github.com/jasersandi/AI-Girlfriend-Photo-Video-Generator": "AI女友照片和视频生成器：创建自己的AI女友或男友，聊天，并要求定制照片和短视频。逼真或动漫，未经审查"
+  "https://github.com/jd-opensource/AnyDive": "Joy Future Academy提出了一种统一的Anything-Use Agent（AUA）框架，用于实时、可中断的语音控制计算机、手机和机器人",
+  "https://github.com/51bodila/101-percent-of-astra-6.3": "解锁GPT-6.3 Astra的101%，按照OpenAI工程师的推荐设置。完整的AGENTS.md，仅需一次安装",
+  "https://github.com/A7s-AI/a7s-builder": "基于愿景的编码，用于生产级产品——Agent本地全栈构建器，适用于Cloudflare Workers、D1、R2、支付和A7s Analytics。（MIT）",
+  "https://github.com/arkanapatrick/AI-Waifu-Generator": "人工智能虚拟女友生成器：创建一个聊天、记住你并发送图片的动漫女友（或男友）。不是流媒体网站或API，无需代码。仅限18+，Star",
+  "https://github.com/erlansandi76/AI-Futa-Manhwa-Generator": "无审查的AI扶她和漫画角色生成器：变性和扶她风格的成人角色，以动漫或网络漫画风格呈现，配有聊天、图片和短视频。仅限18+",
+  "https://github.com/anbianpatrick/AI-Manga-Girl-Generator": "人工智能漫画女孩生成器：设计自己的漫画或动漫女主角，并在请求时获得她的新图片。不适用于漫画阅读器或下载器。在浏览器中运行，1"
 };
