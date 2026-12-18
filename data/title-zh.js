@@ -1,14 +1,6 @@
 // 实时热点里英文内容的中文翻译，键是原文链接；由 /ai日报 和 scripts/translate.mjs 生成
 // AI_TITLE_ZH：AI 资讯的标题；AI_DESC_ZH：GitHub 新项目的简介
 window.AI_TITLE_ZH = {
-  "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/": "以 Gemini Titanium 推进网络安全防御",
-  "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security": "Hugging Face 备忘录系列",
-  "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview": "OpenAI 认为 AI 代理需要变得更简单",
-  "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai": "Photoshop 和 Lightroom 将允许您禁用生成式 AI",
-  "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/": "ChatGPT 帮助一名男子对抗 Airbnb，但他的 AI 使用方式可能会让他付出代价",
-  "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/": "机器人已经占领了互联网，数据证实了这一点",
-  "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/": "为 AI 现代化企业基础设施",
-  "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/": "在 AI 时代将数据安全转化为优势",
   "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/": "推动自然对话的边界：Gemini Live 1 和 Gemini Live Duplex 1",
   "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse": "现在你可以在 Meta 的 AI 智能眼镜上与 Muse 对话",
   "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc": "Google 放弃强制学校允许 AI 摘要使用搜索的计划",
@@ -39,7 +31,6 @@ window.AI_TITLE_ZH = {
   "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/": "Nvidia的董事会被要求明年公开就芯片走私作证",
   "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/": "Pocket表示已售出60万台设备，同时准备推出工作自动化代理",
   "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/": "Frontier实验室没有开放AI聊天机器人进行用户安全测试",
-  "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/": "Lutnick就Megaspeed延迟作证，参议员询问'谁知道什么以及何时？'",
   "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/": "LG宣布为2027款监视器发布\"AI助手\"软件",
   "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing": "国会发现一个比Jensen Huang更让他们愤怒的人",
   "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/": "Grok被诉向一个赌掉积蓄的男人提供自杀建议",
@@ -48,9 +39,31 @@ window.AI_TITLE_ZH = {
   "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/": "Lutnick称将要求技术使偷运到中国的芯片和GPU无法使用",
   "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/": "OpenAI据称推迟智能扬声器发布，考虑潜在商业用途",
   "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/": "印度的深科技雄心与其风险投资者的风险偏好相碰撞",
-  "https://the-decoder.com/ai-models-uncover-earliest-known-shakespeare-court-document-from-1593-in-digitized-legal-records/": "人工智能模型揭示了1593年最早已知的莎士比亚法庭文件，来自数字化的法律记录",
-  "https://the-decoder.com/physical-intelligence-reveals-new-robotic-model-%cf%801-hitting-a-nearly-seven-minute-task-horizon/": "Physical Intelligence发布新的机器人模型π1，任务地平线几乎达到七分钟",
-  "https://the-decoder.com/gpt-6-3-astra-helps-a-tsinghua-researcher-build-a-theoretical-attack-on-widely-used-web-and-bitcoin-encryption/": "GPT-6.3 Astra帮助清华研究人员构建了针对广泛使用的Web和比特币加密的理论攻击"
+  "https://openai.com/index/how-we-built-intelligent-ui": "我们如何在 ChatGPT 中构建智能 UI",
+  "https://openai.com/index/introducing-gpt-live-1-2": "介绍 GPT-Live-1.2：全双工视频功能",
+  "https://openai.com/index/market-beyond-your-means": "超出你的能力的市场",
+  "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBDQUtFWjJRTmh1ZGNLdDNvRVN3Rnc5dHhsTENUZUV4dFBOYWJkbTlTbGZmdVo1RWxfT3RqbnhMR0d1ZEd0LXIzYXdRcEdJQQ?oc=5": "介绍 Claude Conjectures",
+  "https://news.google.com/rss/articles/CBMidEFVX3lxTE9hMFg2WTBVTm9tUTZEYnVWMWV4TFdnNExwa3Z1Z3dVd3I3dkxnQ1ZhbjVYZUJ6eHp1WGlZS091WC1DOU1vSGRwUm9MUV9ZNnRSbGdFcEZjc1ExRmVCZGlRb2xpbVlKNkpqdmZ6WHBVcHRlc2pX?oc=5": "Anthropic 内幕 \\ 第 3 集",
+  "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1CcmJ6ZlhFUFdKakVweXFkZjBfQmY5OUIyOTNjTGx5U0QtUzJ6Y3lERDhUeFpTSUdOZmxFTXdwV0RlWXZSREN1S2R5VHFXcTV0VlJIRExzVTBHRW5iUkgwbm93bnpYcms?oc=5": "你对 AI 的看法",
+  "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1DS203NlA1SUNZRVA2X0pSWV9pVkdSZVQxc2NtQldHbEt5RFc5OTFacXdNc01UaXRic3VLVmJZdkVnOEpJd25YRjdYUlVrRkxWdzZIaklpSlJURE9vbjBZOXp4cVVVT3hK?oc=5": "FlashProve 的进展：新功能和提高效率",
+  "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts": "使用 NVIDIA Nemotron 3.5 Transcribe 的阿拉伯语语音识别：为什么提示语言很重要",
+  "https://huggingface.co/blog/qwen4-harness-adapters": "最好的 Qwen4 适配器：单个 LoRA 适配器实现每个推理层级的高效代理编码",
+  "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses": "Anthropic 希望科学家测试 Claude 的数千项生物学「发现」",
+  "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law": "Meta 的大型 AI 数据中心正在考验国会的新许可法",
+  "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/": "OpenAI 为 ChatGPT 添加了实时视频聊天功能",
+  "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/": "Thinking Machines 推出了其实时 AI 模型的限时预览版",
+  "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/": "Anthropic 想要解决生物学问题，它需要科学家的帮助",
+  "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/": "Gemini Helium 今日上线，取代一个月前的 Gemini 4 Hydrogen",
+  "https://the-decoder.com/uk-parliament-isnt-letting-anthropic-off-the-hook-over-that-redacted-metr-report/": "英国议会就红acted METR 报告不让 Anthropic 脱身",
+  "https://the-decoder.com/personal-ai-agents-stumble-on-social-cues-and-honesty-in-scale-labs-new-psi-bench-tests/": "个人 AI 代理在 Scale Labs 的新 PSI Bench 测试中难以应对社交暗示和诚实",
+  "https://the-decoder.com/mistral-5-flash-scores-40-on-the-intelligence-index-making-it-the-top-open-model-built-outside-china/": "Mistral 5 Flash 在智力指数上获得 40 分，成为中国以外最顶尖的开源模型",
+  "https://the-decoder.com/metas-new-voice-model-keeps-talking-while-a-text-model-does-the-heavy-lifting/": "Meta 的新语音模型让文本模型承担重任",
+  "https://the-decoder.com/perplexity-wades-into-the-ai-coding-wars-with-model-agnostic-agents/": "Perplexity 推出与模型无关的代理，加入 AI 编码战争",
+  "https://the-decoder.com/nous-research-launches-hermes-mobile-for-iphone-and-android-but-app-store-subscribers-pay-about-50-percent-more/": "Nous Research 发布 Hermes Mobile，适用于 iPhone 和 Android，但应用商店订阅者需要支付约 50% 更多的费用",
+  "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/": "Google 将从 2027 年 1 月开始禁止 AI 代理访问其广告平台",
+  "https://the-decoder.com/claudes-new-quick-write-feature-lets-you-dictate-into-almost-any-desktop-app/": "Claude 的新 Quick Write 功能允许用户在几乎任何桌面应用中进行语音输入",
+  "https://the-decoder.com/suspected-ai-powered-cyberattacks-continue-to-hit-the-private-sector-and-us-government/": "疑似 AI 驱动的网络攻击继续袭击私营部门和美国政府",
+  "https://the-decoder.com/anthropic-publishes-hundreds-of-ai-generated-biology-hypotheses/": "Anthropic 发布数百个 AI 生成的生物学假设"
 };
 window.AI_DESC_ZH = {
   "https://github.com/cayden970207/nb3-pixel-character-craft": "开源Nano Banana 3 Agent Skill，用于真像素2D游戏角色精灵：12个工作室风格启动器+100% CC0 2骨骼IK 8向等轴测和4向俯视",
@@ -58,7 +71,6 @@ window.AI_DESC_ZH = {
   "https://github.com/xsser/agx": "将您的反重力和Gemini配额增加两倍——将Gemini Web Agent（4碳深度思考）桥接到反重力子代理、Tailscale HTTPS MCP、Vertex AI SDK和终端TUI",
   "https://github.com/walidboulanouar/freefall": "OpenAI Skydive的首选开源替代方案。谈话，它点击。适用于macOS的语音+屏幕代理，适用于任何模型",
   "https://github.com/saadkamal/opensky": "一个实验性的开源替代品，用于OpenAI Skydive，支持macOS、Windows和Linux。通过语音或文本控制桌面。我使用GPT-6.3 Astr构建了Opensky",
-  "https://github.com/RitOnchain/awesome-free-fable": "运行一个免费的本地编码AI，提取自Fable 5的编码痕迹：一步一步的设置，用于llama.cpp、VS Code和OpenCode。不需要API密钥",
   "https://github.com/flowith-ai/awesome-gpt-6.3-astra": "2,908件人们使用GPT-6.3 Astra在X上创建的作品，包括封面、MP4和制作方法，以及46个资源。随着新作品的出现而更新。代理可以搜索它",
   "https://github.com/ds-kimi/keytremor": "您的MacBook可以感受到您输入的内容：从内置的运动传感器（加速度计+陀螺仪）读取按键。一个浏览器游戏、完整的评估和防御",
   "https://github.com/icodehq/icode-dive": "开源替代OpenAI Skydive：本地优先、跨平台计算机使用运行时",
@@ -71,7 +83,8 @@ window.AI_DESC_ZH = {
   "https://github.com/jd-opensource/AnyDive": "Joy Future Academy提出了一种统一的Anything-Use Agent（AUA）框架，用于实时、可中断的语音控制计算机、手机和机器人",
   "https://github.com/51bodila/101-percent-of-astra-6.3": "解锁GPT-6.3 Astra的101%，按照OpenAI工程师的推荐设置。完整的AGENTS.md，仅需一次安装",
   "https://github.com/A7s-AI/a7s-builder": "基于愿景的编码，用于生产级产品——Agent本地全栈构建器，适用于Cloudflare Workers、D1、R2、支付和A7s Analytics。（MIT）",
-  "https://github.com/arkanapatrick/AI-Waifu-Generator": "人工智能虚拟女友生成器：创建一个聊天、记住你并发送图片的动漫女友（或男友）。不是流媒体网站或API，无需代码。仅限18+，Star",
-  "https://github.com/erlansandi76/AI-Futa-Manhwa-Generator": "无审查的AI扶她和漫画角色生成器：变性和扶她风格的成人角色，以动漫或网络漫画风格呈现，配有聊天、图片和短视频。仅限18+",
-  "https://github.com/anbianpatrick/AI-Manga-Girl-Generator": "人工智能漫画女孩生成器：设计自己的漫画或动漫女主角，并在请求时获得她的新图片。不适用于漫画阅读器或下载器。在浏览器中运行，1"
+  "https://github.com/kesnsandi/Uncensored-AI-Image-Video-Generator": "面向成年人的无审查 AI 图像和视频生成器（18+）。在聊天中设计一个真实或动漫角色，然后获取他们的照片和短视频。无 GP",
+  "https://github.com/jasersandi/AI-Girlfriend-Photo-Video-Generator": "AI 女友照片和视频生成器：创建自己的 AI 女友或男友，聊天，并要求定制照片和短视频。真实或动漫，未经审查",
+  "https://github.com/web-casa/divemakeup": "开源的 ~30 MB Go 替代 OpenAI Skydive，适用于 macOS 14+、Windows 和 Linux —— 实时语音、点击式屏幕注释、默认只读、自带",
+  "https://github.com/stefaniaeth2/uncensored-ai-photo-video-generator": "免费生成图像和视频的最佳AI。逼真效果，快速生成，数百万用户每天使用：https://aicompanionsdesk.com"
 };
