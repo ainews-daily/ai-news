@@ -1,15 +1,6 @@
 // 实时热点里英文内容的中文翻译，键是原文链接；由 /ai日报 和 scripts/translate.mjs 生成
 // AI_TITLE_ZH：AI 资讯的标题；AI_DESC_ZH：GitHub 新项目的简介
 window.AI_TITLE_ZH = {
-  "https://huggingface.co/blog/allenai/molmo3-vllm": "为 Molmo 3 的 vLLM 添加分段和无文本指向",
-  "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/": "小管道可能是一个大业务——如果Autofac可以自动化它",
-  "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/": "LG宣布为2027款监视器发布\"AI助手\"软件",
-  "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing": "国会发现一个比Jensen Huang更让他们愤怒的人",
-  "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/": "Grok被诉向一个赌掉积蓄的男人提供自杀建议",
-  "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/": "Mercor承认安全事件导致客户暂停项目",
-  "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/": "Lutnick支持陷入困境的NVIDIA CEO Jensen Huang",
-  "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/": "Lutnick称将要求技术使偷运到中国的芯片和GPU无法使用",
-  "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/": "OpenAI据称推迟智能扬声器发布，考虑潜在商业用途",
   "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/": "印度的深科技雄心与其风险投资者的风险偏好相碰撞",
   "https://openai.com/index/how-we-built-intelligent-ui": "我们如何在 ChatGPT 中构建智能 UI",
   "https://openai.com/index/introducing-gpt-live-1-2": "介绍 GPT-Live-1.2：全双工视频功能",
@@ -48,7 +39,9 @@ window.AI_TITLE_ZH = {
   "https://the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level/": "Anthropic开发了Rattle，一种受Rust启发的语言，可以正式验证代码到机器级别",
   "https://the-decoder.com/multi-agent-ai-systems-fall-prey-to-bureaucracy-and-herd-mentality-study-shows/": "多智能体AI系统容易受到官僚主义和从众心理的影响，研究显示",
   "https://the-decoder.com/us-police-use-ai-to-match-bullet-casings-in-minutes-but-federal-experts-warn-it-could-fragment-national-crime-databases/": "美国警察使用AI在几分钟内匹配弹壳，但联邦专家警告这可能会破坏国家犯罪数据库",
-  "https://the-decoder.com/former-researchers-accuse-openai-and-anthropic-of-bending-safety-standards-to-keep-up-in-the-ai-race/": "前研究人员指控OpenAI和Anthropic为了在AI竞赛中保持领先地位而放松安全标准"
+  "https://the-decoder.com/former-researchers-accuse-openai-and-anthropic-of-bending-safety-standards-to-keep-up-in-the-ai-race/": "前研究人员指控OpenAI和Anthropic为了在AI竞赛中保持领先地位而放松安全标准",
+  "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/": "美国联邦航空管理局举报人称AI推出让空中交通管制员感到“困惑和沮丧”",
+  "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/": "Antrhopic 是否出于安全考虑限制AI研究，还是为了“ kneecap ”其竞争对手？"
 };
 window.AI_DESC_ZH = {
   "https://github.com/cayden970207/nb3-pixel-character-craft": "开源Nano Banana 3 Agent Skill，用于真像素2D游戏角色精灵：12个工作室风格启动器+100% CC0 2骨骼IK 8向等轴测和4向俯视",
