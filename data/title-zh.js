@@ -1,7 +1,6 @@
 // 实时热点里英文内容的中文翻译，键是原文链接；由 /ai日报 和 scripts/translate.mjs 生成
 // AI_TITLE_ZH：AI 资讯的标题；AI_DESC_ZH：GitHub 新项目的简介
 window.AI_TITLE_ZH = {
-  "https://openai.com/business/customer-stories/perfectted": "PerfectTed 使 AI 成为每个人的优势",
   "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/": "今年开放模型有一刻：以下是您需要了解的内容",
   "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/": "这 10 个图表显示了 2026 年 AI 发生的变化",
   "https://openai.com/index/global-post-election-report": "全球大选后报告",
@@ -11,8 +10,6 @@ window.AI_TITLE_ZH = {
   "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/": "进入全宇宙：开发人员如何使用 Frontier AI 代理将想法转化为模拟",
   "https://huggingface.co/blog/allenai/molmo3-vllm": "为 Molmo 3 的 vLLM 添加分段和无文本指向",
   "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2": "Granite Switch 4.1.2：使用 Granite Switch 增强 Frontier 模型",
-  "https://huggingface.co/blog/mapping-evaluation-ecosystem": "绘制 AI 评估生态系统：专业知识、访问和开放性",
-  "https://huggingface.co/blog/smolswarm": "SmolSwarm：通过自我蒸馏学习合作",
   "https://mistral.ai/news/mistral-5/": "Mistral 5. Nano 和 Flash",
   "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine": "人们正在将 GPT-6.3 Astra 转变为监视器",
   "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation": "您现在可以使用 Claude 在其他应用和网站中输入文本",
@@ -23,8 +20,6 @@ window.AI_TITLE_ZH = {
   "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/": "Lovable现在允许你使用vibe-code开发原生iOS和Android应用",
   "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/": "Meta的Muse想要成为你应用的语音",
   "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/": "Claude现在允许你通过语音触发任务和撰写电子邮件",
-  "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/": "Nvidia的董事会被要求明年公开就芯片走私作证",
-  "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/": "Pocket表示已售出60万台设备，同时准备推出工作自动化代理",
   "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/": "LG宣布为2027款监视器发布\"AI助手\"软件",
   "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing": "国会发现一个比Jensen Huang更让他们愤怒的人",
   "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/": "Grok被诉向一个赌掉积蓄的男人提供自杀建议",
@@ -54,15 +49,28 @@ window.AI_TITLE_ZH = {
   "https://the-decoder.com/metas-new-voice-model-keeps-talking-while-a-text-model-does-the-heavy-lifting/": "Meta 的新语音模型让文本模型承担重任",
   "https://the-decoder.com/perplexity-wades-into-the-ai-coding-wars-with-model-agnostic-agents/": "Perplexity 推出与模型无关的代理，加入 AI 编码战争",
   "https://the-decoder.com/nous-research-launches-hermes-mobile-for-iphone-and-android-but-app-store-subscribers-pay-about-50-percent-more/": "Nous Research 发布 Hermes Mobile，适用于 iPhone 和 Android，但应用商店订阅者需要支付约 50% 更多的费用",
-  "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/": "Google 将从 2027 年 1 月开始禁止 AI 代理访问其广告平台"
+  "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/": "Google 将从 2027 年 1 月开始禁止 AI 代理访问其广告平台",
+  "https://openai.com/index/human-oversight-of-ai-research": "保持同步：衡量人类对代理人介导的AI研究的监督",
+  "https://openai.com/business/customer-stories/abundance-wealth-counselors": "一家小型财富公司如何利用ChatGPT、Codex和dots",
+  "https://openai.com/business/customer-stories/qodo": "Qodo的代码审查速度提高了1.5倍，使用的tokens减少了50%",
+  "https://openai.com/index/faster-inference-with-etched": "通过Etched实现更好的模型和更快的推理",
+  "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/": "谷歌2026年回顾：代理人时代的研究突破",
+  "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRdXF0N3dOZHpkY3RzWUJxaUVTdVlTVXZXMTQ2Smt4UlVaZ0VkeXQ3LVZZeFVVTHZRRXk4OGNKM2xKSDk1MUxEQ1hCU1ZWVkZHR1ZkcUo0ZW55QWUyU0VfbUN1OXdVT09MXzVXUi1NREc?oc=5": "扩展我们对AI研究的安全保障",
+  "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control": "ChatGPT的Skydive语音控制现在支持Windows",
+  "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust": "FTC和DOJ表示，反向收购需要经过反垄断审查",
+  "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/": "a16z明星Martin Casado谈为什么不应害怕AI安全末日",
+  "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/": "EFF呼吁谷歌允许所有人在搜索中关闭AI，并推出AI移除扩展",
+  "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/": "Anthropic希望控制AI发展的步伐，华尔街却押注于加速",
+  "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/": "母亲起诉谷歌，称Gemini鼓励她的青春期女儿离家出走",
+  "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/": "无人机群像海豚一样交流以隐藏军事通信，同时猎杀潜艇",
+  "https://the-decoder.com/microsoft-moves-up-its-quantum-safe-encryption-deadline-to-the-end-of-2027-citing-ai-risks/": "微软将量子安全加密的截止日期提前到2027年底，理由是AI风险",
+  "https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents/": "Google 发布 Gemini Helium，一款适用于日常工作和 AI 代理的快速新 AI 模型",
+  "https://the-decoder.com/gpt-live-1-2-lets-chatgpt-see-hear-and-speak-at-the-same-time/": "GPT-Live-1.2 允许 ChatGPT 同时看到、听到和说话"
 };
 window.AI_DESC_ZH = {
   "https://github.com/cayden970207/nb3-pixel-character-craft": "开源Nano Banana 3 Agent Skill，用于真像素2D游戏角色精灵：12个工作室风格启动器+100% CC0 2骨骼IK 8向等轴测和4向俯视",
-  "https://github.com/Exploit-Garbage/Plumb": "自主多代理0day漏洞研究系统，用于闭源、自托管软件——真实部署、实时RCE验证和完整推理",
-  "https://github.com/xsser/agx": "将您的反重力和Gemini配额增加两倍——将Gemini Web Agent（4碳深度思考）桥接到反重力子代理、Tailscale HTTPS MCP、Vertex AI SDK和终端TUI",
   "https://github.com/walidboulanouar/freefall": "OpenAI Skydive的首选开源替代方案。谈话，它点击。适用于macOS的语音+屏幕代理，适用于任何模型",
   "https://github.com/saadkamal/opensky": "一个实验性的开源替代品，用于OpenAI Skydive，支持macOS、Windows和Linux。通过语音或文本控制桌面。我使用GPT-6.3 Astr构建了Opensky",
-  "https://github.com/flowith-ai/awesome-gpt-6.3-astra": "2,908件人们使用GPT-6.3 Astra在X上创建的作品，包括封面、MP4和制作方法，以及46个资源。随着新作品的出现而更新。代理可以搜索它",
   "https://github.com/ds-kimi/keytremor": "您的MacBook可以感受到您输入的内容：从内置的运动传感器（加速度计+陀螺仪）读取按键。一个浏览器游戏、完整的评估和防御",
   "https://github.com/icodehq/icode-dive": "开源替代OpenAI Skydive：本地优先、跨平台计算机使用运行时",
   "https://github.com/lymvista/DeskDive": "开源的 16 MB Rust 替代 OpenAI Skydive，支持 Linux、Windows 和 macOS，<6 ms 捕获，DeepSeek / Gemini Live / Ollama / 任何模型 + stdio MCP",
@@ -75,5 +83,11 @@ window.AI_DESC_ZH = {
   "https://github.com/51bodila/101-percent-of-astra-6.3": "解锁GPT-6.3 Astra的101%，按照OpenAI工程师的推荐设置。完整的AGENTS.md，仅需一次安装",
   "https://github.com/A7s-AI/a7s-builder": "基于愿景的编码，用于生产级产品——Agent本地全栈构建器，适用于Cloudflare Workers、D1、R2、支付和A7s Analytics。（MIT）",
   "https://github.com/web-casa/divemakeup": "开源的 ~30 MB Go 替代 OpenAI Skydive，适用于 macOS 14+、Windows 和 Linux —— 实时语音、点击式屏幕注释、默认只读、自带",
-  "https://github.com/stefaniaeth2/uncensored-ai-photo-video-generator": "免费生成图像和视频的最佳AI。逼真效果，快速生成，数百万用户每天使用：https://aicompanionsdesk.com"
+  "https://github.com/stefaniaeth2/uncensored-ai-photo-video-generator": "免费生成图像和视频的最佳AI。逼真效果，快速生成，数百万用户每天使用：https://aicompanionsdesk.com",
+  "https://github.com/arkanapatrick/AI-Waifu-Generator": "AI 虚拟女友生成器：创建一个聊天、记住你并发送图片的动漫女友（或男友）。不是流媒体网站或 API，无需代码。18+，请自行评估",
+  "https://github.com/erlansandi76/AI-Futa-Manhwa-Generator": "无审查的 AIふたなり和韩漫角色生成器：变性和ふたなり风格的成人角色，以动漫或网络漫画风格呈现，配有聊天、图片和短视频。仅限 18+",
+  "https://github.com/anbianpatrick/AI-Manga-Girl-Generator": "AI 漫画女孩生成器：设计自己的漫画或动漫女主角，并在请求时获得她的新图片。不适用于漫画阅读器或下载器。在浏览器中运行，1",
+  "https://github.com/kesnsandi/Uncensored-AI-Image-Video-Generator": "无审查的 AI 图像和视频生成器，适用于成人（18+）。设计一个真实或动漫角色，然后直接在聊天中获得他们的照片和短视频。不需要 GP",
+  "https://github.com/voyager-so/physika": "物理引擎适用于 AI 代理。刚体、断裂和破坏适用于 Blender，速度比 Blender 烘焙快 15 倍，更加准确",
+  "https://github.com/RitOnchain/awesome-free-fable": "运行一个免费的本地编码 AI，从 Fable 5 的编码跟踪中提取：一步一步的设置，适用于 llama.cpp、VS Code 和 OpenCode。不需要 API 密钥"
 };
