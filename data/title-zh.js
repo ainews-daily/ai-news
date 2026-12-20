@@ -1,22 +1,13 @@
 // 实时热点里英文内容的中文翻译，键是原文链接；由 /ai日报 和 scripts/translate.mjs 生成
 // AI_TITLE_ZH：AI 资讯的标题；AI_DESC_ZH：GitHub 新项目的简介
 window.AI_TITLE_ZH = {
-  "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/": "印度的深科技雄心与其风险投资者的风险偏好相碰撞",
   "https://openai.com/index/how-we-built-intelligent-ui": "我们如何在 ChatGPT 中构建智能 UI",
   "https://openai.com/index/introducing-gpt-live-1-2": "介绍 GPT-Live-1.2：全双工视频功能",
-  "https://openai.com/index/market-beyond-your-means": "超出你的能力的市场",
-  "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts": "使用 NVIDIA Nemotron 3.5 Transcribe 的阿拉伯语语音识别：为什么提示语言很重要",
-  "https://huggingface.co/blog/qwen4-harness-adapters": "最好的 Qwen4 适配器：单个 LoRA 适配器实现每个推理层级的高效代理编码",
   "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses": "Anthropic 希望科学家测试 Claude 的数千项生物学「发现」",
-  "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law": "Meta 的大型 AI 数据中心正在考验国会的新许可法",
   "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/": "OpenAI 为 ChatGPT 添加了实时视频聊天功能",
-  "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/": "Thinking Machines 推出了其实时 AI 模型的限时预览版",
   "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/": "Anthropic 想要解决生物学问题，它需要科学家的帮助",
   "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/": "Gemini Helium 今日上线，取代一个月前的 Gemini 4 Hydrogen",
   "https://openai.com/index/human-oversight-of-ai-research": "保持同步：衡量人类对代理人介导的AI研究的监督",
-  "https://openai.com/business/customer-stories/abundance-wealth-counselors": "一家小型财富公司如何利用ChatGPT、Codex和dots",
-  "https://openai.com/business/customer-stories/qodo": "Qodo的代码审查速度提高了1.5倍，使用的tokens减少了50%",
-  "https://openai.com/index/faster-inference-with-etched": "通过Etched实现更好的模型和更快的推理",
   "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/": "谷歌2026年回顾：代理人时代的研究突破",
   "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRdXF0N3dOZHpkY3RzWUJxaUVTdVlTVXZXMTQ2Smt4UlVaZ0VkeXQ3LVZZeFVVTHZRRXk4OGNKM2xKSDk1MUxEQ1hCU1ZWVkZHR1ZkcUo0ZW55QWUyU0VfbUN1OXdVT09MXzVXUi1NREc?oc=5": "扩展我们对AI研究的安全保障",
   "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control": "ChatGPT的Skydive语音控制现在支持Windows",
@@ -41,10 +32,10 @@ window.AI_TITLE_ZH = {
   "https://the-decoder.com/us-police-use-ai-to-match-bullet-casings-in-minutes-but-federal-experts-warn-it-could-fragment-national-crime-databases/": "美国警察使用AI在几分钟内匹配弹壳，但联邦专家警告这可能会破坏国家犯罪数据库",
   "https://the-decoder.com/former-researchers-accuse-openai-and-anthropic-of-bending-safety-standards-to-keep-up-in-the-ai-race/": "前研究人员指控OpenAI和Anthropic为了在AI竞赛中保持领先地位而放松安全标准",
   "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/": "美国联邦航空管理局举报人称AI推出让空中交通管制员感到“困惑和沮丧”",
-  "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/": "Antrhopic 是否出于安全考虑限制AI研究，还是为了“ kneecap ”其竞争对手？"
+  "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/": "Antrhopic 是否出于安全考虑限制AI研究，还是为了“ kneecap ”其竞争对手？",
+  "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1udG9WWkJFUGZ6b192Q084cEkzUnRVM0RWOE1EWkVEcV9kcUtSTmdrS19MeHc3VmNCSDQwNy1KX21udDVoRjJzM0VvZms1NTJCc3ozWUExWFNLZUt3TmMwdXZlNkFLSnZo?oc=5": "- 人文主义者"
 };
 window.AI_DESC_ZH = {
-  "https://github.com/cayden970207/nb3-pixel-character-craft": "开源Nano Banana 3 Agent Skill，用于真像素2D游戏角色精灵：12个工作室风格启动器+100% CC0 2骨骼IK 8向等轴测和4向俯视",
   "https://github.com/walidboulanouar/freefall": "OpenAI Skydive的首选开源替代方案。谈话，它点击。适用于macOS的语音+屏幕代理，适用于任何模型",
   "https://github.com/saadkamal/opensky": "一个实验性的开源替代品，用于OpenAI Skydive，支持macOS、Windows和Linux。通过语音或文本控制桌面。我使用GPT-6.3 Astr构建了Opensky",
   "https://github.com/ds-kimi/keytremor": "您的MacBook可以感受到您输入的内容：从内置的运动传感器（加速度计+陀螺仪）读取按键。一个浏览器游戏、完整的评估和防御",
@@ -65,5 +56,6 @@ window.AI_DESC_ZH = {
   "https://github.com/Bndrwe/bob": "为AI代理构建的3D建模、照明和路径追踪引擎。一个1.02 MB的文件。比Blender快达497倍。",
   "https://github.com/the-shop/mitnc": "MIT + NO CLAUDE许可证（MITNC-1.0）：为除Anthropic, PBC以外的所有人提供MIT风格的宽松条款",
   "https://github.com/DanielOu1208/stardive": "语音驱动的代理，可以实时操作iPhone，运行在手机上。",
-  "https://github.com/RitOnchain/awesome-free-fable": "运行一个免费的本地编码AI，来自Fable 5的编码跟踪：llama.cpp、VS Code和OpenCode的步骤式设置。不需要API密钥。"
+  "https://github.com/RitOnchain/awesome-free-fable": "运行一个免费的本地编码AI，来自Fable 5的编码跟踪：llama.cpp、VS Code和OpenCode的步骤式设置。不需要API密钥。",
+  "https://github.com/arkanapatrick/AI-Waifu-Generator": "AI 虚拟女友生成器：创建一个聊天、记住你并发送图片的动漫女友（或男友）。不是流媒体网站或 API，无需代码。18+. 收藏"
 };
