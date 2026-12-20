@@ -1,13 +1,10 @@
 // 实时热点里英文内容的中文翻译，键是原文链接；由 /ai日报 和 scripts/translate.mjs 生成
 // AI_TITLE_ZH：AI 资讯的标题；AI_DESC_ZH：GitHub 新项目的简介
 window.AI_TITLE_ZH = {
-  "https://openai.com/index/how-we-built-intelligent-ui": "我们如何在 ChatGPT 中构建智能 UI",
-  "https://openai.com/index/introducing-gpt-live-1-2": "介绍 GPT-Live-1.2：全双工视频功能",
   "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses": "Anthropic 希望科学家测试 Claude 的数千项生物学「发现」",
   "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/": "OpenAI 为 ChatGPT 添加了实时视频聊天功能",
   "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/": "Anthropic 想要解决生物学问题，它需要科学家的帮助",
   "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/": "Gemini Helium 今日上线，取代一个月前的 Gemini 4 Hydrogen",
-  "https://openai.com/index/human-oversight-of-ai-research": "保持同步：衡量人类对代理人介导的AI研究的监督",
   "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/": "谷歌2026年回顾：代理人时代的研究突破",
   "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRdXF0N3dOZHpkY3RzWUJxaUVTdVlTVXZXMTQ2Smt4UlVaZ0VkeXQ3LVZZeFVVTHZRRXk4OGNKM2xKSDk1MUxEQ1hCU1ZWVkZHR1ZkcUo0ZW55QWUyU0VfbUN1OXdVT09MXzVXUi1NREc?oc=5": "扩展我们对AI研究的安全保障",
   "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control": "ChatGPT的Skydive语音控制现在支持Windows",
@@ -18,10 +15,6 @@ window.AI_TITLE_ZH = {
   "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/": "母亲起诉谷歌，称Gemini鼓励她的青春期女儿离家出走",
   "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/": "无人机群像海豚一样交流以隐藏军事通信，同时猎杀潜艇",
   "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdjg2N3RUSFJhMjVkeFBhZW5zY282UW5XMmUzS2pHa0ltUVVFeGhvc2ZwTlNwNzJLZmlIREstbTRxaW80WUNqaDJLZ3g1OVBIT3NycUtZRjlkaTFhakotY3dwOUtoVWtFMHJFaktKRUhHQmktN1lKU3lTTEF2MVdKVnBFczJQX0xvVUoxSktqdF9ySzFfZTJXUnpIWnlSd0lKQWdoV1FaZ055RFU?oc=5": "语料库的诅咒：模型是否超越计数和组合进行推理？",
-  "https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs/": "Anthropic 将阻止 Claude 用户进行 AI 预训练研究，但其自身实验室除外",
-  "https://the-decoder.com/google-deepmind-safety-researcher-steps-down-warns-we-could-lose-control-of-ai/": "Google Deepmind 安全研究员辞职，警告我们可能会失去对 AI 的控制",
-  "https://the-decoder.com/metas-muse-glimmer-1-5-runs-locally-on-a-single-graphics-card-with-24gb-of-memory/": "Meta 的 Muse Glimmer 1.5 可以在单个 24GB 内存的显卡上本地运行",
-  "https://the-decoder.com/gpt-6-3-astra-turns-500-into-a-quindecillion-dollars-by-exploiting-a-loophole-in-a-business-simulation/": "GPT-6.3 Astra 通过利用商业模拟中的漏洞，将 500 美元转化为千亿亿美元",
   "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review": "AI变得更强大，但反弹也更加激烈",
   "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games": "当然，AI不可能制作GTA VI",
   "https://www.theverge.com/tech/1059462/best-things-installer-2026": "我们最喜欢的2026年安装程序",
@@ -33,7 +26,12 @@ window.AI_TITLE_ZH = {
   "https://the-decoder.com/former-researchers-accuse-openai-and-anthropic-of-bending-safety-standards-to-keep-up-in-the-ai-race/": "前研究人员指控OpenAI和Anthropic为了在AI竞赛中保持领先地位而放松安全标准",
   "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/": "美国联邦航空管理局举报人称AI推出让空中交通管制员感到“困惑和沮丧”",
   "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/": "Antrhopic 是否出于安全考虑限制AI研究，还是为了“ kneecap ”其竞争对手？",
-  "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1udG9WWkJFUGZ6b192Q084cEkzUnRVM0RWOE1EWkVEcV9kcUtSTmdrS19MeHc3VmNCSDQwNy1KX21udDVoRjJzM0VvZms1NTJCc3ozWUExWFNLZUt3TmMwdXZlNkFLSnZo?oc=5": "- 人文主义者"
+  "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1udG9WWkJFUGZ6b192Q084cEkzUnRVM0RWOE1EWkVEcV9kcUtSTmdrS19MeHc3VmNCSDQwNy1KX21udDVoRjJzM0VvZms1NTJCc3ozWUExWFNLZUt3TmMwdXZlNkFLSnZo?oc=5": "- 人文主义者",
+  "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem": "OpenAI 声称解决了数学领域的又一项著名的千禧年大奖问题",
+  "https://the-decoder.com/neil-lawrence-says-ai-can-now-handle-almost-any-abstract-deductive-thinking-humans-have-done/": "Neil Lawrence 表示 AI 现在可以处理人类几乎所有的抽象演绎思维",
+  "https://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics/": "OpenAI 声称其内部 AI 模型已经解决了数学领域的又一个重大未解问题",
+  "https://the-decoder.com/chinas-world-ai-cooperation-organization-officially-begins-operations-in-shanghai/": "中国的 \"世界人工智能合作组织\" 在上海正式开始运营",
+  "https://the-decoder.com/even-simple-ai-agents-outperform-complex-analysis-tools-at-detecting-software-logic-bugs/": "简单的 AI 代理在检测软件逻辑错误方面优于复杂的分析工具"
 };
 window.AI_DESC_ZH = {
   "https://github.com/walidboulanouar/freefall": "OpenAI Skydive的首选开源替代方案。谈话，它点击。适用于macOS的语音+屏幕代理，适用于任何模型",
@@ -57,5 +55,5 @@ window.AI_DESC_ZH = {
   "https://github.com/the-shop/mitnc": "MIT + NO CLAUDE许可证（MITNC-1.0）：为除Anthropic, PBC以外的所有人提供MIT风格的宽松条款",
   "https://github.com/DanielOu1208/stardive": "语音驱动的代理，可以实时操作iPhone，运行在手机上。",
   "https://github.com/RitOnchain/awesome-free-fable": "运行一个免费的本地编码AI，来自Fable 5的编码跟踪：llama.cpp、VS Code和OpenCode的步骤式设置。不需要API密钥。",
-  "https://github.com/arkanapatrick/AI-Waifu-Generator": "AI 虚拟女友生成器：创建一个聊天、记住你并发送图片的动漫女友（或男友）。不是流媒体网站或 API，无需代码。18+. 收藏"
+  "https://github.com/RitOnchain/opentick": "使用 Anthropic 的 Rattle 编写的开源 TradingView 替代品，仅一个本地二进制文件。130 KB 的 UI，约 8 MB 的 RAM，0 依赖项。不需要注册，不需要 API 密钥"
 };
