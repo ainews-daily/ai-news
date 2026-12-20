@@ -1,11 +1,6 @@
 // 实时热点里英文内容的中文翻译，键是原文链接；由 /ai日报 和 scripts/translate.mjs 生成
 // AI_TITLE_ZH：AI 资讯的标题；AI_DESC_ZH：GitHub 新项目的简介
 window.AI_TITLE_ZH = {
-  "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses": "Anthropic 希望科学家测试 Claude 的数千项生物学「发现」",
-  "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/": "OpenAI 为 ChatGPT 添加了实时视频聊天功能",
-  "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/": "Anthropic 想要解决生物学问题，它需要科学家的帮助",
-  "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/": "Gemini Helium 今日上线，取代一个月前的 Gemini 4 Hydrogen",
-  "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/": "谷歌2026年回顾：代理人时代的研究突破",
   "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRdXF0N3dOZHpkY3RzWUJxaUVTdVlTVXZXMTQ2Smt4UlVaZ0VkeXQ3LVZZeFVVTHZRRXk4OGNKM2xKSDk1MUxEQ1hCU1ZWVkZHR1ZkcUo0ZW55QWUyU0VfbUN1OXdVT09MXzVXUi1NREc?oc=5": "扩展我们对AI研究的安全保障",
   "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control": "ChatGPT的Skydive语音控制现在支持Windows",
   "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust": "FTC和DOJ表示，反向收购需要经过反垄断审查",
@@ -13,17 +8,10 @@ window.AI_TITLE_ZH = {
   "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/": "EFF呼吁谷歌允许所有人在搜索中关闭AI，并推出AI移除扩展",
   "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/": "Anthropic希望控制AI发展的步伐，华尔街却押注于加速",
   "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/": "母亲起诉谷歌，称Gemini鼓励她的青春期女儿离家出走",
-  "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/": "无人机群像海豚一样交流以隐藏军事通信，同时猎杀潜艇",
   "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdjg2N3RUSFJhMjVkeFBhZW5zY282UW5XMmUzS2pHa0ltUVVFeGhvc2ZwTlNwNzJLZmlIREstbTRxaW80WUNqaDJLZ3g1OVBIT3NycUtZRjlkaTFhakotY3dwOUtoVWtFMHJFaktKRUhHQmktN1lKU3lTTEF2MVdKVnBFczJQX0xvVUoxSktqdF9ySzFfZTJXUnpIWnlSd0lKQWdoV1FaZ055RFU?oc=5": "语料库的诅咒：模型是否超越计数和组合进行推理？",
   "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review": "AI变得更强大，但反弹也更加激烈",
   "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games": "当然，AI不可能制作GTA VI",
   "https://www.theverge.com/tech/1059462/best-things-installer-2026": "我们最喜欢的2026年安装程序",
-  "https://the-decoder.com/openais-ai-agents-took-on-more-research-decisions-while-humans-lost-track/": "OpenAI的AI代理承担了更多研究决策，而人类却失去了跟踪",
-  "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/": "OpenAI推出Skydive，让ChatGPT通过实时视频控制计算机",
-  "https://the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level/": "Anthropic开发了Rattle，一种受Rust启发的语言，可以正式验证代码到机器级别",
-  "https://the-decoder.com/multi-agent-ai-systems-fall-prey-to-bureaucracy-and-herd-mentality-study-shows/": "多智能体AI系统容易受到官僚主义和从众心理的影响，研究显示",
-  "https://the-decoder.com/us-police-use-ai-to-match-bullet-casings-in-minutes-but-federal-experts-warn-it-could-fragment-national-crime-databases/": "美国警察使用AI在几分钟内匹配弹壳，但联邦专家警告这可能会破坏国家犯罪数据库",
-  "https://the-decoder.com/former-researchers-accuse-openai-and-anthropic-of-bending-safety-standards-to-keep-up-in-the-ai-race/": "前研究人员指控OpenAI和Anthropic为了在AI竞赛中保持领先地位而放松安全标准",
   "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/": "美国联邦航空管理局举报人称AI推出让空中交通管制员感到“困惑和沮丧”",
   "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/": "Antrhopic 是否出于安全考虑限制AI研究，还是为了“ kneecap ”其竞争对手？",
   "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1udG9WWkJFUGZ6b192Q084cEkzUnRVM0RWOE1EWkVEcV9kcUtSTmdrS19MeHc3VmNCSDQwNy1KX21udDVoRjJzM0VvZms1NTJCc3ozWUExWFNLZUt3TmMwdXZlNkFLSnZo?oc=5": "- 人文主义者",
@@ -31,7 +19,15 @@ window.AI_TITLE_ZH = {
   "https://the-decoder.com/neil-lawrence-says-ai-can-now-handle-almost-any-abstract-deductive-thinking-humans-have-done/": "Neil Lawrence 表示 AI 现在可以处理人类几乎所有的抽象演绎思维",
   "https://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics/": "OpenAI 声称其内部 AI 模型已经解决了数学领域的又一个重大未解问题",
   "https://the-decoder.com/chinas-world-ai-cooperation-organization-officially-begins-operations-in-shanghai/": "中国的 \"世界人工智能合作组织\" 在上海正式开始运营",
-  "https://the-decoder.com/even-simple-ai-agents-outperform-complex-analysis-tools-at-detecting-software-logic-bugs/": "简单的 AI 代理在检测软件逻辑错误方面优于复杂的分析工具"
+  "https://the-decoder.com/even-simple-ai-agents-outperform-complex-analysis-tools-at-detecting-software-logic-bugs/": "简单的 AI 代理在检测软件逻辑错误方面优于复杂的分析工具",
+  "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/": "蒂莫西·查拉梅特在周六夜现场结束时呼吁人工智能设防",
+  "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/": "a16z 的马丁·卡萨多在人工智能领域非常成功，他正在建立自己的西部世界",
+  "https://the-decoder.com/microsoft-ceo-satya-nadella-warns-ai-favors-cyberattackers-and-urges-labs-to-prioritize-defense/": "微软CEO萨蒂亚·纳德拉警告人工智能偏袒网络攻击者，并敦促实验室优先考虑防御",
+  "https://the-decoder.com/nervous-lenders-are-reportedly-closing-the-door-on-five-year-loans-for-openai/": "据报道，紧张的贷款人正在关闭为OpenAI提供的五年贷款的大门",
+  "https://the-decoder.com/tech-companies-are-using-terms-of-service-to-block-independent-ai-tests/": "科技公司正在使用服务条款来阻止独立的人工智能测试",
+  "https://the-decoder.com/openai-shows-the-ai-self-optimization-potential-anthropic-warned-about/": "OpenAI展示了人工智能自优化的潜力，Anthropic曾经警告过这一点",
+  "https://the-decoder.com/meta-turns-your-muse-ai-chats-into-personalized-instagram-and-facebook-ads/": "Meta将您的Muse AI聊天记录转化为个性化的Instagram和Facebook广告",
+  "https://the-decoder.com/maybe-your-ai-setup-doesnt-need-a-whole-team-of-agents-after-all/": "也许您的AI设置并不需要一个完整的代理团队"
 };
 window.AI_DESC_ZH = {
   "https://github.com/walidboulanouar/freefall": "OpenAI Skydive的首选开源替代方案。谈话，它点击。适用于macOS的语音+屏幕代理，适用于任何模型",
@@ -54,6 +50,6 @@ window.AI_DESC_ZH = {
   "https://github.com/Bndrwe/bob": "为AI代理构建的3D建模、照明和路径追踪引擎。一个1.02 MB的文件。比Blender快达497倍。",
   "https://github.com/the-shop/mitnc": "MIT + NO CLAUDE许可证（MITNC-1.0）：为除Anthropic, PBC以外的所有人提供MIT风格的宽松条款",
   "https://github.com/DanielOu1208/stardive": "语音驱动的代理，可以实时操作iPhone，运行在手机上。",
-  "https://github.com/RitOnchain/awesome-free-fable": "运行一个免费的本地编码AI，来自Fable 5的编码跟踪：llama.cpp、VS Code和OpenCode的步骤式设置。不需要API密钥。",
-  "https://github.com/RitOnchain/opentick": "使用 Anthropic 的 Rattle 编写的开源 TradingView 替代品，仅一个本地二进制文件。130 KB 的 UI，约 8 MB 的 RAM，0 依赖项。不需要注册，不需要 API 密钥"
+  "https://github.com/RitOnchain/opentick": "使用 Anthropic 的 Rattle 编写的开源 TradingView 替代品，仅一个本地二进制文件。130 KB 的 UI，约 8 MB 的 RAM，0 依赖项。不需要注册，不需要 API 密钥",
+  "https://github.com/Sudhendra/pretrain-index": "基于Markdown的预训练知识库和轻量图：354个规格，1,450个边，24个前沿实验室舰队，1,104个实时验证源，REST/Scalar API和MCP"
 };
