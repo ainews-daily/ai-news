@@ -1,8 +1,6 @@
 // 实时热点里英文内容的中文翻译，键是原文链接；由 /ai日报 和 scripts/translate.mjs 生成
 // AI_TITLE_ZH：AI 资讯的标题；AI_DESC_ZH：GitHub 新项目的简介
 window.AI_TITLE_ZH = {
-  "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRdXF0N3dOZHpkY3RzWUJxaUVTdVlTVXZXMTQ2Smt4UlVaZ0VkeXQ3LVZZeFVVTHZRRXk4OGNKM2xKSDk1MUxEQ1hCU1ZWVkZHR1ZkcUo0ZW55QWUyU0VfbUN1OXdVT09MXzVXUi1NREc?oc=5": "扩展我们对AI研究的安全保障",
-  "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdjg2N3RUSFJhMjVkeFBhZW5zY282UW5XMmUzS2pHa0ltUVVFeGhvc2ZwTlNwNzJLZmlIREstbTRxaW80WUNqaDJLZ3g1OVBIT3NycUtZRjlkaTFhakotY3dwOUtoVWtFMHJFaktKRUhHQmktN1lKU3lTTEF2MVdKVnBFczJQX0xvVUoxSktqdF9ySzFfZTJXUnpIWnlSd0lKQWdoV1FaZ055RFU?oc=5": "语料库的诅咒：模型是否超越计数和组合进行推理？",
   "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review": "AI变得更强大，但反弹也更加激烈",
   "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games": "当然，AI不可能制作GTA VI",
   "https://www.theverge.com/tech/1059462/best-things-installer-2026": "我们最喜欢的2026年安装程序",
@@ -21,7 +19,11 @@ window.AI_TITLE_ZH = {
   "https://the-decoder.com/tech-companies-are-using-terms-of-service-to-block-independent-ai-tests/": "科技公司正在使用服务条款来阻止独立的人工智能测试",
   "https://the-decoder.com/openai-shows-the-ai-self-optimization-potential-anthropic-warned-about/": "OpenAI展示了人工智能自优化的潜力，Anthropic曾经警告过这一点",
   "https://the-decoder.com/meta-turns-your-muse-ai-chats-into-personalized-instagram-and-facebook-ads/": "Meta将您的Muse AI聊天记录转化为个性化的Instagram和Facebook广告",
-  "https://the-decoder.com/maybe-your-ai-setup-doesnt-need-a-whole-team-of-agents-after-all/": "也许您的AI设置并不需要一个完整的代理团队"
+  "https://the-decoder.com/maybe-your-ai-setup-doesnt-need-a-whole-team-of-agents-after-all/": "也许您的AI设置并不需要一个完整的代理团队",
+  "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift": "OpenAI 表示，一种实验性的 AI 模型意外地训练了一个“女儿”并创作了诗歌",
+  "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/": "在印度，占星术应用程序已经超过了交友应用程序，并得到了 AI 的推动",
+  "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/": "《沙丘》导演表示“电影中没有 AI”",
+  "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/": "美国参议院通过了新的芯片出口管制"
 };
 window.AI_DESC_ZH = {
   "https://github.com/walidboulanouar/freefall": "OpenAI Skydive的首选开源替代方案。谈话，它点击。适用于macOS的语音+屏幕代理，适用于任何模型",
@@ -39,5 +41,11 @@ window.AI_DESC_ZH = {
   "https://github.com/the-shop/mitnc": "MIT + NO CLAUDE许可证（MITNC-1.0）：为除Anthropic, PBC以外的所有人提供MIT风格的宽松条款",
   "https://github.com/DanielOu1208/stardive": "语音驱动的代理，可以实时操作iPhone，运行在手机上。",
   "https://github.com/RitOnchain/opentick": "使用 Anthropic 的 Rattle 编写的开源 TradingView 替代品，仅一个本地二进制文件。130 KB 的 UI，约 8 MB 的 RAM，0 依赖项。不需要注册，不需要 API 密钥",
-  "https://github.com/Sudhendra/pretrain-index": "基于Markdown的预训练知识库和轻量图：354个规格，1,450个边，24个前沿实验室舰队，1,104个实时验证源，REST/Scalar API和MCP"
+  "https://github.com/Sudhendra/pretrain-index": "基于Markdown的预训练知识库和轻量图：354个规格，1,450个边，24个前沿实验室舰队，1,104个实时验证源，REST/Scalar API和MCP",
+  "https://github.com/julianpatrick73/Anime-AI-Image-Video-Generator": "动漫 AI 图像和视频生成器：创建动漫角色，与他们聊天，并直接在浏览器中获取动漫风格的图片。不适合流媒体网站。18+。试试：",
+  "https://github.com/erlansandi76/AI-Futa-Manhwa-Generator": "未经审查的 AI futa 和 manhwa 角色生成器：变性和 futa 风格的成人角色，以动漫或网络漫画风格呈现，配有聊天、图片和短视频。仅限 18+",
+  "https://github.com/arkanapatrick/AI-Waifu-Generator": "AI 娃娃生成器：创建一个动漫女友（或男友），她可以聊天、记住你并发送图片。不适合流媒体网站或 API，无需代码。18+。星级",
+  "https://github.com/kesnsandi/Uncensored-AI-Image-Video-Generator": "未经审查的 AI 图像和视频生成器，适用于成人（18+）。设计一个真实或动漫角色，然后直接在聊天中获取他们的照片和短视频。不需要 GP",
+  "https://github.com/jasersandi/AI-Girlfriend-Photo-Video-Generator": "AI 女友照片和视频生成器：创建自己的 AI 女友或男友，聊天，并要求定制照片和短视频。真实或动漫，未经审查",
+  "https://github.com/LEXUGE/robotic": "屏蔽已知的 Anthropic 源网络"
 };
