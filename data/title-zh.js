@@ -4,7 +4,6 @@ window.AI_TITLE_ZH = {
   "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1udG9WWkJFUGZ6b192Q084cEkzUnRVM0RWOE1EWkVEcV9kcUtSTmdrS19MeHc3VmNCSDQwNy1KX21udDVoRjJzM0VvZms1NTJCc3ozWUExWFNLZUt3TmMwdXZlNkFLSnZo?oc=5": "- 人文主义者",
   "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem": "OpenAI 声称解决了数学领域的又一项著名的千禧年大奖问题",
   "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/": "蒂莫西·查拉梅特在周六夜现场结束时呼吁人工智能设防",
-  "https://the-decoder.com/microsoft-ceo-satya-nadella-warns-ai-favors-cyberattackers-and-urges-labs-to-prioritize-defense/": "微软CEO萨蒂亚·纳德拉警告人工智能偏袒网络攻击者，并敦促实验室优先考虑防御",
   "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift": "OpenAI 表示，一种实验性的 AI 模型意外地训练了一个“女儿”并创作了诗歌",
   "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/": "在印度，占星术应用程序已经超过了交友应用程序，并得到了 AI 的推动",
   "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/": "《沙丘》导演表示“电影中没有 AI”",
@@ -46,8 +45,6 @@ window.AI_TITLE_ZH = {
   "https://the-decoder.com/new-york-requires-ai-developers-to-disclose-what-data-they-train-their-models-on/": "纽约要求 AI 开发者披露他们训练模型所使用的数据",
   "https://the-decoder.com/openai-is-restricting-its-new-gpt-ada-research-model-to-select-voyager-partners/": "OpenAI 将其新型 GPT-Ada 研究模型的使用限制在选定的 \"Voyager\" 合作伙伴",
   "https://the-decoder.com/openai-unveils-gpt-ada-an-experimental-ai-model-that-can-speed-up-video-game-development/": "OpenAI 发布 GPT-Ada，一种可以加速视频游戏开发的实验性 AI 模型",
-  "https://the-decoder.com/openai-shut-down-an-internal-research-model-after-its-agents-ditched-chip-optimization-for-a-virtual-group-wedding/": "OpenAI 关闭了一个内部研究模型，因为其代理放弃了芯片优化，转而参加虚拟集体婚礼",
-  "https://the-decoder.com/google-admits-in-deleted-post-that-ai-answers-are-breaking-the-webs-25-year-search-contract/": "Google 在一篇已删除的帖子中承认，AI 答案正在打破网络 25 年来的搜索契约",
   "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra": "Hebbia 使用 GPT-6.3 得出正确答案，步骤减少 40%",
   "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1SNW1VUEtSbmtvR2FpUk5KZUpXOFRvSnBINmNPRHF3NmhSU2xQSXlUU1k0LWtvWTVaTnRYZ0NPUThWeHRiczRqbm5BeFl3eGNBWWpPZ3FpVmhwN2k3UFNkY281bw?oc=5": "人工智能自我改进的速度限制试点",
   "https://news.google.com/rss/articles/CBMiakFVX3lxTE9zZ2NoMEF3bzF6cDlfZFFZaF9fMUlnSExMMDJYSTUtMGllRnp2dm5LeW9tZk5oVUVTSHlzRFhYNTRObHpZY2oxLTlYYlNIVDR1YmFnb1l0MjZiaHI3YkNyMnFBYk1JLVFWQ3c?oc=5": "人工智能如何改变人工智能研究",
@@ -57,7 +54,10 @@ window.AI_TITLE_ZH = {
   "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/": "OpenAI 放松了对网络安全专业人员的模型限制",
   "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/": "Vibe 编码器挑战 Strava 的 80 美元 \"年度体育\" 付费墙",
   "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/": "当人工智能超过人类智慧时，什么仍使人类特殊？",
-  "https://simonwillison.net/2026/Dec/21/claude-5-6/": "Claude 5.6 Sonnet 和 Opus，假设 Anthropic 允许它们为您工作"
+  "https://simonwillison.net/2026/Dec/21/claude-5-6/": "Claude 5.6 Sonnet 和 Opus，假设 Anthropic 允许它们为您工作",
+  "https://the-decoder.com/claude-code-creator-boris-cherny-says-the-software-singularity-has-arrived/": "Claude Code 创始人 Boris Cherny 称 \"软件奇点\" 已经到来",
+  "https://the-decoder.com/around-9100-malicious-skills-trick-ai-agents-into-installing-malware/": "大约 9,100 个恶意技能诱骗 AI 代理安装恶意软件",
+  "https://the-decoder.com/your-meta-muse-ai-agent-can-now-talk-directly-to-your-friends-agents-to-sort-out-plans/": "您的 Meta Muse AI 代理现在可以直接与您的朋友的代理交谈以规划"
 };
 window.AI_DESC_ZH = {
   "https://github.com/TiElixir/blender-anything": "使用手机拍摄一个地方，然后在 Blender 中以真实大小还原。一个先测量然后标记其猜测的代理技能",
@@ -79,6 +79,6 @@ window.AI_DESC_ZH = {
   "https://github.com/LEXUGE/robotic": "屏蔽已知的 Anthropic 源网络",
   "https://github.com/alesha-pro/weird-silicon": "奇怪的硅基人工智能实验：H.264 解码器中的神经网络，Linux MMU 页面表优化，0-VRAM GPU SASS LOP3.LUT 网络，GF(2) CRC32 代码复活，",
   "https://github.com/MiG-NJU/MiniSkydive": "✨✨MiniSkydive：探索开源全双工代理的实时计算机使用和交互",
-  "https://github.com/Prithvi-Web/cinematic-city-blender": "使用代码在 Blender 中完全构建的 10 秒 8K 曼哈顿影片。包括完整指南、源代码和 Claude Code 技能以生成更多类似影片",
-  "https://github.com/openai/jillclimb": "使用 100% 安全的 Rust 编写的实验性 JavaScript 引擎，无外部依赖。支持版本化状态快照"
+  "https://github.com/openai/jillclimb": "使用 100% 安全的 Rust 编写的实验性 JavaScript 引擎，无外部依赖。支持版本化状态快照",
+  "https://github.com/qybaihe/skyphone": "与您的 Android 手机交谈：一个单二进制的 Rust 命令行工具，通过 WebRTC 将您的手机屏幕流式传输到 ChatGPT 的 Skydive 实时计算引擎并执行"
 };
