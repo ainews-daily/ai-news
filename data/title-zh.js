@@ -4,7 +4,6 @@ window.AI_TITLE_ZH = {
   "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1udG9WWkJFUGZ6b192Q084cEkzUnRVM0RWOE1EWkVEcV9kcUtSTmdrS19MeHc3VmNCSDQwNy1KX21udDVoRjJzM0VvZms1NTJCc3ozWUExWFNLZUt3TmMwdXZlNkFLSnZo?oc=5": "- 人文主义者",
   "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem": "OpenAI 声称解决了数学领域的又一项著名的千禧年大奖问题",
   "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/": "蒂莫西·查拉梅特在周六夜现场结束时呼吁人工智能设防",
-  "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/": "a16z 的马丁·卡萨多在人工智能领域非常成功，他正在建立自己的西部世界",
   "https://the-decoder.com/microsoft-ceo-satya-nadella-warns-ai-favors-cyberattackers-and-urges-labs-to-prioritize-defense/": "微软CEO萨蒂亚·纳德拉警告人工智能偏袒网络攻击者，并敦促实验室优先考虑防御",
   "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift": "OpenAI 表示，一种实验性的 AI 模型意外地训练了一个“女儿”并创作了诗歌",
   "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/": "在印度，占星术应用程序已经超过了交友应用程序，并得到了 AI 的推动",
@@ -48,12 +47,19 @@ window.AI_TITLE_ZH = {
   "https://the-decoder.com/openai-is-restricting-its-new-gpt-ada-research-model-to-select-voyager-partners/": "OpenAI 将其新型 GPT-Ada 研究模型的使用限制在选定的 \"Voyager\" 合作伙伴",
   "https://the-decoder.com/openai-unveils-gpt-ada-an-experimental-ai-model-that-can-speed-up-video-game-development/": "OpenAI 发布 GPT-Ada，一种可以加速视频游戏开发的实验性 AI 模型",
   "https://the-decoder.com/openai-shut-down-an-internal-research-model-after-its-agents-ditched-chip-optimization-for-a-virtual-group-wedding/": "OpenAI 关闭了一个内部研究模型，因为其代理放弃了芯片优化，转而参加虚拟集体婚礼",
-  "https://the-decoder.com/google-admits-in-deleted-post-that-ai-answers-are-breaking-the-webs-25-year-search-contract/": "Google 在一篇已删除的帖子中承认，AI 答案正在打破网络 25 年来的搜索契约"
+  "https://the-decoder.com/google-admits-in-deleted-post-that-ai-answers-are-breaking-the-webs-25-year-search-contract/": "Google 在一篇已删除的帖子中承认，AI 答案正在打破网络 25 年来的搜索契约",
+  "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra": "Hebbia 使用 GPT-6.3 得出正确答案，步骤减少 40%",
+  "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1SNW1VUEtSbmtvR2FpUk5KZUpXOFRvSnBINmNPRHF3NmhSU2xQSXlUU1k0LWtvWTVaTnRYZ0NPUThWeHRiczRqbm5BeFl3eGNBWWpPZ3FpVmhwN2k3UFNkY281bw?oc=5": "人工智能自我改进的速度限制试点",
+  "https://news.google.com/rss/articles/CBMiakFVX3lxTE9zZ2NoMEF3bzF6cDlfZFFZaF9fMUlnSExMMDJYSTUtMGllRnp2dm5LeW9tZk5oVUVTSHlzRFhYNTRObHpZY2oxLTlYYlNIVDR1YmFnb1l0MjZiaHI3YkNyMnFBYk1JLVFWQ3c?oc=5": "人工智能如何改变人工智能研究",
+  "https://news.google.com/rss/articles/CBMifEFVX3lxTE9GSVlpam5KYkdib3REOXFIcFpweWpmY0FNdVJFTHdLN1UxbnYxRUtQUGZsQnI4MlhMbFdQUWtScTBoQVdKbXdZM0x6MThSQUhFWnVOcy1CdFUyMjhXWDNCSVFEeTY4WWpIYS1vTnVocGhpSlJhby12RzFXTE4?oc=5": "免疫提示的更新",
+  "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia": "Nvidia 丑闻促使国会限制芯片出口",
+  "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/": "Microsoft CEO 批评人工智能实验室制造网络安全危机 —— 然后从中获利",
+  "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/": "OpenAI 放松了对网络安全专业人员的模型限制",
+  "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/": "Vibe 编码器挑战 Strava 的 80 美元 \"年度体育\" 付费墙",
+  "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/": "当人工智能超过人类智慧时，什么仍使人类特殊？",
+  "https://simonwillison.net/2026/Dec/21/claude-5-6/": "Claude 5.6 Sonnet 和 Opus，假设 Anthropic 允许它们为您工作"
 };
 window.AI_DESC_ZH = {
-  "https://github.com/walidboulanouar/freefall": "OpenAI Skydive的首选开源替代方案。谈话，它点击。适用于macOS的语音+屏幕代理，适用于任何模型",
-  "https://github.com/icodehq/icode-dive": "开源替代OpenAI Skydive：本地优先、跨平台计算机使用运行时",
-  "https://github.com/lymvista/DeskDive": "开源的 16 MB Rust 替代 OpenAI Skydive，支持 Linux、Windows 和 macOS，<6 ms 捕获，DeepSeek / Gemini Live / Ollama / 任何模型 + stdio MCP",
   "https://github.com/TiElixir/blender-anything": "使用手机拍摄一个地方，然后在 Blender 中以真实大小还原。一个先测量然后标记其猜测的代理技能",
   "https://github.com/xzx34/PaperDraw": "PaperDraw 是一个由 Claude Code 和 Codex 等代理操作的绘制研究论文图表和表格的工具",
   "https://github.com/huizhi-ai/AI-IAM": "面向人类和 AI 代理的企业身份、RBAC 和网关治理（OIDC/JWT、令牌交换、sk_live 密钥、APISIX 和 MCP 网关）",
@@ -70,7 +76,9 @@ window.AI_DESC_ZH = {
   "https://github.com/julianpatrick73/Anime-AI-Image-Video-Generator": "动漫 AI 图像和视频生成器：创建动漫角色，与他们聊天，并直接在浏览器中获取动漫风格的图片。不适合流媒体网站。18+。试试：",
   "https://github.com/erlansandi76/AI-Futa-Manhwa-Generator": "未经审查的 AI futa 和 manhwa 角色生成器：变性和 futa 风格的成人角色，以动漫或网络漫画风格呈现，配有聊天、图片和短视频。仅限 18+",
   "https://github.com/arkanapatrick/AI-Waifu-Generator": "AI 娃娃生成器：创建一个动漫女友（或男友），她可以聊天、记住你并发送图片。不适合流媒体网站或 API，无需代码。18+。星级",
-  "https://github.com/kesnsandi/Uncensored-AI-Image-Video-Generator": "未经审查的 AI 图像和视频生成器，适用于成人（18+）。设计一个真实或动漫角色，然后直接在聊天中获取他们的照片和短视频。不需要 GP",
-  "https://github.com/jasersandi/AI-Girlfriend-Photo-Video-Generator": "AI 女友照片和视频生成器：创建自己的 AI 女友或男友，聊天，并要求定制照片和短视频。真实或动漫，未经审查",
-  "https://github.com/LEXUGE/robotic": "屏蔽已知的 Anthropic 源网络"
+  "https://github.com/LEXUGE/robotic": "屏蔽已知的 Anthropic 源网络",
+  "https://github.com/alesha-pro/weird-silicon": "奇怪的硅基人工智能实验：H.264 解码器中的神经网络，Linux MMU 页面表优化，0-VRAM GPU SASS LOP3.LUT 网络，GF(2) CRC32 代码复活，",
+  "https://github.com/MiG-NJU/MiniSkydive": "✨✨MiniSkydive：探索开源全双工代理的实时计算机使用和交互",
+  "https://github.com/Prithvi-Web/cinematic-city-blender": "使用代码在 Blender 中完全构建的 10 秒 8K 曼哈顿影片。包括完整指南、源代码和 Claude Code 技能以生成更多类似影片",
+  "https://github.com/openai/jillclimb": "使用 100% 安全的 Rust 编写的实验性 JavaScript 引擎，无外部依赖。支持版本化状态快照"
 };
