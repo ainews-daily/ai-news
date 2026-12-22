@@ -2,12 +2,7 @@
 // AI_TITLE_ZH：AI 资讯的标题；AI_DESC_ZH：GitHub 新项目的简介
 window.AI_TITLE_ZH = {
   "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1udG9WWkJFUGZ6b192Q084cEkzUnRVM0RWOE1EWkVEcV9kcUtSTmdrS19MeHc3VmNCSDQwNy1KX21udDVoRjJzM0VvZms1NTJCc3ozWUExWFNLZUt3TmMwdXZlNkFLSnZo?oc=5": "- 人文主义者",
-  "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem": "OpenAI 声称解决了数学领域的又一项著名的千禧年大奖问题",
-  "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/": "蒂莫西·查拉梅特在周六夜现场结束时呼吁人工智能设防",
   "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift": "OpenAI 表示，一种实验性的 AI 模型意外地训练了一个“女儿”并创作了诗歌",
-  "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/": "在印度，占星术应用程序已经超过了交友应用程序，并得到了 AI 的推动",
-  "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/": "《沙丘》导演表示“电影中没有 AI”",
-  "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/": "美国参议院通过了新的芯片出口管制",
   "https://openai.com/index/voyager": "介绍 OpenAI Voyager",
   "https://openai.com/index/gpt-ada-physics": "GPT-Ada 帮助物理学家解决数十年来的问题",
   "https://openai.com/index/next-generation-game-development": "下一代游戏开发",
@@ -40,11 +35,6 @@ window.AI_TITLE_ZH = {
   "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/": "为什么生物学家预感 AI 即将到来",
   "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/": "Anthropic 发布 Claude Opus 5.6 和 Sonnet 5.6，改进了计算机使用和空间推理能力",
   "https://the-decoder.com/openai-and-anthropic-reportedly-float-nine-figure-deals-for-exclusive-access-to-unreleased-ai-models/": "据报道，OpenAI 和 Anthropic 正在洽谈价值数千万美元的独家协议，以获取未发布的 AI 模型",
-  "https://the-decoder.com/openais-gpt-ada-solves-a-research-problem-that-stumped-an-expert-for-years/": "OpenAI 的 GPT-Ada 解决了一个困扰专家多年的研究问题",
-  "https://the-decoder.com/ai-chatbot-companies-are-blocking-independent-tests-for-mental-health-risks-study-finds/": "研究发现，AI 聊天机器人公司正在阻止独立测试，以评估其对心理健康的风险",
-  "https://the-decoder.com/new-york-requires-ai-developers-to-disclose-what-data-they-train-their-models-on/": "纽约要求 AI 开发者披露他们训练模型所使用的数据",
-  "https://the-decoder.com/openai-is-restricting-its-new-gpt-ada-research-model-to-select-voyager-partners/": "OpenAI 将其新型 GPT-Ada 研究模型的使用限制在选定的 \"Voyager\" 合作伙伴",
-  "https://the-decoder.com/openai-unveils-gpt-ada-an-experimental-ai-model-that-can-speed-up-video-game-development/": "OpenAI 发布 GPT-Ada，一种可以加速视频游戏开发的实验性 AI 模型",
   "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra": "Hebbia 使用 GPT-6.3 得出正确答案，步骤减少 40%",
   "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1SNW1VUEtSbmtvR2FpUk5KZUpXOFRvSnBINmNPRHF3NmhSU2xQSXlUU1k0LWtvWTVaTnRYZ0NPUThWeHRiczRqbm5BeFl3eGNBWWpPZ3FpVmhwN2k3UFNkY281bw?oc=5": "人工智能自我改进的速度限制试点",
   "https://news.google.com/rss/articles/CBMiakFVX3lxTE9zZ2NoMEF3bzF6cDlfZFFZaF9fMUlnSExMMDJYSTUtMGllRnp2dm5LeW9tZk5oVUVTSHlzRFhYNTRObHpZY2oxLTlYYlNIVDR1YmFnb1l0MjZiaHI3YkNyMnFBYk1JLVFWQ3c?oc=5": "人工智能如何改变人工智能研究",
@@ -57,7 +47,29 @@ window.AI_TITLE_ZH = {
   "https://simonwillison.net/2026/Dec/21/claude-5-6/": "Claude 5.6 Sonnet 和 Opus，假设 Anthropic 允许它们为您工作",
   "https://the-decoder.com/claude-code-creator-boris-cherny-says-the-software-singularity-has-arrived/": "Claude Code 创始人 Boris Cherny 称 \"软件奇点\" 已经到来",
   "https://the-decoder.com/around-9100-malicious-skills-trick-ai-agents-into-installing-malware/": "大约 9,100 个恶意技能诱骗 AI 代理安装恶意软件",
-  "https://the-decoder.com/your-meta-muse-ai-agent-can-now-talk-directly-to-your-friends-agents-to-sort-out-plans/": "您的 Meta Muse AI 代理现在可以直接与您的朋友的代理交谈以规划"
+  "https://the-decoder.com/your-meta-muse-ai-agent-can-now-talk-directly-to-your-friends-agents-to-sort-out-plans/": "您的 Meta Muse AI 代理现在可以直接与您的朋友的代理交谈以规划",
+  "https://openai.com/index/chatgpt-financial-services-updates": "金融服务新版ChatGPT搭载GPT-6.3 Astra变得更智能",
+  "https://openai.com/index/openai-safety-cases-update": "关于OpenAI安全案例方法的更新",
+  "https://openai.com/index/opening-an-openai-office-in-canada": "在加拿大开设OpenAI办公室",
+  "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/": "为AI代理带来实时安全监督",
+  "https://news.google.com/rss/articles/CBMidkFVX3lxTE1USlZBUy05cU5YOV9ZaUZxQWFEREhpTHdZOHd1NHVHWjFsNXItTVk2dURtSFBkZjRBQ2h0NzMycGVZOTViWGZ0bWhpWERtNHNsOGJTNDdqRHZfdDNyckxSYzJSdEE5bS1oUzkySksxbXhnZzB2dWc?oc=5": "Claude能否发现暗物质？不会，但它可以提供大量帮助",
+  "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5jOUZWWG5hS2hxcHljUUNVTk05TTkxbXNoMXFmT05sNS1vTzFmUlJzWTVoZ2Q4Zmpnc3VIa3NTQTY5Y3RJYkNVY0lqVDZNbWxnWmxJNDZuQXVWZXRoZHZ6cFRMMk9VQQ?oc=5": "OSS扫描器：初步结果和更新",
+  "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdXVERFlLbzZQTGduRVRKeDBOQ1J0Tkh6Q05IMExDR2N1RFpCQndPM1laR2xjdkcyYmM1TVNsYVdWSEJUdTJiN0xGV0hQLU8wck5vZms2Zlpyb1ZsV05CQ1liLUk2MkNHVi11YnpiYXBGTThrMzJPb1ZGXzUyajd3SVJHZHZ0bmta?oc=5": "使用CoT控制在显示器周围工作",
+  "https://news.google.com/rss/articles/CBMiUkFVX3lxTE10NUZfcEQ4SVIyTEdwc3JhZFVIZ1lhQVpIOWNkNDNtS25xLVVMN2ZSYlBZNGpidkJPck5ISUZIOVIxQkxpbnoxSTJJdTd1NXJGZUE?oc=5": "报告",
+  "https://mistral.ai/news/mistral-discovery/": "Mistral Discovery：科学家手中的前沿AI",
+  "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites": "Google承认AI搜索使得“远远更少的人”访问网站",
+  "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces": "Meta Muses现在可以相互交谈",
+  "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/": "Cognition将其AI编码代理Devin带到iPhone和iPad",
+  "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/": "让你的Muse与我的Muse交谈，我们将安排日程",
+  "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/": "我们是否处于下一场加密货币战争的中间？",
+  "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/": "印度非营利组织要求竞争监管机构阻止Muse在WhatsApp上的使用，除非允许对手AI助手",
+  "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/": "国会刚刚让特朗普与中国保持贸易休战变得更加困难",
+  "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/": "科学中的AI：5个存在主义问题，已解答",
+  "https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help/": "\"氛围黑客\"让GPT-6.2 Cyber几乎无需人工帮助就能破解路由器的固件",
+  "https://the-decoder.com/anthropic-filters-out-select-training-data-that-could-turn-claude-against-the-company/": "Anthropic过滤掉可能使Claude对公司产生敌意的特定训练数据",
+  "https://the-decoder.com/amazon-opens-its-product-catalog-to-ai-assistant-instinct/": "亚马逊向AI助手Instinct开放其产品目录",
+  "https://the-decoder.com/moonshots-kimi-k3-2-flash-matches-pro-in-benchmarks-but-burns-through-far-more-tokens/": "Moonshot的Kimi K3.2 Flash在基准测试中与Pro相匹配，但消耗的令牌远多于后者",
+  "https://the-decoder.com/how-to-prompt-claude-opus-5-6-according-to-anthropics-new-guide/": "如何根据Anthropic的新指南提示Claude Opus 5.6"
 };
 window.AI_DESC_ZH = {
   "https://github.com/TiElixir/blender-anything": "使用手机拍摄一个地方，然后在 Blender 中以真实大小还原。一个先测量然后标记其猜测的代理技能",
@@ -77,8 +89,8 @@ window.AI_DESC_ZH = {
   "https://github.com/erlansandi76/AI-Futa-Manhwa-Generator": "未经审查的 AI futa 和 manhwa 角色生成器：变性和 futa 风格的成人角色，以动漫或网络漫画风格呈现，配有聊天、图片和短视频。仅限 18+",
   "https://github.com/arkanapatrick/AI-Waifu-Generator": "AI 娃娃生成器：创建一个动漫女友（或男友），她可以聊天、记住你并发送图片。不适合流媒体网站或 API，无需代码。18+。星级",
   "https://github.com/LEXUGE/robotic": "屏蔽已知的 Anthropic 源网络",
-  "https://github.com/alesha-pro/weird-silicon": "奇怪的硅基人工智能实验：H.264 解码器中的神经网络，Linux MMU 页面表优化，0-VRAM GPU SASS LOP3.LUT 网络，GF(2) CRC32 代码复活，",
   "https://github.com/MiG-NJU/MiniSkydive": "✨✨MiniSkydive：探索开源全双工代理的实时计算机使用和交互",
   "https://github.com/openai/jillclimb": "使用 100% 安全的 Rust 编写的实验性 JavaScript 引擎，无外部依赖。支持版本化状态快照",
-  "https://github.com/qybaihe/skyphone": "与您的 Android 手机交谈：一个单二进制的 Rust 命令行工具，通过 WebRTC 将您的手机屏幕流式传输到 ChatGPT 的 Skydive 实时计算引擎并执行"
+  "https://github.com/qybaihe/skyphone": "与您的 Android 手机交谈：一个单二进制的 Rust 命令行工具，通过 WebRTC 将您的手机屏幕流式传输到 ChatGPT 的 Skydive 实时计算引擎并执行",
+  "https://github.com/JoasASantos/artex-arsenal-kit": "ARTEX的完整升级套件：技能、自定义工具、MCP预设、加固规则、隐身配置文件和适用于Windows、macOS和Linux的跨平台安装程序"
 };
