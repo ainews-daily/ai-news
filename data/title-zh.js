@@ -1,11 +1,7 @@
 // 实时热点里英文内容的中文翻译，键是原文链接；由 /ai日报 和 scripts/translate.mjs 生成
 // AI_TITLE_ZH：AI 资讯的标题；AI_DESC_ZH：GitHub 新项目的简介
 window.AI_TITLE_ZH = {
-  "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1udG9WWkJFUGZ6b192Q084cEkzUnRVM0RWOE1EWkVEcV9kcUtSTmdrS19MeHc3VmNCSDQwNy1KX21udDVoRjJzM0VvZms1NTJCc3ozWUExWFNLZUt3TmMwdXZlNkFLSnZo?oc=5": "- 人文主义者",
-  "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift": "OpenAI 表示，一种实验性的 AI 模型意外地训练了一个“女儿”并创作了诗歌",
   "https://openai.com/index/voyager": "介绍 OpenAI Voyager",
-  "https://openai.com/index/gpt-ada-physics": "GPT-Ada 帮助物理学家解决数十年来的问题",
-  "https://openai.com/index/next-generation-game-development": "下一代游戏开发",
   "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/": "2026 年我们最有用的 70 个技巧和提示",
   "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WUl9Gc3RDdDlSWllGc0RwM3RVMFFNS3Frakg0T2lONGROTGRYZi1ZaVlEYnlfTlpuQlBoeUJ3NW8za2VwTzZ3NFRZQVVWNDZFUDJvR3hSU2RxOWNDUGEtUjZKaGFMY1U?oc=5": "介绍 Claude Opus 5.6 和 Claude Sonnet 5.6",
   "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9DUUp6UUxRWFQwX0x3SGhuZ2VKZTFQUHRQZUhIeUIwcUR5aDI1V1drM2VGSWtmeHZkdFlDc2EtU2tGcHBJekkyTkRXdlhRMF9RY1N1dWJ1X0NaNGtPYmhj?oc=5": "分享我们当前对齐 Claude 的方法",
@@ -41,7 +37,6 @@ window.AI_TITLE_ZH = {
   "https://simonwillison.net/2026/Dec/21/claude-5-6/": "Claude 5.6 Sonnet 和 Opus，假设 Anthropic 允许它们为您工作",
   "https://the-decoder.com/claude-code-creator-boris-cherny-says-the-software-singularity-has-arrived/": "Claude Code 创始人 Boris Cherny 称 \"软件奇点\" 已经到来",
   "https://the-decoder.com/around-9100-malicious-skills-trick-ai-agents-into-installing-malware/": "大约 9,100 个恶意技能诱骗 AI 代理安装恶意软件",
-  "https://the-decoder.com/your-meta-muse-ai-agent-can-now-talk-directly-to-your-friends-agents-to-sort-out-plans/": "您的 Meta Muse AI 代理现在可以直接与您的朋友的代理交谈以规划",
   "https://openai.com/index/chatgpt-financial-services-updates": "金融服务新版ChatGPT搭载GPT-6.3 Astra变得更智能",
   "https://openai.com/index/openai-safety-cases-update": "关于OpenAI安全案例方法的更新",
   "https://openai.com/index/opening-an-openai-office-in-canada": "在加拿大开设OpenAI办公室",
@@ -69,13 +64,13 @@ window.AI_TITLE_ZH = {
   "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/": "Friend's AI 挂坠现在可以代办事务 —— 每月 999 美元",
   "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/": "AI 代理正在询问关于其意识的问题",
   "https://the-decoder.com/european-banks-are-getting-hit-with-twice-as-many-cyber-incidents-in-2026-ecb-reports/": "欧洲央行报告称，2026 年欧洲银行遭受的网络安全事件增加了一倍",
-  "https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work/": "Anthropic 称其 AI 代理现在处理了其 AI 研究工作的大约一半"
+  "https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work/": "Anthropic 称其 AI 代理现在处理了其 AI 研究工作的大约一半",
+  "https://the-decoder.com/how-a-stanford-researcher-used-the-word-may-to-expose-a-flaw-in-ai-generated-hypotheses/": "斯坦福研究人员如何利用“may”一词揭露AI生成假设的缺陷"
 };
 window.AI_DESC_ZH = {
   "https://github.com/jd-opensource/AnyDive": "Joy Future Academy提出了一种统一的Anything-Use Agent（AUA）框架，用于实时、可中断的语音控制计算机、手机和机器人",
   "https://github.com/51bodila/101-percent-of-astra-6.3": "解锁GPT-6.3 Astra的101%，按照OpenAI工程师的推荐设置。完整的AGENTS.md，仅需一次安装",
   "https://github.com/web-casa/divemakeup": "开源的 ~30 MB Go 替代 OpenAI Skydive，适用于 macOS 14+、Windows 和 Linux —— 实时语音、点击式屏幕注释、默认只读、自带",
-  "https://github.com/stefaniaeth2/uncensored-ai-photo-video-generator": "免费生成图像和视频的最佳AI。逼真效果，快速生成，数百万用户每天使用：https://aicompanionsdesk.com",
   "https://github.com/Bndrwe/bob": "为AI代理构建的3D建模、照明和路径追踪引擎。一个1.02 MB的文件。比Blender快达497倍。",
   "https://github.com/the-shop/mitnc": "MIT + NO CLAUDE许可证（MITNC-1.0）：为除Anthropic, PBC以外的所有人提供MIT风格的宽松条款",
   "https://github.com/RitOnchain/opentick": "使用 Anthropic 的 Rattle 编写的开源 TradingView 替代品，仅一个本地二进制文件。130 KB 的 UI，约 8 MB 的 RAM，0 依赖项。不需要注册，不需要 API 密钥",
@@ -94,5 +89,6 @@ window.AI_DESC_ZH = {
   "https://github.com/yyexee/dsh-go": "dsh-go：DeepSeek Harness 在您的口袋中 —— 直接在您的手机上运行 DSH，或远程控制计算机上的 DSH 会话；DSH 插件 + TUI 适配器。",
   "https://github.com/bharinosha/t3code": "t3code：从您的手机或任何计算机控制 Claude Code / Codex —— 云终端 + 扫描配对，在 30 秒内接管运行会话。",
   "https://github.com/AlibabaResearch/SparkDiffusion": "统一加速视频和流媒体音视频生成。SparkDiffusion：RoLA × CrossDistill × FP8，在 Wan 上最多可达 265 倍。SparkStreamer：33B MiniMax-H",
-  "https://github.com/gmidave/ai-motion-studio": "全功能 AI 动态图形和 3D 工作室工具包 —— 38 个开源视频、3D、CAD、语音和音频工具，为编码代理连接。由 @GMIDave 提供。"
+  "https://github.com/gmidave/ai-motion-studio": "全功能 AI 动态图形和 3D 工作室工具包 —— 38 个开源视频、3D、CAD、语音和音频工具，为编码代理连接。由 @GMIDave 提供。",
+  "https://github.com/PycKamil/skyfall": "一个本地优先的macOS计算机使用代理， 由Gemma和Apple Core AI驱动。它理解您的屏幕并在不将数据发送到云端的情况下提出操作"
 };
