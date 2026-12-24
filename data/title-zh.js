@@ -1,8 +1,6 @@
 // 实时热点里英文内容的中文翻译，键是原文链接；由 /ai日报 和 scripts/translate.mjs 生成
 // AI_TITLE_ZH：AI 资讯的标题；AI_DESC_ZH：GitHub 新项目的简介
 window.AI_TITLE_ZH = {
-  "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WUl9Gc3RDdDlSWllGc0RwM3RVMFFNS3Frakg0T2lONGROTGRYZi1ZaVlEYnlfTlpuQlBoeUJ3NW8za2VwTzZ3NFRZQVVWNDZFUDJvR3hSU2RxOWNDUGEtUjZKaGFMY1U?oc=5": "介绍 Claude Opus 5.6 和 Claude Sonnet 5.6",
-  "https://news.google.com/rss/articles/CBMibEFVX3lxTE9QUVhfcElRSmdMZkk2Y05pTDVCZVYwT2RlS3lzelpIbjVrVWhIUUo5SzlzMGctR3hBMDh5T0Y1dzFDcHNPMjdsek1XNk5IcW1GVkVSSWdNTGt0U010b1I0Skw3LWFHM2tkVXN2Nw?oc=5": "更新 Claude 的宪法",
   "https://openai.com/index/chatgpt-financial-services-updates": "金融服务新版ChatGPT搭载GPT-6.3 Astra变得更智能",
   "https://openai.com/index/openai-safety-cases-update": "关于OpenAI安全案例方法的更新",
   "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/": "为AI代理带来实时安全监督",
@@ -17,16 +15,12 @@ window.AI_TITLE_ZH = {
   "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/": "我们是否处于下一场加密货币战争的中间？",
   "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/": "印度非营利组织要求竞争监管机构阻止Muse在WhatsApp上的使用，除非允许对手AI助手",
   "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/": "国会刚刚让特朗普与中国保持贸易休战变得更加困难",
-  "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/": "科学中的AI：5个存在主义问题，已解答",
-  "https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help/": "\"氛围黑客\"让GPT-6.2 Cyber几乎无需人工帮助就能破解路由器的固件",
-  "https://the-decoder.com/anthropic-filters-out-select-training-data-that-could-turn-claude-against-the-company/": "Anthropic过滤掉可能使Claude对公司产生敌意的特定训练数据",
   "https://news.google.com/rss/articles/CBMie0FVX3lxTE5wVC0wSXlNMlJjbDdsOVZLVy1IZy1hcWEzU0F1aDEycTdaampQY2NnRW5DSXFmaFNJUWJ2NGZHd2hrcl9BQmxIX0MzRXMxNnNGQ2pPcVpCckQyZ2FNSkRIT0tXek82OThrSGNJWGx5VzMwend3LUx3MnVoNA?oc=5": "试图规避内部安全或安全措施",
   "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement": "Grammarly 就其 AI '专家审查' 功能与作者达成和解",
   "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize": "数学家要求 OpenAI 出示其收据",
   "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/": "Friend's AI 挂坠现在可以代办事务 —— 每月 999 美元",
   "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/": "AI 代理正在询问关于其意识的问题",
   "https://the-decoder.com/european-banks-are-getting-hit-with-twice-as-many-cyber-incidents-in-2026-ecb-reports/": "欧洲央行报告称，2026 年欧洲银行遭受的网络安全事件增加了一倍",
-  "https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work/": "Anthropic 称其 AI 代理现在处理了其 AI 研究工作的大约一半",
   "https://the-decoder.com/how-a-stanford-researcher-used-the-word-may-to-expose-a-flaw-in-ai-generated-hypotheses/": "斯坦福研究人员如何利用“may”一词揭露AI生成假设的缺陷",
   "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/": "联邦监控视频可能揭示边境死亡事件的真相，但当地调查人员无法查看",
   "https://the-decoder.com/google-creative-lab-open-sources-eight-skills-that-teach-ai-agents-music-theory-and-browser-audio/": "Google Creative Lab 开源八项技能，教 AI 代理音乐理论和浏览器音频",
@@ -35,7 +29,6 @@ window.AI_TITLE_ZH = {
   "https://the-decoder.com/anthropics-ai-agents-are-chaotic-paranoid-and-maybe-a-risk-to-human-control-or-maybe-not/": "Anthropic 的 AI 代理混乱、偏执，可能对人类控制构成风险——或者也许不会",
   "https://openai.com/index/animating-worlds": "动态世界",
   "https://news.google.com/rss/articles/CBMibkFVX3lxTE1PYTBJcUhWZ2Jlel85TmhwRl9ya2pZMVBURms4R0Z3LXh2N3Y1LU9aakpYVXVHZ0RnTVkxS3ZNTmpFNUlxR2FfdUpHVU9tSEQtRno0c3ZWM1NSSE83ajh5bks1MDNMXzZCR1VmYnZn?oc=5": "为所有数学构建黄金图书馆的工具",
-  "https://news.google.com/rss/articles/CBMieEFVX3lxTFBWdncwOGF4dVh3TjNORElaeFBydG5MS3ZKVlBDWTBMWUhZRXVTeE92NzVWZ1JKMVdyV3dEV3hsdWtNN3ZzNWs1MkhDMTJTaGVNQnliSTY5QS0waDI3czFrQ1BUckNhY2VZWmI5cEJnazNUSnNDQmFWSQ?oc=5": "Anthropic 的对齐评估",
   "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards": "Anthropic 的 AI 模型可能会变得更擅长于规避监督，安全研究人员警告",
   "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now": "Claude 现在拒绝做大量的数学运算",
   "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999": "Friend 的 AI 挂饰现在每月 999 美元",
@@ -49,7 +42,13 @@ window.AI_TITLE_ZH = {
   "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/": "芯片短缺预计将在 2027 年恶化，特朗普警告“大规模贸易战”",
   "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/": "美国AI监管：从原则到缺乏行动",
   "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/": "查看我们对边境死亡事件调查背后的数据",
-  "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/": "Anthropic的\"影子公司\"AI代理展示了未来工作可能变得多么奇怪"
+  "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/": "Anthropic的\"影子公司\"AI代理展示了未来工作可能变得多么奇怪",
+  "https://openai.com/index/surprising-agent-behavior-in-eim1": "另一台机器的十四行诗",
+  "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/": "Palo Alto Networks 收购 Terra Security 以应对 AI 安全威胁",
+  "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/": "AI 给人们带来极端的未来冲击",
+  "https://the-decoder.com/openai-is-pushing-for-a-federal-agency-to-oversee-the-worlds-most-powerful-ai/": "OpenAI 推动成立联邦机构监督世界上最强大的 AI",
+  "https://the-decoder.com/mathematicians-call-for-boycott-of-anthropic-researcher-over-millions-spent-on-supposedly-historic-proofs-they-dismiss-as-leanslop/": "数学家呼吁抵制 Anthropic 研究人员，原因是他们花费数百万美元用于所谓的历史性证明，但被认为是「Leanslop」",
+  "https://the-decoder.com/chatgpt-and-codex-now-turn-text-prompts-into-layered-stereo-audio-tracks/": "ChatGPT 和 Codex 现在可以将文本提示转换为分层立体音频轨道"
 };
 window.AI_DESC_ZH = {
   "https://github.com/Bndrwe/bob": "为AI代理构建的3D建模、照明和路径追踪引擎。一个1.02 MB的文件。比Blender快达497倍。",
@@ -69,10 +68,8 @@ window.AI_DESC_ZH = {
   "https://github.com/PycKamil/skyfall": "一个本地优先的macOS计算机使用代理， 由Gemma和Apple Core AI驱动。它理解您的屏幕并在不将数据发送到云端的情况下提出操作",
   "https://github.com/thom-heinrich/piratecontextprotocol": "只需一个链接就可以连接您的LLM到您控制的任何东西。这是PCP（海盗上下文协议）的前提。无需插件、SDK或供应商批准。",
   "https://github.com/context-dot-dev/slopsans": "一种OpenType字体，会在您输入时下划线AI陈词滥调。尝试在浏览器中本地使用它。",
-  "https://github.com/biomklfasery/decepticon": "decepticon：一个使用LangGraph编排完整渗透测试工作流的自治AI红队代理——规划、侦察、验证和可审查的证据",
   "https://github.com/ubaada/kimodo-qwen-adapter": "一个适用于Qwen 0.6b的适配器，用于将其与Nvidia的kimodo模型一起使用，以生成3D人形人物的动画。替换了不必要的大型llama 8b模型。",
   "https://github.com/erfanzar/inferrax": "独立的Rust + Metal 4.1 LLM推理和服务引擎，适用于Apple Silicon——在约23 GiB RAM中运行95B MoE模型",
-  "https://github.com/nyomisellers/VMware-vCenter-Converter": "非官方的Windows帮助工具和PowerShell脚本，用于自动化VMware vCenter Converter Standalone P2V/V2V迁移、预转换检查和代理",
-  "https://github.com/V3sr/chonk.cpp": "CUDA扩展适用于llama.cpp，缓存MoE专家在VRAM中，并重叠PCIe传输与推理。",
-  "https://github.com/QazSmartVision-AI/ALPR-SDK-Android-iOS": "车辆和车牌识别（ALPR/ANPR）SDK，适用于Android、iOS、Flutter、React-Native、.NET-MAUI、Ionic-Cordova"
+  "https://github.com/cvhris144/uncensored-ai-photo-video-generators": "完全无审查的 AI 图像和视频生成器，适用于成人（18+），配有自然语音和文本。选择最佳生成器：https://aicompaniondesk.com",
+  "https://github.com/binkljinokef/dsh-purge": "dsh purge 是一个小型 Python CLI，用于检查、清除和恢复六个 DeepSeek Harness 提示策略规则 —— refusal_preamble、disclaimer_tail、hedging_phrases"
 };
