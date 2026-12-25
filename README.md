@@ -19,6 +19,7 @@
 | 跑测试 | `node --test "scripts/**/*.test.mjs"` |
 | 校验某期日报 | `node scripts/validate.mjs data/2026-10-14.js` |
 | 生成 RSS 和 JSON Feed | `node scripts/build-feed.mjs _site`（发布流程会自动执行） |
+| 删除三个月前的日报 | 自动：GitHub Actions 每 3 小时跑 `scripts/prune-old-daily.mjs`，文件和 `manifest.js` 一起删并提交回仓库，最新一期即使过期也保留。本地预览用 `node scripts/prune-old-daily.mjs --dry-run`。工具库和设计页是从往期汇总的，所以也只保留最近三个月 |
 
 订阅地址为 [RSS](https://aifresh.pages.dev/feed.xml) 和 [JSON Feed](https://aifresh.pages.dev/feed.json)，包含最近 10 期日报。网站上的「精选日报」按北京时间只打开当天这一期：当天已经更新就显示当天的日报，当天还没有新一期就不显示旧日报，这时「精选日报」菜单隐藏、默认打开「今日速览」。地址栏带日期仍可以打开往期。旧文件仍供工具库和设计页汇总使用。
 
@@ -35,6 +36,7 @@ config/                    数据源和关注词
 scripts/crawl.mjs          热点爬虫（Node 22，零依赖）
 scripts/validate.mjs       日报数据校验
 scripts/build-feed.mjs     RSS / JSON Feed 生成
+scripts/prune-old-daily.mjs 删除三个月前的日报（Actions 自动跑）
 .claude/skills/ai日报/     生成日报的步骤说明
 .github/workflows/         定时抓取和发布
 ```

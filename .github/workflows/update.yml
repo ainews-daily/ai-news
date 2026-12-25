@@ -28,6 +28,10 @@ jobs:
       - name: 运行测试
         run: node --test "scripts/**/*.test.mjs"
 
+      # 三个月前的日报自动删除（文件和 manifest 一起删，最新一期保留），删除会随下面的提交一起回仓库
+      - name: 删除三个月前的日报
+        run: node scripts/prune-old-daily.mjs
+
       - name: 校验所有日报数据
         run: for f in data/20*.js; do node scripts/validate.mjs "$f" || exit 1; done
 
@@ -50,11 +54,12 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/hot.js data/title-zh.js data/seen.js data/brief.js data/nation.js data/local.js
+          # -A 把过期日报的删除和 manifest 的变化也一起提交
+          git add -A data/
           if git diff --staged --quiet; then
             echo "热点数据没有变化"
           else
-            git commit -m "chore: 更新实时热点 [skip ci]"
+            git commit -m "chore: 更新实时热点并清理过期日报 [skip ci]"
             # 热点数据是整份重新生成的，冲突时以这次新抓的为准；还不行就放弃合并，
             # 免得带着冲突标记的文件被发布出去
             if ! git pull --rebase -X theirs; then

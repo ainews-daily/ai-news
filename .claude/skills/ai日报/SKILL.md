@@ -136,6 +136,8 @@ description: 生成当天的“AI 新鲜事”中文日报，写入本项目的 
    - 网页有翻译就只显示中文，英文原标题放在鼠标悬停提示里；没有翻译的照常显示英文。
    - GitHub Actions 每次抓取热点后，会用 `scripts/translate.mjs`（Cloudflare Workers AI）补翻新出现的英文，已有的翻译不动。这里人工翻的质量更好，照常整个覆盖即可。
 
+7c. **清理过期日报**：运行 `node scripts/prune-old-daily.mjs`，删除三个月前的日报文件并同步更新 `data/manifest.js`（最新一期即使过期也保留）。GitHub Actions 每 3 小时也会自动跑这一步，这里跑是让本地仓库也保持干净；删掉的文件随下一步的 `git add data/` 一起提交。
+
 8. **发布**：如果项目是 git 仓库且配置了远程：`git add data/` → `git commit -m "日报：D"` → `git pull --rebase` → `git push`。推送后 GitHub Actions 会自动更新网站。推送失败（比如网络问题）时告诉用户，文件已经保存在本地，之后再推送即可。
 
 9. **汇报**：告诉用户：
