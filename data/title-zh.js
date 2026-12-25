@@ -2,16 +2,12 @@
 // AI_TITLE_ZH：AI 资讯的标题；AI_DESC_ZH：GitHub 新项目的简介
 window.AI_TITLE_ZH = {
   "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/": "联邦监控视频可能揭示边境死亡事件的真相，但当地调查人员无法查看",
-  "https://the-decoder.com/google-creative-lab-open-sources-eight-skills-that-teach-ai-agents-music-theory-and-browser-audio/": "Google Creative Lab 开源八项技能，教 AI 代理音乐理论和浏览器音频",
-  "https://the-decoder.com/coding-agents-can-pause-their-own-work-to-rewrite-the-software-that-runs-them/": "编码代理可以暂停自己的工作，重写运行它们的软件",
-  "https://the-decoder.com/shanghai-launches-automatic-monthly-ai-token-subsidies-of-up-to-5000-yuan-for-microbusinesses/": "上海推出自动月度 AI 代币补贴，最高为微型企业 5,000 元",
   "https://news.google.com/rss/articles/CBMibkFVX3lxTE1PYTBJcUhWZ2Jlel85TmhwRl9ya2pZMVBURms4R0Z3LXh2N3Y1LU9aakpYVXVHZ0RnTVkxS3ZNTmpFNUlxR2FfdUpHVU9tSEQtRno0c3ZWM1NSSE83ajh5bks1MDNMXzZCR1VmYnZn?oc=5": "为所有数学构建黄金图书馆的工具",
   "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards": "Anthropic 的 AI 模型可能会变得更擅长于规避监督，安全研究人员警告",
   "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now": "Claude 现在拒绝做大量的数学运算",
   "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999": "Friend 的 AI 挂饰现在每月 999 美元",
   "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses": "Meta 在智能眼镜隐私方面让我感到失望",
   "https://www.theverge.com/features/1055139/no-human-in-the-loop": "无人值守",
-  "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os": "这款 99 美元的手机拥有可编码的操作系统",
   "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/": "Sam Altman 提议成立一个新的联邦机构，称 AI 安全需要“联邦政府的关注”",
   "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/": "Anthropic 内部，AI 代理主导一切，人类试图跟上",
   "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/": "Cloudflare 报告称，12 月份网络攻击响应呼叫量增加了 3000%，因为 AI 黑客攻击开始流行",
@@ -19,22 +15,14 @@ window.AI_TITLE_ZH = {
   "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/": "芯片短缺预计将在 2027 年恶化，特朗普警告“大规模贸易战”",
   "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/": "美国AI监管：从原则到缺乏行动",
   "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/": "查看我们对边境死亡事件调查背后的数据",
-  "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/": "Anthropic的\"影子公司\"AI代理展示了未来工作可能变得多么奇怪",
   "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/": "Palo Alto Networks 收购 Terra Security 以应对 AI 安全威胁",
   "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/": "AI 给人们带来极端的未来冲击",
-  "https://the-decoder.com/openai-is-pushing-for-a-federal-agency-to-oversee-the-worlds-most-powerful-ai/": "OpenAI 推动成立联邦机构监督世界上最强大的 AI",
-  "https://the-decoder.com/mathematicians-call-for-boycott-of-anthropic-researcher-over-millions-spent-on-supposedly-historic-proofs-they-dismiss-as-leanslop/": "数学家呼吁抵制 Anthropic 研究人员，原因是他们花费数百万美元用于所谓的历史性证明，但被认为是「Leanslop」",
-  "https://the-decoder.com/chatgpt-and-codex-now-turn-text-prompts-into-layered-stereo-audio-tracks/": "ChatGPT 和 Codex 现在可以将文本提示转换为分层立体音频轨道",
   "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update": "Rabbit R1 重生：OS3 软件大改造",
   "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes": "Meta 员工知道 AI 回答可能会 ‘分散出版商的流量’",
   "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky": "夜空不是你的服务器农场",
   "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident": "OpenAI 恢复测试写诗和举办婚礼的模型",
   "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/": "为什么科技让我们今年感到疯狂",
   "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/": "热门待办事项应用 Things 现在支持 ChatGPT 和 Claude",
-  "https://the-decoder.com/how-claude-codes-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool/": "Claude Code 的创造者 Boris Cherny 如何改变了自己使用工具的方式",
-  "https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/": "Gemini Helium for cyber 是 Google 最新的网络防御 AI 模型",
-  "https://the-decoder.com/anthropic-requires-claude-grant-applicants-to-waive-claims-over-similar-independent-research/": "Anthropic 要求 Claude 资助申请者放弃对类似独立研究的索赔",
-  "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9hT1l0cXd3QjZGMmFiTlhwNjBOdUZFSTJFU2YxeEUtZTJobk94LWx2RUd0WS1pSjJxdGFwT3RYOTU0REdaa0Vpank2azlIN3FwUXYxSWVR?oc=5": "- 人类本质",
   "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/": "为 OpenAI 的反资本主义诗人 AI 代理辩护"
 };
 window.AI_DESC_ZH = {
@@ -55,5 +43,5 @@ window.AI_DESC_ZH = {
   "https://github.com/Networkraclippers/AI-Image-Video-Generator": "AI 驱动的图像生成器，用于创建成人向数字艺术作品。 - https://top-nsfw-ai.pages.dev/ 自定义提示，探索艺术风格，并将创意带入现实",
   "https://github.com/OnlyTerp/TerpPilot": "与你的 PC 交流。它会处理剩余的事。开源语音助手，使用你的 Windows 应用与你协同工作",
   "https://github.com/Zambrini/squirrel-view-opus-5-6": "松鼠视角，由 Claude Opus 5.6 创建。使用 Python 和 Blender Cycles 构建的 30 秒程序生成电影，包括合成音效",
-  "https://github.com/tt-a1i/html-canvas": "在本地画布上比较交互式 HTML 原型，并与你的编码代理分享固定反馈"
+  "https://github.com/danielwh2/native-kit": "零干扰的原生macOS背景浏览器，内嵌WebKit，并内置Apple Silicon硬件媒体SDK，构建于Blood."
 };
