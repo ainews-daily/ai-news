@@ -1,14 +1,10 @@
 // 实时热点里英文内容的中文翻译，键是原文链接；由 /ai日报 和 scripts/translate.mjs 生成
 // AI_TITLE_ZH：AI 资讯的标题；AI_DESC_ZH：GitHub 新项目的简介
 window.AI_TITLE_ZH = {
-  "https://openai.com/index/chatgpt-financial-services-updates": "金融服务新版ChatGPT搭载GPT-6.3 Astra变得更智能",
-  "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/": "Friend's AI 挂坠现在可以代办事务 —— 每月 999 美元",
-  "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/": "AI 代理正在询问关于其意识的问题",
   "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/": "联邦监控视频可能揭示边境死亡事件的真相，但当地调查人员无法查看",
   "https://the-decoder.com/google-creative-lab-open-sources-eight-skills-that-teach-ai-agents-music-theory-and-browser-audio/": "Google Creative Lab 开源八项技能，教 AI 代理音乐理论和浏览器音频",
   "https://the-decoder.com/coding-agents-can-pause-their-own-work-to-rewrite-the-software-that-runs-them/": "编码代理可以暂停自己的工作，重写运行它们的软件",
   "https://the-decoder.com/shanghai-launches-automatic-monthly-ai-token-subsidies-of-up-to-5000-yuan-for-microbusinesses/": "上海推出自动月度 AI 代币补贴，最高为微型企业 5,000 元",
-  "https://openai.com/index/animating-worlds": "动态世界",
   "https://news.google.com/rss/articles/CBMibkFVX3lxTE1PYTBJcUhWZ2Jlel85TmhwRl9ya2pZMVBURms4R0Z3LXh2N3Y1LU9aakpYVXVHZ0RnTVkxS3ZNTmpFNUlxR2FfdUpHVU9tSEQtRno0c3ZWM1NSSE83ajh5bks1MDNMXzZCR1VmYnZn?oc=5": "为所有数学构建黄金图书馆的工具",
   "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards": "Anthropic 的 AI 模型可能会变得更擅长于规避监督，安全研究人员警告",
   "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now": "Claude 现在拒绝做大量的数学运算",
@@ -24,7 +20,6 @@ window.AI_TITLE_ZH = {
   "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/": "美国AI监管：从原则到缺乏行动",
   "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/": "查看我们对边境死亡事件调查背后的数据",
   "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/": "Anthropic的\"影子公司\"AI代理展示了未来工作可能变得多么奇怪",
-  "https://openai.com/index/surprising-agent-behavior-in-eim1": "另一台机器的十四行诗",
   "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/": "Palo Alto Networks 收购 Terra Security 以应对 AI 安全威胁",
   "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/": "AI 给人们带来极端的未来冲击",
   "https://the-decoder.com/openai-is-pushing-for-a-federal-agency-to-oversee-the-worlds-most-powerful-ai/": "OpenAI 推动成立联邦机构监督世界上最强大的 AI",
@@ -38,22 +33,16 @@ window.AI_TITLE_ZH = {
   "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/": "热门待办事项应用 Things 现在支持 ChatGPT 和 Claude",
   "https://the-decoder.com/how-claude-codes-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool/": "Claude Code 的创造者 Boris Cherny 如何改变了自己使用工具的方式",
   "https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/": "Gemini Helium for cyber 是 Google 最新的网络防御 AI 模型",
-  "https://the-decoder.com/anthropic-requires-claude-grant-applicants-to-waive-claims-over-similar-independent-research/": "Anthropic 要求 Claude 资助申请者放弃对类似独立研究的索赔"
+  "https://the-decoder.com/anthropic-requires-claude-grant-applicants-to-waive-claims-over-similar-independent-research/": "Anthropic 要求 Claude 资助申请者放弃对类似独立研究的索赔",
+  "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9hT1l0cXd3QjZGMmFiTlhwNjBOdUZFSTJFU2YxeEUtZTJobk94LWx2RUd0WS1pSjJxdGFwT3RYOTU0REdaa0Vpank2azlIN3FwUXYxSWVR?oc=5": "- 人类本质",
+  "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/": "为 OpenAI 的反资本主义诗人 AI 代理辩护"
 };
 window.AI_DESC_ZH = {
-  "https://github.com/Bndrwe/bob": "为AI代理构建的3D建模、照明和路径追踪引擎。一个1.02 MB的文件。比Blender快达497倍。",
   "https://github.com/the-shop/mitnc": "MIT + NO CLAUDE许可证（MITNC-1.0）：为除Anthropic, PBC以外的所有人提供MIT风格的宽松条款",
   "https://github.com/RitOnchain/opentick": "使用 Anthropic 的 Rattle 编写的开源 TradingView 替代品，仅一个本地二进制文件。130 KB 的 UI，约 8 MB 的 RAM，0 依赖项。不需要注册，不需要 API 密钥",
   "https://github.com/Sudhendra/pretrain-index": "基于Markdown的预训练知识库和轻量图：354个规格，1,450个边，24个前沿实验室舰队，1,104个实时验证源，REST/Scalar API和MCP",
   "https://github.com/LEXUGE/robotic": "屏蔽已知的 Anthropic 源网络",
   "https://github.com/qybaihe/skyphone": "与您的 Android 手机交谈：一个单二进制的 Rust 命令行工具，通过 WebRTC 将您的手机屏幕流式传输到 ChatGPT 的 Skydive 实时计算引擎并执行",
-  "https://github.com/JoasASantos/artex-arsenal-kit": "ARTEX的完整升级套件：技能、自定义工具、MCP预设、加固规则、隐身配置文件和适用于Windows、macOS和Linux的跨平台安装程序",
-  "https://github.com/Taichu-AI/ZDTaichu5.1-4B": "ZDTaichu5.1-4B：用于物理世界理解和长期体现行动的多模态基础模型",
-  "https://github.com/khang99kl/orca": "orca：使用您的订阅运行一系列机器人 —— Claude Code、Codex、Grok 和 Agy；代理 IDE 并行会话和终端，移动机队视图。",
-  "https://github.com/vunokfertoas/artex": "artex：一种 AI 自主渗透测试系统 —— 自托管，模型不可知，MCP 工具生态系统，证据驱动的发现报告，一键 Docker 部署。",
-  "https://github.com/binkljinokef/rea": "rea：反向工程任何内容 —— 从应用程序行为到本机二进制文件，具有 claude-code / dsh / mcp / cli 集成，支持 Android / Linux / Windows / macOS",
-  "https://github.com/zeeekh35k/skills": "skills：按照 .agents 目录约定组织的工程师技能集合 —— 开箱即用，复制粘贴即可使用，涵盖代码，审查，调试和发布",
-  "https://github.com/yyexee/dsh-go": "dsh-go：DeepSeek Harness 在您的口袋中 —— 直接在您的手机上运行 DSH，或远程控制计算机上的 DSH 会话；DSH 插件 + TUI 适配器。",
   "https://github.com/PycKamil/skyfall": "一个本地优先的macOS计算机使用代理， 由Gemma和Apple Core AI驱动。它理解您的屏幕并在不将数据发送到云端的情况下提出操作",
   "https://github.com/thom-heinrich/piratecontextprotocol": "只需一个链接就可以连接您的LLM到您控制的任何东西。这是PCP（海盗上下文协议）的前提。无需插件、SDK或供应商批准。",
   "https://github.com/context-dot-dev/slopsans": "一种OpenType字体，会在您输入时下划线AI陈词滥调。尝试在浏览器中本地使用它。",
@@ -61,5 +50,10 @@ window.AI_DESC_ZH = {
   "https://github.com/cvhris144/uncensored-ai-photo-video-generators": "完全无审查的 AI 图像和视频生成器，适用于成人（18+），配有自然语音和文本。选择最佳生成器：https://aicompaniondesk.com",
   "https://github.com/binkljinokef/dsh-purge": "dsh purge 是一个小型 Python CLI，用于检查、清除和恢复六个 DeepSeek Harness 提示策略规则 —— refusal_preamble、disclaimer_tail、hedging_phrases",
   "https://github.com/adaptyteam/paywall-expert": "Claude Code 技能：为付费墙和定价决策提供船、持或回滚，附带资金支持",
-  "https://github.com/yetone/alma": "AI 代理的控制和 herdr 的 GUI 客户端，支持 macOS、Windows、Linux、iPhone 和 Android"
+  "https://github.com/yetone/alma": "AI 代理的控制和 herdr 的 GUI 客户端，支持 macOS、Windows、Linux、iPhone 和 Android",
+  "https://github.com/xingrui7878-crypto/LokoSpace-AI-Desktop": "LokoSpace AI Desktop — 多代理工作空间，代理引擎和 AI 插件框架。将 Claude Code、Codex 和 DeepSeek Harness 集成到群聊中。构建和",
+  "https://github.com/Networkraclippers/AI-Image-Video-Generator": "AI 驱动的图像生成器，用于创建成人向数字艺术作品。 - https://top-nsfw-ai.pages.dev/ 自定义提示，探索艺术风格，并将创意带入现实",
+  "https://github.com/OnlyTerp/TerpPilot": "与你的 PC 交流。它会处理剩余的事。开源语音助手，使用你的 Windows 应用与你协同工作",
+  "https://github.com/Zambrini/squirrel-view-opus-5-6": "松鼠视角，由 Claude Opus 5.6 创建。使用 Python 和 Blender Cycles 构建的 30 秒程序生成电影，包括合成音效",
+  "https://github.com/tt-a1i/html-canvas": "在本地画布上比较交互式 HTML 原型，并与你的编码代理分享固定反馈"
 };
