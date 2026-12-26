@@ -1,9 +1,6 @@
 // 实时热点里英文内容的中文翻译，键是原文链接；由 /ai日报 和 scripts/translate.mjs 生成
 // AI_TITLE_ZH：AI 资讯的标题；AI_DESC_ZH：GitHub 新项目的简介
 window.AI_TITLE_ZH = {
-  "https://news.google.com/rss/articles/CBMibkFVX3lxTE1PYTBJcUhWZ2Jlel85TmhwRl9ya2pZMVBURms4R0Z3LXh2N3Y1LU9aakpYVXVHZ0RnTVkxS3ZNTmpFNUlxR2FfdUpHVU9tSEQtRno0c3ZWM1NSSE83ajh5bks1MDNMXzZCR1VmYnZn?oc=5": "为所有数学构建黄金图书馆的工具",
-  "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/": "Sam Altman 提议成立一个新的联邦机构，称 AI 安全需要“联邦政府的关注”",
-  "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/": "Anthropic 内部，AI 代理主导一切，人类试图跟上",
   "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/": "AI 给人们带来极端的未来冲击",
   "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update": "Rabbit R1 重生：OS3 软件大改造",
   "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes": "Meta 员工知道 AI 回答可能会 ‘分散出版商的流量’",
@@ -21,16 +18,13 @@ window.AI_TITLE_ZH = {
   "https://the-decoder.com/how-claude-codes-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool/": "Claude Code的创建者Boris Cherny如何改变了他使用自己的工具的方式",
   "https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/": "Gemini Helium for cyber是Google最新的用于网络防御的AI模型",
   "https://the-decoder.com/anthropic-requires-claude-grant-applicants-to-waive-claims-over-similar-independent-research/": "Anthropic要求Claude补助申请者放弃对类似独立研究的索赔",
-  "https://the-decoder.com/openai-is-pushing-for-a-federal-agency-to-oversee-the-worlds-most-powerful-ai/": "OpenAI正在推动成立一个联邦机构来监督世界上最强大的AI",
-  "https://the-decoder.com/mathematicians-call-for-boycott-of-anthropic-researcher-over-millions-spent-on-supposedly-historic-proofs-they-dismiss-as-leanslop/": "数学家呼吁抵制Anthropic研究人员，原因是他们花费数百万美元用于所谓的历史性证明，但被认为是\"Leanslop\""
+  "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/": "2026 年，AI 放弃节奏成为了一种潮流",
+  "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/": "FlashCUA 是一种快速的开源替代 OpenAI 的 Skydive 的计算机使用方案",
+  "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/": "Nvidia 的开源 nano-code2video 代理将代码转换为可编辑的 3D 场景"
 };
 window.AI_DESC_ZH = {
-  "https://github.com/the-shop/mitnc": "MIT + NO CLAUDE许可证（MITNC-1.0）：为除Anthropic, PBC以外的所有人提供MIT风格的宽松条款",
-  "https://github.com/RitOnchain/opentick": "使用 Anthropic 的 Rattle 编写的开源 TradingView 替代品，仅一个本地二进制文件。130 KB 的 UI，约 8 MB 的 RAM，0 依赖项。不需要注册，不需要 API 密钥",
-  "https://github.com/Sudhendra/pretrain-index": "基于Markdown的预训练知识库和轻量图：354个规格，1,450个边，24个前沿实验室舰队，1,104个实时验证源，REST/Scalar API和MCP",
   "https://github.com/LEXUGE/robotic": "屏蔽已知的 Anthropic 源网络",
   "https://github.com/qybaihe/skyphone": "与您的 Android 手机交谈：一个单二进制的 Rust 命令行工具，通过 WebRTC 将您的手机屏幕流式传输到 ChatGPT 的 Skydive 实时计算引擎并执行",
-  "https://github.com/PycKamil/skyfall": "一个本地优先的macOS计算机使用代理， 由Gemma和Apple Core AI驱动。它理解您的屏幕并在不将数据发送到云端的情况下提出操作",
   "https://github.com/thom-heinrich/piratecontextprotocol": "只需一个链接就可以连接您的LLM到您控制的任何东西。这是PCP（海盗上下文协议）的前提。无需插件、SDK或供应商批准。",
   "https://github.com/context-dot-dev/slopsans": "一种OpenType字体，会在您输入时下划线AI陈词滥调。尝试在浏览器中本地使用它。",
   "https://github.com/erfanzar/inferrax": "独立的Rust + Metal 4.1 LLM推理和服务引擎，适用于Apple Silicon——在约23 GiB RAM中运行95B MoE模型",
@@ -42,5 +36,8 @@ window.AI_DESC_ZH = {
   "https://github.com/OnlyTerp/TerpPilot": "与你的 PC 交流。它会处理剩余的事。开源语音助手，使用你的 Windows 应用与你协同工作",
   "https://github.com/Abomination81/magic-scraper": "一个本地Python网页爬虫，用于您的终端或AI助手。从网站、API和文档中提取JSON和CSV，跟踪产品字段并恢复中断",
   "https://github.com/danielwh2/dormer": "一个确定性渲染引擎，使用Rust，具有WebKit视图和macOS的硬件媒体",
-  "https://github.com/gwevans/skills": "编码代理的技能"
+  "https://github.com/gwevans/skills": "编码代理的技能",
+  "https://github.com/pingdotgg/t3os": "一个用于代理的操作系统。相当粗糙。早期 alpha 版本，请谨慎使用。",
+  "https://github.com/Zambrini/squirrel-view-opus-5-6": "Claude Opus 5.6 的 Squirrel View。使用 Python 和 Blender Cycles 构建的程序化 30 秒电影，包括合成音频。",
+  "https://github.com/mengxizhuo/fuckAIGC": "降低 AIGC 率"
 };
