@@ -3,9 +3,6 @@
 window.AI_TITLE_ZH = {
   "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/": "2026 年，AI 放弃节奏成为了一种潮流",
   "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1udG9WWkJFUGZ6b192Q084cEkzUnRVM0RWOE1EWkVEcV9kcUtSTmdrS19MeHc3VmNCSDQwNy1KX21udDVoRjJzM0VvZms1NTJCc3ozWUExWFNLZUt3TmMwdXZlNkFLSnZo?oc=5": "- 人工智能公司 Anthropic",
-  "https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less/": "腾讯声称 Hy4.1 Flash 在办公工作方面几乎与 Deepseek 持平，但成本大大降低",
-  "https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/": "Claude Opus 5.6 过于遵守规则，默默地删除研究数据",
-  "https://the-decoder.com/mistral-5-nano-jumps-11-points-in-coding-agent-test-after-vibe-update/": "Mistral 5 Nano 在更新 Vibe 后，在编码代理测试中跳升 11 分",
   "https://simonwillison.net/2026/Dec/26/sholto-douglas/": "引用 Sholto Douglas 的话，Anthropic",
   "https://the-decoder.com/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns/": "不要过度依赖ChatGPT和其他聊天机器人获取医疗建议，研究警告",
   "https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/": "AI生成的假引用超过10万个，同行评审几乎漏掉了一半",
@@ -15,7 +12,13 @@ window.AI_TITLE_ZH = {
   "https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/": "Anthropic的内部\"Model 7\"可以在不显示工作过程的情况下解决复杂问题",
   "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/": "OpenAI 称其 AI 已解决更强版本的千禧年奖问题",
   "https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/": "腾讯的 Hy World 3 可以将文本或图像转换为可编辑的 3D 世界",
-  "https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/": "测试显示，Pangram 的 AI 检测器并不像有些人认为的那么可靠"
+  "https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/": "测试显示，Pangram 的 AI 检测器并不像有些人认为的那么可靠",
+  "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/": "为Gemini提供专用密码分析安全保障",
+  "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/": "Google表示将添加防护措施防止Gemini削弱密码学",
+  "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/": "亚太地区以高度网络警戒结束2026年",
+  "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/": "Google Deepmind推出新安全措施防止Gemini帮助破解加密",
+  "https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/": "AI模型认为GPT-6.2 Astra很搞笑，但人类不这么认为",
+  "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/": "\"无毒攻击\"允许研究人员通过对训练提示进行微小调整在AI模型中植入后门"
 };
 window.AI_DESC_ZH = {
   "https://github.com/context-dot-dev/slopsans": "一种OpenType字体，会在您输入时下划线AI陈词滥调。尝试在浏览器中本地使用它。",
