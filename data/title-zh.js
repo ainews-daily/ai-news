@@ -1,7 +1,6 @@
 // 实时热点里英文内容的中文翻译，键是原文链接；由 /ai日报 和 scripts/translate.mjs 生成
 // AI_TITLE_ZH：AI 资讯的标题；AI_DESC_ZH：GitHub 新项目的简介
 window.AI_TITLE_ZH = {
-  "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/": "为 OpenAI 的反资本主义诗人 AI 代理辩护",
   "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth": "詹森·黄和创始人神话的黑暗面",
   "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/": "2026 年，AI 放弃节奏成为了一种潮流",
   "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/": "FlashCUA 是一种快速的开源替代 OpenAI 的 Skydive 的计算机使用方案",
@@ -20,9 +19,6 @@ window.AI_TITLE_ZH = {
   "https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/": "Anthropic的内部\"Model 7\"可以在不显示工作过程的情况下解决复杂问题"
 };
 window.AI_DESC_ZH = {
-  "https://github.com/LEXUGE/robotic": "屏蔽已知的 Anthropic 源网络",
-  "https://github.com/qybaihe/skyphone": "与您的 Android 手机交谈：一个单二进制的 Rust 命令行工具，通过 WebRTC 将您的手机屏幕流式传输到 ChatGPT 的 Skydive 实时计算引擎并执行",
-  "https://github.com/thom-heinrich/piratecontextprotocol": "只需一个链接就可以连接您的LLM到您控制的任何东西。这是PCP（海盗上下文协议）的前提。无需插件、SDK或供应商批准。",
   "https://github.com/context-dot-dev/slopsans": "一种OpenType字体，会在您输入时下划线AI陈词滥调。尝试在浏览器中本地使用它。",
   "https://github.com/erfanzar/inferrax": "独立的Rust + Metal 4.1 LLM推理和服务引擎，适用于Apple Silicon——在约23 GiB RAM中运行95B MoE模型",
   "https://github.com/binkljinokef/dsh-purge": "dsh purge 是一个小型 Python CLI，用于检查、清除和恢复六个 DeepSeek Harness 提示策略规则 —— refusal_preamble、disclaimer_tail、hedging_phrases",
@@ -35,8 +31,12 @@ window.AI_DESC_ZH = {
   "https://github.com/pingdotgg/t3os": "一个用于代理的操作系统。相当粗糙。早期 alpha 版本，请谨慎使用。",
   "https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter": "比较 AI 图像和视频生成器的质量、一致性和每个结果的成本。探索工具并阅读完整评论：https://aicompanionexplorer.com",
   "https://github.com/ZackO2o/WenFeng": "WenFeng v1.14.0 —— 零依赖的纯 Rust + CUDA sm_121a 0-ULP 无损引擎，适用于 4x DGX Spark (GB10)：17.5K tok/s SP4 峰值，1M 冷启动 73.87s，C=32 393.5 tok/s，Swa",
-  "https://github.com/malhotradarya/chatdev": "Chatdev；Python中的多代理软件开发框架；基于角色的代理团队、聊天链工作流和任务分解，用于构建应用程序。开发人员",
-  "https://github.com/laual1994/singlestore-ai": "对于构建AI应用的数据团队，Singlestore AI是统一向量、关系和全文搜索的SQL数据库引擎平台",
   "https://github.com/GreenCoreFast/gpt-researcher": "Gpt Researcher是一种AI研究工具，运行多步骤的网络搜索，并将发现结果编译成带有引用报告的文件",
-  "https://github.com/Muratmartins56/plugin-alliance-brainworx-bx-console-ssl-4000-e": "Plugin Alliance Brainworx bx Console SSL 4000 E；模拟控制台通道条带模拟，适用于Windows桌面；EQ频段，动态部分，总线压缩。混合工程"
+  "https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator": "2026 年 AI 伴侣、NSFW 聊天、AI 图像和 AI 视频生成平台的评测和对比。探索功能、价格、输出质量、隐私等方面的内容",
+  "https://github.com/jerryansari1992/bolt-diy": "针对自定义硬件制造商，Bolt Diy 是一款 Windows 应用，能够将组装步骤转换为交互式的构建指南",
+  "https://github.com/chaochavez6098/llama-factory": "针对大型语言模型的微调和对齐的 ML 工程师，Llama Factory 是一款开源工具包，能够在单个界面中运行多 GPU 的 SFT、DPO 和 RLHF 训练",
+  "https://github.com/putraev6283/plugin-alliance-brainworx-bx-console-neve-vxs": "Windows 插件 Brainworx bx Console Neve VXS 通过虚拟控制台通道和模拟 EQ 和动态处理音频",
+  "https://github.com/FreeServerSlow445/fleet-ai": "Fleet AI 能够从单一操作控制台中跟踪和调度混合车队和无人机",
+  "https://github.com/forgwe958/claude-code-cli": "针对使用 Claude Code 的开发者，这个 CLI 能够从终端运行编码代理，处理文件编辑和 git 任务，支持 Windows 和 macOS",
+  "https://github.com/putramartins6/opencode-ai": "Opencode AI 是一款基于终端的 AI 编码代理，适用于 Windows 桌面，支持多模型路由、仓库感知编辑和脚本任务自动化，面向开发者和 DevOps 团队"
 };
