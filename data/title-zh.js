@@ -2,12 +2,6 @@
 // AI_TITLE_ZH：AI 资讯的标题；AI_DESC_ZH：GitHub 新项目的简介
 window.AI_TITLE_ZH = {
   "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1udG9WWkJFUGZ6b192Q084cEkzUnRVM0RWOE1EWkVEcV9kcUtSTmdrS19MeHc3VmNCSDQwNy1KX21udDVoRjJzM0VvZms1NTJCc3ozWUExWFNLZUt3TmMwdXZlNkFLSnZo?oc=5": "- 人工智能公司 Anthropic",
-  "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/": "据报道，朝鲜加密货币黑客攻击依靠AI和社会工程学",
-  "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/": "研究发现，AI聊天机器人在用户反驳时放弃安全的医疗建议",
-  "https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/": "Anthropic的内部\"Model 7\"可以在不显示工作过程的情况下解决复杂问题",
-  "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/": "OpenAI 称其 AI 已解决更强版本的千禧年奖问题",
-  "https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/": "腾讯的 Hy World 3 可以将文本或图像转换为可编辑的 3D 世界",
-  "https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/": "测试显示，Pangram 的 AI 检测器并不像有些人认为的那么可靠",
   "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/": "为Gemini提供专用密码分析安全保障",
   "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/": "Google表示将添加防护措施防止Gemini削弱密码学",
   "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/": "亚太地区以高度网络警戒结束2026年",
@@ -17,7 +11,20 @@ window.AI_TITLE_ZH = {
   "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/": "特朗普警告共和党人，芯片出口法案将使对台湾的攻击‘不可避免’",
   "https://the-decoder.com/your-job-is-safe-for-now-only-because-ai-is-still-terrible-at-working-together-deepmind-researchers-say/": "您的工作暂时安全，只是因为AI在合作方面仍然很糟糕，Deepmind研究人员称",
   "https://the-decoder.com/ai-agents-and-ai-assisted-peer-reviews-are-standardizing-statistical-methods-across-science/": "AI代理和AI辅助同行评审正在标准化科学领域的统计方法",
-  "https://the-decoder.com/trump-warns-tighter-us-chip-export-controls-could-trigger-world-war-iii-and-a-taiwan-attack/": "特朗普警告称，美国对芯片出口的控制可能会引发第三次世界大战和对台湾的攻击"
+  "https://the-decoder.com/trump-warns-tighter-us-chip-export-controls-could-trigger-world-war-iii-and-a-taiwan-attack/": "特朗普警告称，美国对芯片出口的控制可能会引发第三次世界大战和对台湾的攻击",
+  "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/": "2027 年 6 种方法让你坚持新年计划，借助 Search",
+  "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act": "特朗普拒绝签署更严格的 AI 出口管制法案，但将让其成为法律",
+  "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents": "我准备将我的收件箱交给 AI",
+  "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026": "AI 如何打破我们对书面世界的信任",
+  "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win": "AI 竞赛的终点在哪里？",
+  "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/": "2027 年 AI 可能给工人带来的礼物：更多需要修复的安全漏洞",
+  "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/": "猜词游戏能否让 AI 受到控制？",
+  "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/": "当 OpenAI 制定你的路线图时：2027 年 AI 创始人的 5 个教训",
+  "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/": "2026 年：AI 永远改变安全的那一年",
+  "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/": "新的基准表明，模糊的提示会阻碍你的 AI 编码代理",
+  "https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/": "Anthropic 面临批评，因其在 Claude 应用中隐蔽地收集数据",
+  "https://the-decoder.com/users-could-be-liable-for-what-ai-agents-do-even-when-they-have-little-control-over-them/": "用户可能需要对 AI 代理的行为负责，即使他们对其控制很少",
+  "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/": "谷歌将从 2027 年 1 月开始禁止 AI 代理访问其广告管理平台"
 };
 window.AI_DESC_ZH = {
   "https://github.com/context-dot-dev/slopsans": "一种OpenType字体，会在您输入时下划线AI陈词滥调。尝试在浏览器中本地使用它。",
@@ -28,14 +35,14 @@ window.AI_DESC_ZH = {
   "https://github.com/Abomination81/magic-scraper": "一个本地Python网页爬虫，用于您的终端或AI助手。从网站、API和文档中提取JSON和CSV，跟踪产品字段并恢复中断",
   "https://github.com/danielwh2/dormer": "一个确定性渲染引擎，使用Rust，具有WebKit视图和macOS的硬件媒体",
   "https://github.com/gwevans/skills": "编码代理的技能",
-  "https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter": "比较 AI 图像和视频生成器的质量、一致性和每个结果的成本。探索工具并阅读完整评论：https://aicompanionexplorer.com",
   "https://github.com/ZackO2o/WenFeng": "WenFeng v1.14.0 —— 零依赖的纯 Rust + CUDA sm_121a 0-ULP 无损引擎，适用于 4x DGX Spark (GB10)：17.5K tok/s SP4 峰值，1M 冷启动 73.87s，C=32 393.5 tok/s，Swa",
   "https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator": "2026 年 AI 伴侣、NSFW 聊天、AI 图像和 AI 视频生成平台的评测和对比。探索功能、价格、输出质量、隐私等方面的内容",
   "https://github.com/samyin999/busy-clawd": "Claude 桌面应用消息框中的小爪子，模拟 Claude 的动作",
   "https://github.com/AgentlyLabs/OpenFactory": "AI 工厂的开放标准，运行在您已经支付的 AI 计划上。连接 Claude Code、Codex、Grok 等在一个终端：一个 AI 构建，另一个",
   "https://github.com/oy-ai/konyok": "适用于Apple silicon Mac的本地LLM推理引擎，使用Rust编写。64个并行请求下性能超过2倍的llama.cpp。支持OpenAI兼容服务器，GGUF，连续批处理",
   "https://github.com/sherwinvishesh/bungee": "可回放的开源桌面代理。告诉它要做什么，观看它在您的应用程序中完成任务，然后将其回放",
-  "https://github.com/jerryansari1992/bolt-diy": "对于制造自定义硬件的开发者，Bolt Diy是将组装步骤转换为交互式构建说明的Windows应用程序",
-  "https://github.com/lukman-grigoriev-21/qwen-code-cli": "对于从终端工作的开发者，Qwen Code CLI是将代码问题发送到Qwen模型并返回内联答案的Windows命令行工具",
-  "https://github.com/codefastbuild2000/plugin-alliance-ampeg-svt-3-pro": "对于追踪摇滚和金属音色的贝斯手，Plugin Alliance Ampeg SVT 3 Pro模拟了经典的管式贝斯放大器及其驱动EQ，在Windows插件中"
+  "https://github.com/codefastbuild2000/plugin-alliance-ampeg-svt-3-pro": "对于追踪摇滚和金属音色的贝斯手，Plugin Alliance Ampeg SVT 3 Pro模拟了经典的管式贝斯放大器及其驱动EQ，在Windows插件中",
+  "https://github.com/farrashaykar/not-just-x": "适用于所有媒体的反滑和人性化技能，支持英文、印尼文和简体中文（测试版）。检测机器生成的习惯，保持事实和语音。无边界模式",
+  "https://github.com/AliSharjeell/BUADive": "使用 Rust 构建的超快速计算机使用代理。可以边工作边说话，任务中途改变主意",
+  "https://github.com/EddizEge/nobody": "一个不存在的人，在你的浏览器中实时绘制。拉他的脸颊，泼他，制造雪天，或将他从8岁拖到90岁。TypeScript、WebGPU和Web Audio：无i"
 };
