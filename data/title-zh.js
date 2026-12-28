@@ -1,7 +1,6 @@
 // 实时热点里英文内容的中文翻译，键是原文链接；由 /ai日报 和 scripts/translate.mjs 生成
 // AI_TITLE_ZH：AI 资讯的标题；AI_DESC_ZH：GitHub 新项目的简介
 window.AI_TITLE_ZH = {
-  "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/": "2026 年，AI 放弃节奏成为了一种潮流",
   "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1udG9WWkJFUGZ6b192Q084cEkzUnRVM0RWOE1EWkVEcV9kcUtSTmdrS19MeHc3VmNCSDQwNy1KX21udDVoRjJzM0VvZms1NTJCc3ozWUExWFNLZUt3TmMwdXZlNkFLSnZo?oc=5": "- 人工智能公司 Anthropic",
   "https://simonwillison.net/2026/Dec/26/sholto-douglas/": "引用 Sholto Douglas 的话，Anthropic",
   "https://the-decoder.com/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns/": "不要过度依赖ChatGPT和其他聊天机器人获取医疗建议，研究警告",
@@ -18,19 +17,18 @@ window.AI_TITLE_ZH = {
   "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/": "亚太地区以高度网络警戒结束2026年",
   "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/": "Google Deepmind推出新安全措施防止Gemini帮助破解加密",
   "https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/": "AI模型认为GPT-6.2 Astra很搞笑，但人类不这么认为",
-  "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/": "\"无毒攻击\"允许研究人员通过对训练提示进行微小调整在AI模型中植入后门"
+  "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/": "\"无毒攻击\"允许研究人员通过对训练提示进行微小调整在AI模型中植入后门",
+  "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/": "特朗普警告共和党人，芯片出口法案将使对台湾的攻击‘不可避免’"
 };
 window.AI_DESC_ZH = {
   "https://github.com/context-dot-dev/slopsans": "一种OpenType字体，会在您输入时下划线AI陈词滥调。尝试在浏览器中本地使用它。",
   "https://github.com/erfanzar/inferrax": "独立的Rust + Metal 4.1 LLM推理和服务引擎，适用于Apple Silicon——在约23 GiB RAM中运行95B MoE模型",
-  "https://github.com/binkljinokef/dsh-purge": "dsh purge 是一个小型 Python CLI，用于检查、清除和恢复六个 DeepSeek Harness 提示策略规则 —— refusal_preamble、disclaimer_tail、hedging_phrases",
   "https://github.com/adaptyteam/paywall-expert": "Claude Code 技能：为付费墙和定价决策提供船、持或回滚，附带资金支持",
   "https://github.com/yetone/alma": "AI 代理的控制和 herdr 的 GUI 客户端，支持 macOS、Windows、Linux、iPhone 和 Android",
   "https://github.com/OnlyTerp/TerpPilot": "与你的 PC 交流。它会处理剩余的事。开源语音助手，使用你的 Windows 应用与你协同工作",
   "https://github.com/Abomination81/magic-scraper": "一个本地Python网页爬虫，用于您的终端或AI助手。从网站、API和文档中提取JSON和CSV，跟踪产品字段并恢复中断",
   "https://github.com/danielwh2/dormer": "一个确定性渲染引擎，使用Rust，具有WebKit视图和macOS的硬件媒体",
   "https://github.com/gwevans/skills": "编码代理的技能",
-  "https://github.com/pingdotgg/t3os": "一个用于代理的操作系统。相当粗糙。早期 alpha 版本，请谨慎使用。",
   "https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter": "比较 AI 图像和视频生成器的质量、一致性和每个结果的成本。探索工具并阅读完整评论：https://aicompanionexplorer.com",
   "https://github.com/ZackO2o/WenFeng": "WenFeng v1.14.0 —— 零依赖的纯 Rust + CUDA sm_121a 0-ULP 无损引擎，适用于 4x DGX Spark (GB10)：17.5K tok/s SP4 峰值，1M 冷启动 73.87s，C=32 393.5 tok/s，Swa",
   "https://github.com/GreenCoreFast/gpt-researcher": "Gpt Researcher是一种AI研究工具，运行多步骤的网络搜索，并将发现结果编译成带有引用报告的文件",
@@ -39,5 +37,7 @@ window.AI_DESC_ZH = {
   "https://github.com/samyin999/busy-clawd": "Claude 桌面应用消息框中的小爪子，模拟 Claude 的动作",
   "https://github.com/laual1994/singlestore-ai": "对于构建 AI 应用的数据团队，Singlestore AI 是一个统一了向量、关系和全文搜索的 SQL 数据库引擎",
   "https://github.com/margaretthompson1990/claude-code-skills": "对于使用 Claude Code 的开发者，Claude Code Skills 是一个添加可重用斜杠命令工作流的技能包",
-  "https://github.com/krishnaghosh502/refact-ai": "Refract AI 是一个 AI 编码助手，能够跨存储库审查和重构代码，支持自动化拉取请求审查、多文件重构等"
+  "https://github.com/krishnaghosh502/refact-ai": "Refract AI 是一个 AI 编码助手，能够跨存储库审查和重构代码，支持自动化拉取请求审查、多文件重构等",
+  "https://github.com/AgentlyLabs/OpenFactory": "AI 工厂的开放标准，运行在您已经支付的 AI 计划上。连接 Claude Code、Codex、Grok 等在一个终端：一个 AI 构建，另一个",
+  "https://github.com/OksanaSolutions35/xinference": "Xinference 是一个模型推理平台，通过一个统一的 API 为开放语言、图像和语音模型提供服务"
 };
