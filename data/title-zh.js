@@ -2,10 +2,6 @@
 // AI_TITLE_ZH：AI 资讯的标题；AI_DESC_ZH：GitHub 新项目的简介
 window.AI_TITLE_ZH = {
   "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1udG9WWkJFUGZ6b192Q084cEkzUnRVM0RWOE1EWkVEcV9kcUtSTmdrS19MeHc3VmNCSDQwNy1KX21udDVoRjJzM0VvZms1NTJCc3ozWUExWFNLZUt3TmMwdXZlNkFLSnZo?oc=5": "- 人工智能公司 Anthropic",
-  "https://simonwillison.net/2026/Dec/26/sholto-douglas/": "引用 Sholto Douglas 的话，Anthropic",
-  "https://the-decoder.com/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns/": "不要过度依赖ChatGPT和其他聊天机器人获取医疗建议，研究警告",
-  "https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/": "AI生成的假引用超过10万个，同行评审几乎漏掉了一半",
-  "https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all/": "阿里巴巴称其新AI音乐模型HappyShrimp 2.0可以复制歌手的声音、口音等",
   "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/": "据报道，朝鲜加密货币黑客攻击依靠AI和社会工程学",
   "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/": "研究发现，AI聊天机器人在用户反驳时放弃安全的医疗建议",
   "https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/": "Anthropic的内部\"Model 7\"可以在不显示工作过程的情况下解决复杂问题",
@@ -18,7 +14,10 @@ window.AI_TITLE_ZH = {
   "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/": "Google Deepmind推出新安全措施防止Gemini帮助破解加密",
   "https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/": "AI模型认为GPT-6.2 Astra很搞笑，但人类不这么认为",
   "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/": "\"无毒攻击\"允许研究人员通过对训练提示进行微小调整在AI模型中植入后门",
-  "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/": "特朗普警告共和党人，芯片出口法案将使对台湾的攻击‘不可避免’"
+  "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/": "特朗普警告共和党人，芯片出口法案将使对台湾的攻击‘不可避免’",
+  "https://the-decoder.com/your-job-is-safe-for-now-only-because-ai-is-still-terrible-at-working-together-deepmind-researchers-say/": "您的工作暂时安全，只是因为AI在合作方面仍然很糟糕，Deepmind研究人员称",
+  "https://the-decoder.com/ai-agents-and-ai-assisted-peer-reviews-are-standardizing-statistical-methods-across-science/": "AI代理和AI辅助同行评审正在标准化科学领域的统计方法",
+  "https://the-decoder.com/trump-warns-tighter-us-chip-export-controls-could-trigger-world-war-iii-and-a-taiwan-attack/": "特朗普警告称，美国对芯片出口的控制可能会引发第三次世界大战和对台湾的攻击"
 };
 window.AI_DESC_ZH = {
   "https://github.com/context-dot-dev/slopsans": "一种OpenType字体，会在您输入时下划线AI陈词滥调。尝试在浏览器中本地使用它。",
@@ -31,13 +30,12 @@ window.AI_DESC_ZH = {
   "https://github.com/gwevans/skills": "编码代理的技能",
   "https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter": "比较 AI 图像和视频生成器的质量、一致性和每个结果的成本。探索工具并阅读完整评论：https://aicompanionexplorer.com",
   "https://github.com/ZackO2o/WenFeng": "WenFeng v1.14.0 —— 零依赖的纯 Rust + CUDA sm_121a 0-ULP 无损引擎，适用于 4x DGX Spark (GB10)：17.5K tok/s SP4 峰值，1M 冷启动 73.87s，C=32 393.5 tok/s，Swa",
-  "https://github.com/GreenCoreFast/gpt-researcher": "Gpt Researcher是一种AI研究工具，运行多步骤的网络搜索，并将发现结果编译成带有引用报告的文件",
   "https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator": "2026 年 AI 伴侣、NSFW 聊天、AI 图像和 AI 视频生成平台的评测和对比。探索功能、价格、输出质量、隐私等方面的内容",
-  "https://github.com/putramartins6/opencode-ai": "Opencode AI 是一款基于终端的 AI 编码代理，适用于 Windows 桌面，支持多模型路由、仓库感知编辑和脚本任务自动化，面向开发者和 DevOps 团队",
   "https://github.com/samyin999/busy-clawd": "Claude 桌面应用消息框中的小爪子，模拟 Claude 的动作",
-  "https://github.com/laual1994/singlestore-ai": "对于构建 AI 应用的数据团队，Singlestore AI 是一个统一了向量、关系和全文搜索的 SQL 数据库引擎",
-  "https://github.com/margaretthompson1990/claude-code-skills": "对于使用 Claude Code 的开发者，Claude Code Skills 是一个添加可重用斜杠命令工作流的技能包",
-  "https://github.com/krishnaghosh502/refact-ai": "Refract AI 是一个 AI 编码助手，能够跨存储库审查和重构代码，支持自动化拉取请求审查、多文件重构等",
   "https://github.com/AgentlyLabs/OpenFactory": "AI 工厂的开放标准，运行在您已经支付的 AI 计划上。连接 Claude Code、Codex、Grok 等在一个终端：一个 AI 构建，另一个",
-  "https://github.com/OksanaSolutions35/xinference": "Xinference 是一个模型推理平台，通过一个统一的 API 为开放语言、图像和语音模型提供服务"
+  "https://github.com/oy-ai/konyok": "适用于Apple silicon Mac的本地LLM推理引擎，使用Rust编写。64个并行请求下性能超过2倍的llama.cpp。支持OpenAI兼容服务器，GGUF，连续批处理",
+  "https://github.com/sherwinvishesh/bungee": "可回放的开源桌面代理。告诉它要做什么，观看它在您的应用程序中完成任务，然后将其回放",
+  "https://github.com/jerryansari1992/bolt-diy": "对于制造自定义硬件的开发者，Bolt Diy是将组装步骤转换为交互式构建说明的Windows应用程序",
+  "https://github.com/lukman-grigoriev-21/qwen-code-cli": "对于从终端工作的开发者，Qwen Code CLI是将代码问题发送到Qwen模型并返回内联答案的Windows命令行工具",
+  "https://github.com/codefastbuild2000/plugin-alliance-ampeg-svt-3-pro": "对于追踪摇滚和金属音色的贝斯手，Plugin Alliance Ampeg SVT 3 Pro模拟了经典的管式贝斯放大器及其驱动EQ，在Windows插件中"
 };
