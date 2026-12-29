@@ -2,16 +2,9 @@
 // AI_TITLE_ZH：AI 资讯的标题；AI_DESC_ZH：GitHub 新项目的简介
 window.AI_TITLE_ZH = {
   "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1udG9WWkJFUGZ6b192Q084cEkzUnRVM0RWOE1EWkVEcV9kcUtSTmdrS19MeHc3VmNCSDQwNy1KX21udDVoRjJzM0VvZms1NTJCc3ozWUExWFNLZUt3TmMwdXZlNkFLSnZo?oc=5": "- 人工智能公司 Anthropic",
-  "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/": "为Gemini提供专用密码分析安全保障",
   "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/": "Google表示将添加防护措施防止Gemini削弱密码学",
-  "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/": "亚太地区以高度网络警戒结束2026年",
-  "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/": "Google Deepmind推出新安全措施防止Gemini帮助破解加密",
-  "https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/": "AI模型认为GPT-6.2 Astra很搞笑，但人类不这么认为",
-  "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/": "\"无毒攻击\"允许研究人员通过对训练提示进行微小调整在AI模型中植入后门",
   "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/": "特朗普警告共和党人，芯片出口法案将使对台湾的攻击‘不可避免’",
   "https://the-decoder.com/your-job-is-safe-for-now-only-because-ai-is-still-terrible-at-working-together-deepmind-researchers-say/": "您的工作暂时安全，只是因为AI在合作方面仍然很糟糕，Deepmind研究人员称",
-  "https://the-decoder.com/ai-agents-and-ai-assisted-peer-reviews-are-standardizing-statistical-methods-across-science/": "AI代理和AI辅助同行评审正在标准化科学领域的统计方法",
-  "https://the-decoder.com/trump-warns-tighter-us-chip-export-controls-could-trigger-world-war-iii-and-a-taiwan-attack/": "特朗普警告称，美国对芯片出口的控制可能会引发第三次世界大战和对台湾的攻击",
   "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/": "2027 年 6 种方法让你坚持新年计划，借助 Search",
   "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act": "特朗普拒绝签署更严格的 AI 出口管制法案，但将让其成为法律",
   "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents": "我准备将我的收件箱交给 AI",
@@ -24,7 +17,18 @@ window.AI_TITLE_ZH = {
   "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/": "新的基准表明，模糊的提示会阻碍你的 AI 编码代理",
   "https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/": "Anthropic 面临批评，因其在 Claude 应用中隐蔽地收集数据",
   "https://the-decoder.com/users-could-be-liable-for-what-ai-agents-do-even-when-they-have-little-control-over-them/": "用户可能需要对 AI 代理的行为负责，即使他们对其控制很少",
-  "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/": "谷歌将从 2027 年 1 月开始禁止 AI 代理访问其广告管理平台"
+  "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/": "谷歌将从 2027 年 1 月开始禁止 AI 代理访问其广告管理平台",
+  "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training": "索尼的PlayStation几个月来一直在用你的个人数据训练AI",
+  "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop": "Claude的办公套件是朝着工作场所标准化迈出的一步",
+  "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers": "国会对大型科技公司有大计划，了解一下",
+  "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner": "Anthropic移除了Claude的静默扫描设备功能",
+  "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/": "Nvidia自2023年以来最大的初创公司投资，从AI实验室到机器人",
+  "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/": "2027年，使用AI将变得更便宜，但开发成本将更高",
+  "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/": "Anthropic为秘密收集Claude用户设备数据道歉，并称将删除这些数据",
+  "https://the-decoder.com/openai-prioritizes-revenue-and-efficiency-over-user-growth-ahead-of-its-planned-ipo/": "OpenAI在计划IPO之前优先考虑收入和效率而非用户增长",
+  "https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest/": "微软测试表明，AI编码代理在没有老板的情况下工作更好、更便宜",
+  "https://the-decoder.com/amazons-health-ai-points-out-potential-security-flaws-in-its-own-code/": "亚马逊的Health AI指出其自身代码的潜在安全漏洞",
+  "https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser/": "OpenAI的Codex Cloud将iPhone和iPad应用的实时预览带到你的浏览器"
 };
 window.AI_DESC_ZH = {
   "https://github.com/adaptyteam/paywall-expert": "Claude Code 技能：为付费墙和定价决策提供船、持或回滚，附带资金支持",
@@ -44,5 +48,5 @@ window.AI_DESC_ZH = {
   "https://github.com/atharvamhaske/viral-hook-launch": "代理技能：输入一个网站链接，输出一个7秒的启动视频。读取您的Logo、颜色、字体和截图。在viralhooklaunch.lol查看用它制作的电影",
   "https://github.com/Networkraclippers/AI-Image-Video-Generator": "AI驱动的图像生成器，用于创建成人向数字艺术作品。- https://top-nsfw-ai.pages.dev/ 自定义提示，探索艺术风格，创造",
   "https://github.com/paipiange2/ai-minigame-publisher": "一键多平台AI迷你游戏发布代理技能，覆盖13个平台（抖音、Bilibili Toy、TapTap、小红书、YouTube Playables、Roblox等）",
-  "https://github.com/SSS-Sunshine/QwenDive": "全双工边缘语音+视觉+Windows UIA桌面协同， 由Qwen4-35B-A3B-FP8提供动力"
+  "https://github.com/andrew-babo/gflow4ai": "GFlow for AI Agents——一个免费、开源的Windows工作室，允许Claude、ChatGPT、Cursor或任何MCP/REST代理使用你的Google F创建图像和视频"
 };
