@@ -2,9 +2,6 @@
 // AI_TITLE_ZH：AI 资讯的标题；AI_DESC_ZH：GitHub 新项目的简介
 window.AI_TITLE_ZH = {
   "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1udG9WWkJFUGZ6b192Q084cEkzUnRVM0RWOE1EWkVEcV9kcUtSTmdrS19MeHc3VmNCSDQwNy1KX21udDVoRjJzM0VvZms1NTJCc3ozWUExWFNLZUt3TmMwdXZlNkFLSnZo?oc=5": "- 人工智能公司 Anthropic",
-  "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/": "Google表示将添加防护措施防止Gemini削弱密码学",
-  "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/": "特朗普警告共和党人，芯片出口法案将使对台湾的攻击‘不可避免’",
-  "https://the-decoder.com/your-job-is-safe-for-now-only-because-ai-is-still-terrible-at-working-together-deepmind-researchers-say/": "您的工作暂时安全，只是因为AI在合作方面仍然很糟糕，Deepmind研究人员称",
   "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/": "2027 年 6 种方法让你坚持新年计划，借助 Search",
   "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act": "特朗普拒绝签署更严格的 AI 出口管制法案，但将让其成为法律",
   "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents": "我准备将我的收件箱交给 AI",
@@ -17,7 +14,6 @@ window.AI_TITLE_ZH = {
   "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/": "新的基准表明，模糊的提示会阻碍你的 AI 编码代理",
   "https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/": "Anthropic 面临批评，因其在 Claude 应用中隐蔽地收集数据",
   "https://the-decoder.com/users-could-be-liable-for-what-ai-agents-do-even-when-they-have-little-control-over-them/": "用户可能需要对 AI 代理的行为负责，即使他们对其控制很少",
-  "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/": "谷歌将从 2027 年 1 月开始禁止 AI 代理访问其广告管理平台",
   "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training": "索尼的PlayStation几个月来一直在用你的个人数据训练AI",
   "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop": "Claude的办公套件是朝着工作场所标准化迈出的一步",
   "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers": "国会对大型科技公司有大计划，了解一下",
@@ -28,14 +24,20 @@ window.AI_TITLE_ZH = {
   "https://the-decoder.com/openai-prioritizes-revenue-and-efficiency-over-user-growth-ahead-of-its-planned-ipo/": "OpenAI在计划IPO之前优先考虑收入和效率而非用户增长",
   "https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest/": "微软测试表明，AI编码代理在没有老板的情况下工作更好、更便宜",
   "https://the-decoder.com/amazons-health-ai-points-out-potential-security-flaws-in-its-own-code/": "亚马逊的Health AI指出其自身代码的潜在安全漏洞",
-  "https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser/": "OpenAI的Codex Cloud将iPhone和iPad应用的实时预览带到你的浏览器"
+  "https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser/": "OpenAI的Codex Cloud将iPhone和iPad应用的实时预览带到你的浏览器",
+  "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/": "2026年我们最大的60项公告",
+  "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/": "我们在2026年12月宣布的最新AI新闻",
+  "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording": "Meta的AI负责人称人类为'愚蠢'，并预测了一个人类不工作的后AI社会",
+  "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/": "我们挖掘，我们骚扰，我们发布：2026年我们最喜欢的独家新闻",
+  "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/": "XPeng CEO表示，类人机器人可能比其汽车更赚钱",
+  "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/": "有人可能已经用AI证明了数学'大统一理论'的一部分",
+  "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models/": "黑客从Google的两个Gemini AI模型中窃取代码"
 };
 window.AI_DESC_ZH = {
   "https://github.com/adaptyteam/paywall-expert": "Claude Code 技能：为付费墙和定价决策提供船、持或回滚，附带资金支持",
   "https://github.com/yetone/alma": "AI 代理的控制和 herdr 的 GUI 客户端，支持 macOS、Windows、Linux、iPhone 和 Android",
   "https://github.com/Abomination81/magic-scraper": "一个本地Python网页爬虫，用于您的终端或AI助手。从网站、API和文档中提取JSON和CSV，跟踪产品字段并恢复中断",
   "https://github.com/danielwh2/dormer": "一个确定性渲染引擎，使用Rust，具有WebKit视图和macOS的硬件媒体",
-  "https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator": "2026 年 AI 伴侣、NSFW 聊天、AI 图像和 AI 视频生成平台的评测和对比。探索功能、价格、输出质量、隐私等方面的内容",
   "https://github.com/samyin999/busy-clawd": "Claude 桌面应用消息框中的小爪子，模拟 Claude 的动作",
   "https://github.com/AgentlyLabs/OpenFactory": "AI 工厂的开放标准，运行在您已经支付的 AI 计划上。连接 Claude Code、Codex、Grok 等在一个终端：一个 AI 构建，另一个",
   "https://github.com/sherwinvishesh/bungee": "可回放的开源桌面代理。告诉它要做什么，观看它在您的应用程序中完成任务，然后将其回放",
@@ -46,7 +48,9 @@ window.AI_DESC_ZH = {
   "https://github.com/aimrdy/dotta-experiments": "Claude Code技能，用于hi-bit风格：真实的3D物体以清晰的像素艺术绘制。包含一把武士刀，一把可以拆卸的手枪和一架F-35。使用WebGPU + Three.js",
   "https://github.com/Albert-Weasker/awesome-geo-benchmarks": "Open AI可见性基准数据集：85个SaaS和AI品牌，2,377个ChatGPT/Perplexity答案，15,720个引用的URL（JSON/CSV）+开源和商业GEO工具",
   "https://github.com/atharvamhaske/viral-hook-launch": "代理技能：输入一个网站链接，输出一个7秒的启动视频。读取您的Logo、颜色、字体和截图。在viralhooklaunch.lol查看用它制作的电影",
-  "https://github.com/Networkraclippers/AI-Image-Video-Generator": "AI驱动的图像生成器，用于创建成人向数字艺术作品。- https://top-nsfw-ai.pages.dev/ 自定义提示，探索艺术风格，创造",
   "https://github.com/paipiange2/ai-minigame-publisher": "一键多平台AI迷你游戏发布代理技能，覆盖13个平台（抖音、Bilibili Toy、TapTap、小红书、YouTube Playables、Roblox等）",
-  "https://github.com/andrew-babo/gflow4ai": "GFlow for AI Agents——一个免费、开源的Windows工作室，允许Claude、ChatGPT、Cursor或任何MCP/REST代理使用你的Google F创建图像和视频"
+  "https://github.com/andrew-babo/gflow4ai": "GFlow for AI Agents——一个免费、开源的Windows工作室，允许Claude、ChatGPT、Cursor或任何MCP/REST代理使用你的Google F创建图像和视频",
+  "https://github.com/LayoutXML/Umber-Finch-check": "检查Claude Desktop的隐藏设备检查是否在您的计算机上运行以及是否已安装",
+  "https://github.com/jotage0410/genealogia-brasil": "方法、文件列表和搜索巴西家庭史的帮助。将链接发送到Claude并进行对话。随着使用和贡献而增长",
+  "https://github.com/abedelez/assemblium": "一个完整的现代Web和AI代理浏览器，使用不到1 MB的纯x86-64 NASM汇编代码（0 libc，0外部库）：PQ TLS 1.3 + HTTP/3，H.264 Main/AAC-LC/MSE，Shadow DOM，S"
 };
