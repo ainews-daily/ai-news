@@ -27,22 +27,22 @@ window.AI_TITLE_ZH = {
   "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/": "谷歌将从 2027 年 1 月开始禁止 AI 代理访问其广告管理平台"
 };
 window.AI_DESC_ZH = {
-  "https://github.com/context-dot-dev/slopsans": "一种OpenType字体，会在您输入时下划线AI陈词滥调。尝试在浏览器中本地使用它。",
-  "https://github.com/erfanzar/inferrax": "独立的Rust + Metal 4.1 LLM推理和服务引擎，适用于Apple Silicon——在约23 GiB RAM中运行95B MoE模型",
   "https://github.com/adaptyteam/paywall-expert": "Claude Code 技能：为付费墙和定价决策提供船、持或回滚，附带资金支持",
   "https://github.com/yetone/alma": "AI 代理的控制和 herdr 的 GUI 客户端，支持 macOS、Windows、Linux、iPhone 和 Android",
-  "https://github.com/OnlyTerp/TerpPilot": "与你的 PC 交流。它会处理剩余的事。开源语音助手，使用你的 Windows 应用与你协同工作",
   "https://github.com/Abomination81/magic-scraper": "一个本地Python网页爬虫，用于您的终端或AI助手。从网站、API和文档中提取JSON和CSV，跟踪产品字段并恢复中断",
   "https://github.com/danielwh2/dormer": "一个确定性渲染引擎，使用Rust，具有WebKit视图和macOS的硬件媒体",
-  "https://github.com/gwevans/skills": "编码代理的技能",
-  "https://github.com/ZackO2o/WenFeng": "WenFeng v1.14.0 —— 零依赖的纯 Rust + CUDA sm_121a 0-ULP 无损引擎，适用于 4x DGX Spark (GB10)：17.5K tok/s SP4 峰值，1M 冷启动 73.87s，C=32 393.5 tok/s，Swa",
   "https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator": "2026 年 AI 伴侣、NSFW 聊天、AI 图像和 AI 视频生成平台的评测和对比。探索功能、价格、输出质量、隐私等方面的内容",
   "https://github.com/samyin999/busy-clawd": "Claude 桌面应用消息框中的小爪子，模拟 Claude 的动作",
   "https://github.com/AgentlyLabs/OpenFactory": "AI 工厂的开放标准，运行在您已经支付的 AI 计划上。连接 Claude Code、Codex、Grok 等在一个终端：一个 AI 构建，另一个",
-  "https://github.com/oy-ai/konyok": "适用于Apple silicon Mac的本地LLM推理引擎，使用Rust编写。64个并行请求下性能超过2倍的llama.cpp。支持OpenAI兼容服务器，GGUF，连续批处理",
   "https://github.com/sherwinvishesh/bungee": "可回放的开源桌面代理。告诉它要做什么，观看它在您的应用程序中完成任务，然后将其回放",
-  "https://github.com/codefastbuild2000/plugin-alliance-ampeg-svt-3-pro": "对于追踪摇滚和金属音色的贝斯手，Plugin Alliance Ampeg SVT 3 Pro模拟了经典的管式贝斯放大器及其驱动EQ，在Windows插件中",
   "https://github.com/farrashaykar/not-just-x": "适用于所有媒体的反滑和人性化技能，支持英文、印尼文和简体中文（测试版）。检测机器生成的习惯，保持事实和语音。无边界模式",
   "https://github.com/AliSharjeell/BUADive": "使用 Rust 构建的超快速计算机使用代理。可以边工作边说话，任务中途改变主意",
-  "https://github.com/EddizEge/nobody": "一个不存在的人，在你的浏览器中实时绘制。拉他的脸颊，泼他，制造雪天，或将他从8岁拖到90岁。TypeScript、WebGPU和Web Audio：无i"
+  "https://github.com/EddizEge/nobody": "一个不存在的人，在你的浏览器中实时绘制。拉他的脸颊，泼他，制造雪天，或将他从8岁拖到90岁。TypeScript、WebGPU和Web Audio：无i",
+  "https://github.com/Motionsites-AI/cinematic-scroll": "电影滚动网站：让您的AI代理构建电影滚动网站，滚动时播放。Claude Code、Codex和Cursor的免费技能，包含十个滚动",
+  "https://github.com/aimrdy/dotta-experiments": "Claude Code技能，用于hi-bit风格：真实的3D物体以清晰的像素艺术绘制。包含一把武士刀，一把可以拆卸的手枪和一架F-35。使用WebGPU + Three.js",
+  "https://github.com/Albert-Weasker/awesome-geo-benchmarks": "Open AI可见性基准数据集：85个SaaS和AI品牌，2,377个ChatGPT/Perplexity答案，15,720个引用的URL（JSON/CSV）+开源和商业GEO工具",
+  "https://github.com/atharvamhaske/viral-hook-launch": "代理技能：输入一个网站链接，输出一个7秒的启动视频。读取您的Logo、颜色、字体和截图。在viralhooklaunch.lol查看用它制作的电影",
+  "https://github.com/Networkraclippers/AI-Image-Video-Generator": "AI驱动的图像生成器，用于创建成人向数字艺术作品。- https://top-nsfw-ai.pages.dev/ 自定义提示，探索艺术风格，创造",
+  "https://github.com/paipiange2/ai-minigame-publisher": "一键多平台AI迷你游戏发布代理技能，覆盖13个平台（抖音、Bilibili Toy、TapTap、小红书、YouTube Playables、Roblox等）",
+  "https://github.com/SSS-Sunshine/QwenDive": "全双工边缘语音+视觉+Windows UIA桌面协同， 由Qwen4-35B-A3B-FP8提供动力"
 };
