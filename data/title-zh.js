@@ -1,9 +1,6 @@
 // 实时热点里英文内容的中文翻译，键是原文链接；由 /ai日报 和 scripts/translate.mjs 生成
 // AI_TITLE_ZH：AI 资讯的标题；AI_DESC_ZH：GitHub 新项目的简介
 window.AI_TITLE_ZH = {
-  "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/": "2027 年 AI 可能给工人带来的礼物：更多需要修复的安全漏洞",
-  "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/": "猜词游戏能否让 AI 受到控制？",
-  "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/": "当 OpenAI 制定你的路线图时：2027 年 AI 创始人的 5 个教训",
   "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/": "Nvidia自2023年以来最大的初创公司投资，从AI实验室到机器人",
   "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/": "2027年，使用AI将变得更便宜，但开发成本将更高",
   "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/": "Anthropic为秘密收集Claude用户设备数据道歉，并称将删除这些数据",
@@ -12,7 +9,6 @@ window.AI_TITLE_ZH = {
   "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/": "我们挖掘，我们骚扰，我们发布：2026年我们最喜欢的独家新闻",
   "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/": "XPeng CEO表示，类人机器人可能比其汽车更赚钱",
   "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/": "有人可能已经用AI证明了数学'大统一理论'的一部分",
-  "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZUlKOEdkNXpEaWpmZllDUTBBbmNNOWxvUHQzODkxQlJMejlqMHZKOTlRRTNxMEVFdGZpQlhRX1V0NldNWFpicjcwR3JsV1ZoZVAyZUdQbHlBZnd1b2VvamFYLXZobnJrLVpqemctTTgzZ3NTdU9qSmtRcEtrTGFpdDJxWXpZYzAtMXNkRjhNdTdseDltbDN1ZnF3NExTaXUzSUV3aktrSFJQbkZHanQ2anhwNnkta3JXYUpIVk4zeTFtcGJx?oc=5": "突发新闻分享点击量：来自通知过滤器的随机证据",
   "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/": "Meta 对外宣传 AI 成功故事，但其首席 AI 官私下描绘了不同图景",
   "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi": "FBI 正在调查 Google 的 Gemini AI 代码泄露事件",
   "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing": "Nvidia 资助了人工智能公司的爆发式增长，但现在可能会抛弃它们",
@@ -50,8 +46,8 @@ window.AI_DESC_ZH = {
   "https://github.com/abedelez/assemblium": "一个完整的现代Web和AI代理浏览器，使用不到1 MB的纯x86-64 NASM汇编代码（0 libc，0外部库）：PQ TLS 1.3 + HTTP/3，H.264 Main/AAC-LC/MSE，Shadow DOM，S",
   "https://github.com/wellmade-play/deepseek-jailbreak-proxy": "DeepSeek V4.1 Flash 1214 的越狱代理：兼容 OpenAI 的本地代理，具有拒绝检测、重试管道和开源代码支持",
   "https://github.com/alesha-pro/Tundra": "首个基于 Ampere 的 LLM 推理引擎",
-  "https://github.com/SSS-Sunshine/QwenDive": "全双工边缘语音 + 视觉 + Windows UIA 桌面协同，驱动 Qwen4-35B-A3B-FP8",
   "https://github.com/DeadInternetStudios/wet-pixels": "像素艺术，已解决。具有动态照明。一个适用于任何游戏引擎的 AI 代理技能和 Python 工具包，支持 Godot 中的实时 3D 照明和天气",
   "https://github.com/colombo-77/Trapman": "AI 攻击代理的无尽蜜罐迷宫",
-  "https://github.com/hmason/pretraining-handbook": "从头开始训练 LLM：预训练手册"
+  "https://github.com/hmason/pretraining-handbook": "从头开始训练 LLM：预训练手册",
+  "https://github.com/anomalyco/bleed": "浏览器中的设计工具。布局、照片编辑、实时着色器和代码在一个画布上，适用于人和代理。免费，无需账户"
 };
