@@ -1,29 +1,37 @@
 // 实时热点里英文内容的中文翻译，键是原文链接；由 /ai日报 和 scripts/translate.mjs 生成
 // AI_TITLE_ZH：AI 资讯的标题；AI_DESC_ZH：GitHub 新项目的简介
 window.AI_TITLE_ZH = {
-  "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/": "2027 年 6 种方法让你坚持新年计划，借助 Search",
   "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/": "2027 年 AI 可能给工人带来的礼物：更多需要修复的安全漏洞",
   "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/": "猜词游戏能否让 AI 受到控制？",
   "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/": "当 OpenAI 制定你的路线图时：2027 年 AI 创始人的 5 个教训",
-  "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/": "2026 年：AI 永远改变安全的那一年",
-  "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/": "新的基准表明，模糊的提示会阻碍你的 AI 编码代理",
-  "https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/": "Anthropic 面临批评，因其在 Claude 应用中隐蔽地收集数据",
-  "https://the-decoder.com/users-could-be-liable-for-what-ai-agents-do-even-when-they-have-little-control-over-them/": "用户可能需要对 AI 代理的行为负责，即使他们对其控制很少",
   "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/": "Nvidia自2023年以来最大的初创公司投资，从AI实验室到机器人",
   "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/": "2027年，使用AI将变得更便宜，但开发成本将更高",
   "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/": "Anthropic为秘密收集Claude用户设备数据道歉，并称将删除这些数据",
-  "https://the-decoder.com/openai-prioritizes-revenue-and-efficiency-over-user-growth-ahead-of-its-planned-ipo/": "OpenAI在计划IPO之前优先考虑收入和效率而非用户增长",
-  "https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest/": "微软测试表明，AI编码代理在没有老板的情况下工作更好、更便宜",
-  "https://the-decoder.com/amazons-health-ai-points-out-potential-security-flaws-in-its-own-code/": "亚马逊的Health AI指出其自身代码的潜在安全漏洞",
-  "https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser/": "OpenAI的Codex Cloud将iPhone和iPad应用的实时预览带到你的浏览器",
   "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/": "2026年我们最大的60项公告",
   "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/": "我们在2026年12月宣布的最新AI新闻",
   "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/": "我们挖掘，我们骚扰，我们发布：2026年我们最喜欢的独家新闻",
   "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/": "XPeng CEO表示，类人机器人可能比其汽车更赚钱",
   "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/": "有人可能已经用AI证明了数学'大统一理论'的一部分",
-  "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models/": "黑客从Google的两个Gemini AI模型中窃取代码",
   "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZUlKOEdkNXpEaWpmZllDUTBBbmNNOWxvUHQzODkxQlJMejlqMHZKOTlRRTNxMEVFdGZpQlhRX1V0NldNWFpicjcwR3JsV1ZoZVAyZUdQbHlBZnd1b2VvamFYLXZobnJrLVpqemctTTgzZ3NTdU9qSmtRcEtrTGFpdDJxWXpZYzAtMXNkRjhNdTdseDltbDN1ZnF3NExTaXUzSUV3aktrSFJQbkZHanQ2anhwNnkta3JXYUpIVk4zeTFtcGJx?oc=5": "突发新闻分享点击量：来自通知过滤器的随机证据",
-  "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/": "Meta 对外宣传 AI 成功故事，但其首席 AI 官私下描绘了不同图景"
+  "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/": "Meta 对外宣传 AI 成功故事，但其首席 AI 官私下描绘了不同图景",
+  "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi": "FBI 正在调查 Google 的 Gemini AI 代码泄露事件",
+  "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing": "Nvidia 资助了人工智能公司的爆发式增长，但现在可能会抛弃它们",
+  "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic": "人工智能黑客入侵的一年",
+  "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature": "Google 又一次撤下了 Pixel AI 功能，这是他们在发布时大力宣传的功能",
+  "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording": "Meta 人工智能负责人称人类为「愚蠢的」，并预测了一个后人工智能社会，人类不需要工作",
+  "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training": "PlayStation 已经在训练人工智能使用您的个人数据数月了",
+  "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop": "Claude 的办公套件是工作场所向混乱迈进的逻辑一步",
+  "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers": "国会对大型科技公司有大计划，了解一下",
+  "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner": "Anthropic 删除了 Claude 功能，该功能会默默地扫描您的设备",
+  "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/": "如何让 Google Docs 中的 AI 弹窗消失",
+  "https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/": "医学期刊 NEJM AI 将 AI 检查作为同行评审的标准部分",
+  "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/": "Elon Musk 的 SpaceXSI 据报道在 Claude 的答案上训练了 Grok",
+  "https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/": "当 AI 代理打电话时，韩国说可以挂断",
+  "https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds/": "Bytedance 发布了 SeedWorld，一个用于创建交互式 4D 世界的「可编程世界模型」",
+  "https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/": "阿里巴巴称 Qwen-Image-3.5 可以在经过数百次编辑后保留图像细节",
+  "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/": "Anthropic 限制使用 Claude Opus 5.6 的企业的零数据保留功能",
+  "https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/": "Alphabet 将 Gemini 代码盗窃事件称为 \"重大\" 事件，但不会透露是否也盗窃了模型权重",
+  "https://the-decoder.com/meta-ai-chief-alexandr-wang-says-his-remarks-about-humans-being-so-stupid-that-ai-will-replace-them-were-a-thought-experiment/": "Meta AI 首席 Alexandr Wang 表示，他关于人类 \"如此愚蠢\" 以至于会被 AI 取代的言论只是一个思维实验"
 };
 window.AI_DESC_ZH = {
   "https://github.com/adaptyteam/paywall-expert": "Claude Code 技能：为付费墙和定价决策提供船、持或回滚，附带资金支持",
@@ -43,7 +51,7 @@ window.AI_DESC_ZH = {
   "https://github.com/wellmade-play/deepseek-jailbreak-proxy": "DeepSeek V4.1 Flash 1214 的越狱代理：兼容 OpenAI 的本地代理，具有拒绝检测、重试管道和开源代码支持",
   "https://github.com/alesha-pro/Tundra": "首个基于 Ampere 的 LLM 推理引擎",
   "https://github.com/SSS-Sunshine/QwenDive": "全双工边缘语音 + 视觉 + Windows UIA 桌面协同，驱动 Qwen4-35B-A3B-FP8",
-  "https://github.com/AlbionDevTeam/albion-security-disclosure": "Albion Online 安全漏洞报告指南，包括负责披露、技术文档、AI辅助研究透明度等",
-  "https://github.com/madewithcue/cuedesign": "75+ 免费 React 组件，适用于所有无法承担高级版但值得拥有高品质组件的人。另外还有 400+ 个专业组件可供选择",
-  "https://github.com/HHAKOBIAN/claudus": "一款免费、开源的代码编辑器和 Claude Code 的 GUI，支持 Mac、Windows 和 Linux：查看每一步，检查每个更改，同时运行多个代理"
+  "https://github.com/DeadInternetStudios/wet-pixels": "像素艺术，已解决。具有动态照明。一个适用于任何游戏引擎的 AI 代理技能和 Python 工具包，支持 Godot 中的实时 3D 照明和天气",
+  "https://github.com/colombo-77/Trapman": "AI 攻击代理的无尽蜜罐迷宫",
+  "https://github.com/hmason/pretraining-handbook": "从头开始训练 LLM：预训练手册"
 };
