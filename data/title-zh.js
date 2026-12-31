@@ -1,33 +1,26 @@
 // 实时热点里英文内容的中文翻译，键是原文链接；由 /ai日报 和 scripts/translate.mjs 生成
 // AI_TITLE_ZH：AI 资讯的标题；AI_DESC_ZH：GitHub 新项目的简介
 window.AI_TITLE_ZH = {
-  "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/": "Nvidia自2023年以来最大的初创公司投资，从AI实验室到机器人",
-  "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/": "2027年，使用AI将变得更便宜，但开发成本将更高",
-  "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/": "Anthropic为秘密收集Claude用户设备数据道歉，并称将删除这些数据",
-  "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/": "2026年我们最大的60项公告",
-  "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/": "我们在2026年12月宣布的最新AI新闻",
   "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/": "我们挖掘，我们骚扰，我们发布：2026年我们最喜欢的独家新闻",
   "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/": "XPeng CEO表示，类人机器人可能比其汽车更赚钱",
-  "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/": "有人可能已经用AI证明了数学'大统一理论'的一部分",
   "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/": "Meta 对外宣传 AI 成功故事，但其首席 AI 官私下描绘了不同图景",
   "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi": "FBI 正在调查 Google 的 Gemini AI 代码泄露事件",
   "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing": "Nvidia 资助了人工智能公司的爆发式增长，但现在可能会抛弃它们",
   "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic": "人工智能黑客入侵的一年",
   "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature": "Google 又一次撤下了 Pixel AI 功能，这是他们在发布时大力宣传的功能",
   "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording": "Meta 人工智能负责人称人类为「愚蠢的」，并预测了一个后人工智能社会，人类不需要工作",
-  "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training": "PlayStation 已经在训练人工智能使用您的个人数据数月了",
-  "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop": "Claude 的办公套件是工作场所向混乱迈进的逻辑一步",
-  "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers": "国会对大型科技公司有大计划，了解一下",
-  "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner": "Anthropic 删除了 Claude 功能，该功能会默默地扫描您的设备",
   "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/": "如何让 Google Docs 中的 AI 弹窗消失",
   "https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/": "医学期刊 NEJM AI 将 AI 检查作为同行评审的标准部分",
   "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/": "Elon Musk 的 SpaceXSI 据报道在 Claude 的答案上训练了 Grok",
   "https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/": "当 AI 代理打电话时，韩国说可以挂断",
   "https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds/": "Bytedance 发布了 SeedWorld，一个用于创建交互式 4D 世界的「可编程世界模型」",
   "https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/": "阿里巴巴称 Qwen-Image-3.5 可以在经过数百次编辑后保留图像细节",
-  "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/": "Anthropic 限制使用 Claude Opus 5.6 的企业的零数据保留功能",
-  "https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/": "Alphabet 将 Gemini 代码盗窃事件称为 \"重大\" 事件，但不会透露是否也盗窃了模型权重",
-  "https://the-decoder.com/meta-ai-chief-alexandr-wang-says-his-remarks-about-humans-being-so-stupid-that-ai-will-replace-them-were-a-thought-experiment/": "Meta AI 首席 Alexandr Wang 表示，他关于人类 \"如此愚蠢\" 以至于会被 AI 取代的言论只是一个思维实验"
+  "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids": "2026 年最大的权力博弈",
+  "https://the-decoder.com/thinking-in-the-age-of-its-technological-reproducibility/": "Frontier Radar #6：在其技术可复制性时代的思考",
+  "https://the-decoder.com/claude-made-a-biology-problem-more-complicated-than-it-needed-to-be-critics-say/": "批评者称 Claude 将生物问题弄得比必要的更复杂",
+  "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/": "修改一个词就能让 AI 检测器 Pangram 的判决从 100% 的 AI 切换到完全的人类",
+  "https://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priority/": "Anthropic 抵御黑客攻击，CEO Dario Amodei 承诺将安全放在 \"首要位置\"",
+  "https://the-decoder.com/washingtons-latest-encryption-warning-names-the-algorithms-companies-should-replace-first/": "华盛顿最新的加密警告指出公司应该首先替换的算法"
 };
 window.AI_DESC_ZH = {
   "https://github.com/samyin999/busy-clawd": "Claude 桌面应用消息框中的小爪子，模拟 Claude 的动作",
@@ -51,6 +44,6 @@ window.AI_DESC_ZH = {
   "https://github.com/lusor-ai/phone-cli": "从命令行或 MCP 控制真实的 iPhone（iOS 27+，无需 Xcode）和 Android 设备",
   "https://github.com/bikinmotion/bloodmotion": "Hyperframes 替代品，使用血语言编写，HTML 到视频引擎，无需浏览器",
   "https://github.com/gokayfem/conceptual-smooth-rigging": "Blender 骨骼绑定工作流程、变形检查和一个已完成的兽人跑酷场景",
-  "https://github.com/rileycx/better-microcopy": "编码代理技能，用于编写更清晰的按钮标签、对话框和错误消息",
-  "https://github.com/MengTo/fil": "一个用于创建图像、视频、3D、代码和音频的画布，使用 AI 模型，在您的计算机上，使用您的 API 密钥 https://fil.design"
+  "https://github.com/MengTo/fil": "一个用于创建图像、视频、3D、代码和音频的画布，使用 AI 模型，在您的计算机上，使用您的 API 密钥 https://fil.design",
+  "https://github.com/toyxyz/Anime-Character-AI-Guide": "一份 3D 动漫角色建模指南和 Face Lab 适配工具包，用于 AI 代理."
 };
