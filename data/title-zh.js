@@ -30,16 +30,11 @@ window.AI_TITLE_ZH = {
   "https://the-decoder.com/meta-ai-chief-alexandr-wang-says-his-remarks-about-humans-being-so-stupid-that-ai-will-replace-them-were-a-thought-experiment/": "Meta AI 首席 Alexandr Wang 表示，他关于人类 \"如此愚蠢\" 以至于会被 AI 取代的言论只是一个思维实验"
 };
 window.AI_DESC_ZH = {
-  "https://github.com/adaptyteam/paywall-expert": "Claude Code 技能：为付费墙和定价决策提供船、持或回滚，附带资金支持",
-  "https://github.com/yetone/alma": "AI 代理的控制和 herdr 的 GUI 客户端，支持 macOS、Windows、Linux、iPhone 和 Android",
-  "https://github.com/Abomination81/magic-scraper": "一个本地Python网页爬虫，用于您的终端或AI助手。从网站、API和文档中提取JSON和CSV，跟踪产品字段并恢复中断",
   "https://github.com/samyin999/busy-clawd": "Claude 桌面应用消息框中的小爪子，模拟 Claude 的动作",
-  "https://github.com/AgentlyLabs/OpenFactory": "AI 工厂的开放标准，运行在您已经支付的 AI 计划上。连接 Claude Code、Codex、Grok 等在一个终端：一个 AI 构建，另一个",
   "https://github.com/farrashaykar/not-just-x": "适用于所有媒体的反滑和人性化技能，支持英文、印尼文和简体中文（测试版）。检测机器生成的习惯，保持事实和语音。无边界模式",
   "https://github.com/AliSharjeell/BUADive": "使用 Rust 构建的超快速计算机使用代理。可以边工作边说话，任务中途改变主意",
   "https://github.com/EddizEge/nobody": "一个不存在的人，在你的浏览器中实时绘制。拉他的脸颊，泼他，制造雪天，或将他从8岁拖到90岁。TypeScript、WebGPU和Web Audio：无i",
   "https://github.com/Motionsites-AI/cinematic-scroll": "电影滚动网站：让您的AI代理构建电影滚动网站，滚动时播放。Claude Code、Codex和Cursor的免费技能，包含十个滚动",
-  "https://github.com/aimrdy/dotta-experiments": "Claude Code技能，用于hi-bit风格：真实的3D物体以清晰的像素艺术绘制。包含一把武士刀，一把可以拆卸的手枪和一架F-35。使用WebGPU + Three.js",
   "https://github.com/andrew-babo/gflow4ai": "GFlow for AI Agents——一个免费、开源的Windows工作室，允许Claude、ChatGPT、Cursor或任何MCP/REST代理使用你的Google F创建图像和视频",
   "https://github.com/LayoutXML/Umber-Finch-check": "检查Claude Desktop的隐藏设备检查是否在您的计算机上运行以及是否已安装",
   "https://github.com/jotage0410/genealogia-brasil": "方法、文件列表和搜索巴西家庭史的帮助。将链接发送到Claude并进行对话。随着使用和贡献而增长",
@@ -48,6 +43,14 @@ window.AI_DESC_ZH = {
   "https://github.com/alesha-pro/Tundra": "首个基于 Ampere 的 LLM 推理引擎",
   "https://github.com/DeadInternetStudios/wet-pixels": "像素艺术，已解决。具有动态照明。一个适用于任何游戏引擎的 AI 代理技能和 Python 工具包，支持 Godot 中的实时 3D 照明和天气",
   "https://github.com/colombo-77/Trapman": "AI 攻击代理的无尽蜜罐迷宫",
-  "https://github.com/hmason/pretraining-handbook": "从头开始训练 LLM：预训练手册",
-  "https://github.com/anomalyco/bleed": "浏览器中的设计工具。布局、照片编辑、实时着色器和代码在一个画布上，适用于人和代理。免费，无需账户"
+  "https://github.com/anomalyco/bleed": "浏览器中的设计工具。布局、照片编辑、实时着色器和代码在一个画布上，适用于人和代理。免费，无需账户",
+  "https://github.com/xraymemory/shrooms.md": "登录、开启、激发狂热",
+  "https://github.com/luisMDev/game-mechanics-skill": "Claude Code 技能，包含 20 种游戏设计机制，让游戏变得有趣，转录自 @gognaa 的帖子",
+  "https://github.com/SSS-Sunshine/QwenDive": "全双工边缘语音 + 视觉 + Windows UIA 桌面协同，驱动由 Qwen4-35B-A3B-FP8",
+  "https://github.com/fuzionix/muse-os": "桌面风格的 Muse Space，包含文件、终端、编辑器、预览和实时系统状态",
+  "https://github.com/lusor-ai/phone-cli": "从命令行或 MCP 控制真实的 iPhone（iOS 27+，无需 Xcode）和 Android 设备",
+  "https://github.com/bikinmotion/bloodmotion": "Hyperframes 替代品，使用血语言编写，HTML 到视频引擎，无需浏览器",
+  "https://github.com/gokayfem/conceptual-smooth-rigging": "Blender 骨骼绑定工作流程、变形检查和一个已完成的兽人跑酷场景",
+  "https://github.com/rileycx/better-microcopy": "编码代理技能，用于编写更清晰的按钮标签、对话框和错误消息",
+  "https://github.com/MengTo/fil": "一个用于创建图像、视频、3D、代码和音频的画布，使用 AI 模型，在您的计算机上，使用您的 API 密钥 https://fil.design"
 };
