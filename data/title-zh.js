@@ -1,14 +1,11 @@
 // 实时热点里英文内容的中文翻译，键是原文链接；由 /ai日报 和 scripts/translate.mjs 生成
 // AI_TITLE_ZH：AI 资讯的标题；AI_DESC_ZH：GitHub 新项目的简介
 window.AI_TITLE_ZH = {
-  "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/": "我们挖掘，我们骚扰，我们发布：2026年我们最喜欢的独家新闻",
-  "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/": "XPeng CEO表示，类人机器人可能比其汽车更赚钱",
   "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/": "Meta 对外宣传 AI 成功故事，但其首席 AI 官私下描绘了不同图景",
   "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi": "FBI 正在调查 Google 的 Gemini AI 代码泄露事件",
   "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing": "Nvidia 资助了人工智能公司的爆发式增长，但现在可能会抛弃它们",
   "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic": "人工智能黑客入侵的一年",
   "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature": "Google 又一次撤下了 Pixel AI 功能，这是他们在发布时大力宣传的功能",
-  "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording": "Meta 人工智能负责人称人类为「愚蠢的」，并预测了一个后人工智能社会，人类不需要工作",
   "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/": "如何让 Google Docs 中的 AI 弹窗消失",
   "https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/": "医学期刊 NEJM AI 将 AI 检查作为同行评审的标准部分",
   "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/": "Elon Musk 的 SpaceXSI 据报道在 Claude 的答案上训练了 Grok",
@@ -20,7 +17,10 @@ window.AI_TITLE_ZH = {
   "https://the-decoder.com/claude-made-a-biology-problem-more-complicated-than-it-needed-to-be-critics-say/": "批评者称 Claude 将生物问题弄得比必要的更复杂",
   "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/": "修改一个词就能让 AI 检测器 Pangram 的判决从 100% 的 AI 切换到完全的人类",
   "https://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priority/": "Anthropic 抵御黑客攻击，CEO Dario Amodei 承诺将安全放在 \"首要位置\"",
-  "https://the-decoder.com/washingtons-latest-encryption-warning-names-the-algorithms-companies-should-replace-first/": "华盛顿最新的加密警告指出公司应该首先替换的算法"
+  "https://the-decoder.com/washingtons-latest-encryption-warning-names-the-algorithms-companies-should-replace-first/": "华盛顿最新的加密警告指出公司应该首先替换的算法",
+  "https://huggingface.co/blog/agentic-resource-discovery": "Agentic Resource Discovery 1.0 和 Banyan：连接代理到世界的开放数据",
+  "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/": "AI 制作出即使专家也觉得奇怪的数学",
+  "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/": "AI 墓地：一个未能成功的项目和创业公司的列表"
 };
 window.AI_DESC_ZH = {
   "https://github.com/samyin999/busy-clawd": "Claude 桌面应用消息框中的小爪子，模拟 Claude 的动作",
@@ -43,7 +43,6 @@ window.AI_DESC_ZH = {
   "https://github.com/fuzionix/muse-os": "桌面风格的 Muse Space，包含文件、终端、编辑器、预览和实时系统状态",
   "https://github.com/lusor-ai/phone-cli": "从命令行或 MCP 控制真实的 iPhone（iOS 27+，无需 Xcode）和 Android 设备",
   "https://github.com/bikinmotion/bloodmotion": "Hyperframes 替代品，使用血语言编写，HTML 到视频引擎，无需浏览器",
-  "https://github.com/gokayfem/conceptual-smooth-rigging": "Blender 骨骼绑定工作流程、变形检查和一个已完成的兽人跑酷场景",
-  "https://github.com/MengTo/fil": "一个用于创建图像、视频、3D、代码和音频的画布，使用 AI 模型，在您的计算机上，使用您的 API 密钥 https://fil.design",
-  "https://github.com/toyxyz/Anime-Character-AI-Guide": "一份 3D 动漫角色建模指南和 Face Lab 适配工具包，用于 AI 代理."
+  "https://github.com/toyxyz/Anime-Character-AI-Guide": "一份 3D 动漫角色建模指南和 Face Lab 适配工具包，用于 AI 代理.",
+  "https://github.com/indahcajames65/wan-video-cost-comparison": "在 https://aicompanionexplorer.com 上探索 AI 视频工具和评论。比较 Wan 2.2 文本到视频和图像到视频运行的每可用秒成本"
 };
