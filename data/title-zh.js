@@ -1,16 +1,24 @@
 // 实时热点里英文内容的中文翻译，键是原文链接；由 /ai日报 和 scripts/translate.mjs 生成
 // AI_TITLE_ZH：AI 资讯的标题；AI_DESC_ZH：GitHub 新项目的简介
 window.AI_TITLE_ZH = {
-  "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi": "FBI 正在调查 Google 的 Gemini AI 代码泄露事件",
-  "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing": "Nvidia 资助了人工智能公司的爆发式增长，但现在可能会抛弃它们",
-  "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic": "人工智能黑客入侵的一年",
-  "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature": "Google 又一次撤下了 Pixel AI 功能，这是他们在发布时大力宣传的功能",
-  "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/": "如何让 Google Docs 中的 AI 弹窗消失",
   "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids": "2026 年最大的权力博弈",
   "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/": "AI 制作出即使专家也觉得奇怪的数学",
   "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/": "AI 墓地：一个未能成功的项目和创业公司的列表",
   "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1udG9WWkJFUGZ6b192Q084cEkzUnRVM0RWOE1EWkVEcV9kcUtSTmdrS19MeHc3VmNCSDQwNy1KX21udDVoRjJzM0VvZms1NTJCc3ozWUExWFNLZUt3TmMwdXZlNkFLSnZo?oc=5": "- 人类本质",
-  "https://simonwillison.net/2026/Dec/31/grok-5-river-1/": "Grok 5 和 River-1-Base"
+  "https://simonwillison.net/2026/Dec/31/grok-5-river-1/": "Grok 5 和 River-1-Base",
+  "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift": "Anthropic 声称其“无意中”将聊天和位置数据发送给第三方",
+  "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027": "2027 年的新科技法律",
+  "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/": "Physical AI 的大年带来了可能放缓的警告信号",
+  "https://the-decoder.com/hackers-had-a-busy-holiday-season-as-ai-made-cyberattacks-cheaper-and-easier-to-automate/": "黑客在假期季节忙碌不已，因为 AI 使网络攻击变得更便宜、更容易自动化",
+  "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/": "SpaceXSI 发布了 Grok 5 的测试版，缩小了与 OpenAI 和 Anthropic 的差距",
+  "https://the-decoder.com/four-people-a-few-weeks-and-under-8-million-in-hardware-river-1-marks-river-ais-first-push-for-more-efficient-ai-training/": "四个人，几周时间，硬件成本不到 800 万美元：River-1 标志着 River AI 为更高效的 AI 训练所做的第一次尝试",
+  "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/": "OpenAI 的桌面应用程序在用户选择退出隐私设置的情况下仍继续将本地代码发送到其服务器",
+  "https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/": "Anthropic 披露了第二起 Claude 数据泄露事件，涉及欺诈检测供应商 Sift",
+  "https://the-decoder.com/thinking-in-the-age-of-its-technological-reproducibility/": "边疆雷达 #6：在其技术可复制性的时代思考",
+  "https://the-decoder.com/claude-made-a-biology-problem-more-complicated-than-it-needed-to-be-critics-say/": "批评者认为 Claude 将生物问题弄得比必要的更复杂",
+  "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/": "修改一个词就可以改变 AI 检测器 Pangram 的判决，从 100% 的 AI 切换到完全的人类",
+  "https://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priority/": "Anthropic 的 CEO Dario Amodei 承诺将安全放在“首要位置”，并抵御黑客攻击",
+  "https://the-decoder.com/washingtons-latest-encryption-warning-names-the-algorithms-companies-should-replace-first/": "华盛顿最新的加密警告指出公司应该首先替换的算法"
 };
 window.AI_DESC_ZH = {
   "https://github.com/farrashaykar/not-just-x": "适用于所有媒体的反滑和人性化技能，支持英文、印尼文和简体中文（测试版）。检测机器生成的习惯，保持事实和语音。无边界模式",
@@ -34,6 +42,6 @@ window.AI_DESC_ZH = {
   "https://github.com/ai-forever/Kandinsky3D": "图像到 3D 生成带有 PBR 材料",
   "https://github.com/lusor-ai/blood-phone": "Pure-Blood 移动电话 CLI 和 stdio MCP 服务器（单个二进制文件 1.5 MB，冷启动约 1 ms，无依赖项）。对于零 Xcode 的 iOS 27+，请参阅 lusor-ai/phone-cli",
   "https://github.com/tuzuminami/symplect3d": "不依赖 CUDA 的程序化 3D 物理和照片级 CGI 渲染引擎，使用 Rust 编写（可移植 CPU + 厂商中立 wgpu），具有 AI 首要架构和文档",
-  "https://github.com/rileycx/better-microcopy": "编码代理编写更清晰按钮标签、对话框和错误消息的技能",
-  "https://github.com/ghostayame/data-broker-opt-out-skill": "一项 Claude 技能，用于查找泄露您个人信息的数据经纪人和人搜索网站，然后帮助您选择退出"
+  "https://github.com/yasirnoori/unslop-dashboard": "一项将基于振动的仪表盘转换为设计良好的仪表盘的 Claude 技能",
+  "https://github.com/marcohildebrandmh-ops/booca-all-sports": "免费的 3D 人体运动大全：一个肌肉模型，男或女，414 项运动，1928 个动作。在浏览器中查看哪个肌肉正在工作，完善动作"
 };
