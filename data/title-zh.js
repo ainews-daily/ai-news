@@ -18,7 +18,10 @@ window.AI_TITLE_ZH = {
   "https://the-decoder.com/claude-made-a-biology-problem-more-complicated-than-it-needed-to-be-critics-say/": "批评者认为 Claude 将生物问题弄得比必要的更复杂",
   "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/": "修改一个词就可以改变 AI 检测器 Pangram 的判决，从 100% 的 AI 切换到完全的人类",
   "https://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priority/": "Anthropic 的 CEO Dario Amodei 承诺将安全放在“首要位置”，并抵御黑客攻击",
-  "https://the-decoder.com/washingtons-latest-encryption-warning-names-the-algorithms-companies-should-replace-first/": "华盛顿最新的加密警告指出公司应该首先替换的算法"
+  "https://the-decoder.com/washingtons-latest-encryption-warning-names-the-algorithms-companies-should-replace-first/": "华盛顿最新的加密警告指出公司应该首先替换的算法",
+  "https://huggingface.co/blog/agentic-resource-discovery": "Agentic Resource Discovery 1.0 和 Banyan：连接代理到世界的开放数据",
+  "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder": "Plaud 表示黑客可能访问了您的私人录音和对话",
+  "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/": "如果您继续使用社交媒体，如何重新控制您的信息流"
 };
 window.AI_DESC_ZH = {
   "https://github.com/farrashaykar/not-just-x": "适用于所有媒体的反滑和人性化技能，支持英文、印尼文和简体中文（测试版）。检测机器生成的习惯，保持事实和语音。无边界模式",
