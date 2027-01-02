@@ -1,7 +1,6 @@
 // 实时热点里英文内容的中文翻译，键是原文链接；由 /ai日报 和 scripts/translate.mjs 生成
 // AI_TITLE_ZH：AI 资讯的标题；AI_DESC_ZH：GitHub 新项目的简介
 window.AI_TITLE_ZH = {
-  "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids": "2026 年最大的权力博弈",
   "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/": "AI 制作出即使专家也觉得奇怪的数学",
   "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/": "AI 墓地：一个未能成功的项目和创业公司的列表",
   "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1udG9WWkJFUGZ6b192Q084cEkzUnRVM0RWOE1EWkVEcV9kcUtSTmdrS19MeHc3VmNCSDQwNy1KX21udDVoRjJzM0VvZms1NTJCc3ozWUExWFNLZUt3TmMwdXZlNkFLSnZo?oc=5": "- 人类本质",
@@ -12,10 +11,19 @@ window.AI_TITLE_ZH = {
   "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder": "Plaud 表示黑客可能访问了您的私人录音和对话",
   "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/": "如果您继续使用社交媒体，如何重新控制您的信息流",
   "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSS1yYVY0VmthNzgtR1d5cHNrbFZXako0aWE5bkVHeFBvT3VaRUFKcWliMnJ0NjVQTzJVOGQ4MDFsVFB5VHFpYThJMzFUb0JxTlBSWU9ORkQ0LWpxV3lyTmxweWVtejVxZVR0MXFJbnFDbFhfRFIyVTVLdjFwbEl1dw?oc=5": "AI 安全的证明之路",
-  "https://simonwillison.net/2027/Jan/1/2026-in-llms/": "2026 年的 LLMs：工具循环的年份"
+  "https://simonwillison.net/2027/Jan/1/2026-in-llms/": "2026 年的 LLMs：工具循环的年份",
+  "https://the-decoder.com/letting-ai-suggest-research-topics-could-narrow-the-scope-of-science/": "允许AI提出研究主题可能会限制科学的范围",
+  "https://the-decoder.com/new-us-limits-on-chinas-access-to-advanced-ai-chip-technology-take-effect/": "美国对中国获取高级AI芯片技术的新限制生效",
+  "https://the-decoder.com/openai-reportedly-lets-ai-agents-research-math-and-computer-science-without-fixed-goals/": "据报道OpenAI允许AI代理在没有固定目标的情况下研究数学和计算机科学",
+  "https://the-decoder.com/developers-keep-rubber-stamping-requests-from-ai-agents-so-google-is-automating-the-checks/": "开发人员继续批准AI代理的请求，因此Google Deepmind正在自动化检查",
+  "https://the-decoder.com/chinas-proposed-ai-law-would-protect-open-source-developers-from-liability/": "中国拟议的AI法将保护开源开发人员免于承担责任",
+  "https://the-decoder.com/why-ai-isnt-out-to-take-over-the-world-according-to-a-google-deepmind-researcher/": "根据Google Deepmind研究人员的说法，为什么AI不会接管世界",
+  "https://the-decoder.com/hackers-had-a-busy-holiday-season-as-ai-made-cyberattacks-cheaper-and-easier-to-automate/": "黑客在假期期间很忙，因为AI使网络攻击变得更便宜、更容易自动化",
+  "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/": "SpaceXSI推出Grok 5的测试版，缩小了与OpenAI和Anthropic的差距",
+  "https://the-decoder.com/four-people-a-few-weeks-and-under-8-million-in-hardware-river-1-marks-river-ais-first-push-for-more-efficient-ai-training/": "四个人，几周时间，硬件成本不到800万美元：River-1标志着River AI推动更高效AI训练的第一步",
+  "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/": "OpenAI的桌面应用程序在选择退出隐私设置的情况下仍继续将本地代码发送到其服务器"
 };
 window.AI_DESC_ZH = {
-  "https://github.com/farrashaykar/not-just-x": "适用于所有媒体的反滑和人性化技能，支持英文、印尼文和简体中文（测试版）。检测机器生成的习惯，保持事实和语音。无边界模式",
   "https://github.com/EddizEge/nobody": "一个不存在的人，在你的浏览器中实时绘制。拉他的脸颊，泼他，制造雪天，或将他从8岁拖到90岁。TypeScript、WebGPU和Web Audio：无i",
   "https://github.com/andrew-babo/gflow4ai": "GFlow for AI Agents——一个免费、开源的Windows工作室，允许Claude、ChatGPT、Cursor或任何MCP/REST代理使用你的Google F创建图像和视频",
   "https://github.com/LayoutXML/Umber-Finch-check": "检查Claude Desktop的隐藏设备检查是否在您的计算机上运行以及是否已安装",
@@ -36,6 +44,7 @@ window.AI_DESC_ZH = {
   "https://github.com/sunmodza/picgrep": "使用 Rust 中的 Grep 搜索本地图像 —— 按对象、布局、OCR 和 CLIP 搜索终端和 AI 代理",
   "https://github.com/ghostayame/data-broker-opt-out-skill": "一项 Claude 技能，用于查找泄露您个人信息的数据经纪人和人搜索网站，然后帮助您选择退出",
   "https://github.com/Sstobo/bloodlathe": "一个 Blood 语言管道，使用 Claude Code 或 Codex 代理将图像转换为具有骨骼和程序动画的 3D 模型",
-  "https://github.com/rileycx/better-microcopy": "一个技能，用于编码代理编写更清晰的按钮标签、对话框和错误消息",
-  "https://github.com/7shdcd77cb-ship-it/awesome-free-ai-apis": "9 个部门内的 3,992+ 个真实审计的免费 AI、照片/视频生成、解析/SERP、AI 同事、沙盒、开发工具和资助，配备每日自动验证器 —— b"
+  "https://github.com/7shdcd77cb-ship-it/awesome-free-ai-apis": "9 个部门内的 3,992+ 个真实审计的免费 AI、照片/视频生成、解析/SERP、AI 同事、沙盒、开发工具和资助，配备每日自动验证器 —— b",
+  "https://github.com/adramelech-labs/not-just-x": "反滑动和人性化技能适用于每种媒体：英语和印尼语，测试版包括普通话、日语、韩语和法语。检测机器生成的习惯，保持事实",
+  "https://github.com/ZDisket/Tambora": "不要浪费光线。一个适用于Blender的快速、免费的渲染引擎，像游戏一样重用光线。纯Vulkan光线追踪，具有AI降噪功能"
 };
